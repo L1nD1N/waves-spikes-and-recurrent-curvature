@@ -1,0 +1,8 @@
+{
+  "start_utc": "2027-01-01T00:41:41.523806+00:00",
+  "threads": 4,
+  "project_build_initially_absent": true,
+  "command": "lake --no-ansi build Transition Repeated Nonlinear",
+  "exit": 0,
+  "end_utc": "2027-01-01T00:57:32.526630+00:00"
+}

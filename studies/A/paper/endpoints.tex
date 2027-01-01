@@ -1,0 +1,162 @@
+\subsection{The incoming cut}
+We first prove Theorem~\ref{th:cross} on the reference. Write
+$q=e^{-mL}$, $r=q^2$, $d_q=(1+r)^{-1}$ and
+$\vartheta=(1-r)d_q$. Thus $S=2q d_q$, and $T$ equals $-\vartheta$
+at the incoming cut and $\vartheta$ at the outgoing cut. Tildes denote
+conjugation by $Q_x$. Use $U_0=aJ_0+bH_0$ and
+$V=A J_m/\eta+B\eta Y_m$ in \eqref{eq:Hmatrix}.
+At $x=\kappa e^L$ set $W_i=qV=jA+rYB$. Let
+$(a_-,b_-,A_-,B_-)=\widetilde E_-(a,b,A,B)$.
+Solving \eqref{eq:free} on the incoming cut gives
+\begin{equation}\label{eq:incoming}
+ \begin{split}
+ p-U_0&=-2d_q(rU_0+W_i),\\
+ A_--A&=\pi d_q r[Y\dot U_0-(2mY+\dot Y)U_0+mY W_i]-2d_qr A,\\
+ B_--B&=-\pi d_q[j\dot U_0-\dot j U_0+m j W_i]-2d_qr B .
+ \end{split}
+\end{equation}
+The first line and its derivative give the longitudinal pair, with
+$\dot q=mq$ at entry. To check the last two lines take the brackets of
+the transverse jet
+\[
+  \left(SU_0+\vartheta V,\ 
+    \vartheta\dot V+S(\dot U_0-mU_0)+m(1-\vartheta)V\right)
+\]
+with $\eta Y_m=qY$ and $J_m/\eta=j/q$, multiplying respectively by
+$\pi/2$ and $-\pi/2$. In each bracket the test solution is first.
+
+Dropping terms carrying $r$ in \eqref{eq:incoming} gives $I_x$.
+For $x\le1$ the longitudinal frame and its inverse are uniformly bounded
+by the choice of $\Lambda$ and the Wronskian. So are both scaled scalar
+jets $(j,\dot j)$, $(Y,\dot Y)$. The discarded terms, including the
+derivative in the first line, cost $O(r)$ per unit input. For $x\ge1$
+use $\sqrt x |f|+|\dot f|/\sqrt x$ for a jet. The corresponding bounds
+are $O(1)$ for the longitudinal columns, $O(x^{-m})$ for $j$ and
+$O(x^m)$ for $Y$. Products of a value and a rate are bounded by the
+product of the two jet norms. The largest discarded terms are bounded
+by $C(r x^m+r^2x^{2m})$, and $r x^m\le q$ since $\kappa\le1$.
+Thus
+\begin{equation}\label{eq:estI}
+ \norm{\widetilde E_--I_x}\lesssim q,\qquad
+ \norm{I_x-\id}+\norm{I_x^{-1}-\id}\lesssim \min(1,x^{-m}).
+\end{equation}
+The same first estimate holds between inverses by the symplectic
+transpose formula. As $x\downarrow0$, \eqref{eq:bessel} gives
+$a_x=j_*+O(x^2)$ and $b_x=O(x^2)$. Inserting these in \eqref{eq:Ix}
+and using $\pi m C_m j_*=1$ gives \eqref{eq:swap}.
+
+\subsection{The outgoing cut}
+Here $y=y_o=\kappa e^{-L}$, $W_o=qV=rjA+YB$ and $\dot q=-mq$.
+For $(a_+,b_+,A_+,B_+)=\widetilde E_+(a,b,A,B)$ the analogous identities
+are
+\begin{equation}\label{eq:outgoing}
+ \begin{split}
+ p+U_0&=2d_q(rU_0-W_o),\\
+ A_+-A&=-\pi d_q[Y\dot U_0-\dot Y U_0+mY W_o]-2d_qr A,\\
+ B_+-B&=\pi d_qr[j\dot U_0+(2mj-\dot j)U_0+m jW_o]-2d_qr B .
+ \end{split}
+\end{equation}
+Indeed the transverse jet is now
+$(-SU_0+\vartheta V,\vartheta\dot V-S(\dot U_0+mU_0)-m(1-\vartheta)V)$.
+Use test functions $\eta Y_m=Y/q$ and $J_m/\eta=qj$ as above.
+Here $H_\Lambda(y)\le C(1+L)$ even for $x$ arbitrarily small, since
+$y/x=e^{-2L}$. Write $H_\Lambda=H_\Lambda(y)$.
+In the first line the difference from $2C_m B J_0$ is
+$O(rH_\Lambda+P_m(y))$ in value and rate, for unit inputs.
+Applying the inverse longitudinal jet frame costs $O(H_\Lambda)$.
+For the second line the limiting change is
+$-\pi[(-C_m)(-2b/\pi)+m C_m^2 B]$.
+The errors here are bounded by $C(r+P_m(y))H_\Lambda$, and the third
+line costs $O(rH_\Lambda)$. We obtain
+\begin{equation}\label{eq:estO}
+ \norm{\widetilde E_+-O}\lesssim rH_\Lambda^2+P_m(y)H_\Lambda
+   \lesssim (1+L)^2 e^{-2\min(m,1)L}.
+\end{equation}
+For the last inequality use $y\le e^{-L}$ in \eqref{eq:bessel}.
+In detail, for $a\ge 2\min(\inf I,1)>0$ the function
+$(1+s)e^{-as}$ on $s\ge L$ is bounded by
+$C_I(1+L)e^{-aL}$. Equations \eqref{eq:estI} and \eqref{eq:estO}
+give \eqref{eq:cross} on the reference.
+
+\subsection{High frequencies}
+For $\kappa\ge1$ use the original coefficients. At either endpoint where
+the local argument $z\ge1$ the free maps and their inverses are bounded
+in the state norm
+\[
+  \sqrt z(|p|+|\beta_1|)+z^{-1/2}(|d_1|+|N_w|).
+\]
+In this norm the difference of the wall and corresponding free frames
+is $O(q)$, by \eqref{eq:Hmatrix}, \eqref{eq:free} and the large-argument
+jet bounds. In particular $E_-^{-1}=I_4+O(q)$. If $y_o\ge1$ the same
+estimate holds for $E_+$ and
+$\norm{\Sc_\kappa-I_4}\lesssim\kappa^{-m}\le q$.
+
+If $e^{-L}\le y=y_o\le1$, apply \eqref{eq:outgoing} with $\Lambda=0$
+and convert back by $A=\eta a_m,\ B=b_m/\eta$, now with
+$\eta\ge1$ and $\eta q=y^m\le1$. For a unit original input,
+$W_o$ differs from $-C_m b_m/\eta$ by at most
+$C(r\eta+P_m(y)/\eta)$ in value and rate. Put $H_y=1+|\log y|$.
+The errors in the longitudinal pair, third and fourth coefficients after
+subtracting \eqref{eq:shear} are bounded respectively by
+\[
+ \begin{split}
+ &C\big[rH_y^2+(r\eta+P_m(y)/\eta)H_y\big],\\
+ &C\big[r+(r+P_m(y))H_y/\eta\big],\\
+ &C\big[r+\eta r H_y+\eta^2 r^2\big].
+ \end{split}
+\]
+The term $\eta^2r^2$ comes from the regular column $rjA$ in $W_o$.
+Since $\eta r=q y^m$ and
+$P_m(y)/\eta\lesssim H_y q y^{2\min(m,1)-m}$, each error is at most
+$C(1+L)^2(q+e^{-2L})$. This proves the claimed reference bound at high
+frequencies.
+
+\subsection{Returning to the interior}
+We justify passing through the interface without losing frequency
+uniformity. For $0<\kappa\le1$ both \eqref{eq:cut} and
+\eqref{eq:cutinv} have operator norm $\le Ce^{CL}$ and their differences
+from their reference versions are $\mathcal E_L$. Indeed their only
+divisions use the two controlled pivots. On the input and output cuts
+the scaled free matrices $\mathcal F_\pm Q_x^{-1}$ and their inverses
+have norm $\le Ce^{CL}$. For the longitudinal columns this follows from
+the shift and $x\le e^L$. For the transverse columns at small arguments
+use $z^m/\eta=e^{\mp mL}$ on the corresponding cuts and
+\eqref{eq:bessel}. At large arguments $\eta^{-1}\le e^{mL}$. Use the
+fixed determinants for the inverse. Together with \eqref{eq:energy}
+this proves that the difference of the two scaled transfers is
+$\mathcal E_L$, proving Theorem~\ref{th:cross}.
+
+For $\kappa\ge1$ put $x=x_i\ge1$. The map
+$\mathcal D_{-L}^{-1}\mathcal F_-(x)$ costs $Ce^{CL}\sqrt x$,
+and its difference costs $\mathcal E_L\sqrt x$. In fact
+$p,\beta_1=O(x^{-1/2})$ on the incoming free frame, so the terms
+$\omega c p$ and $\omega c b$ in \eqref{eq:cutinv} are controlled.
+On the outgoing side, when $y=y_o\ge1$, extend the output map to the
+ambient space by computing $p,b$ afresh from $f$ using \eqref{eq:aug}.
+The resulting output $\mathcal F_+(y)^{-1}\mathcal D_L$ costs
+$Ce^{CL}/\sqrt y$ and its difference costs $\mathcal E_L/\sqrt y$.
+Indeed $p,b$ and their coefficient differences have the extra factors
+$1/y$ since $|2\omega c-\sigma N|\ge 2\kappa c$ and
+$\kappa c/y=ce^t$. Apply the large-argument state norm.
+This extension agrees with the output on solutions. Now
+$\sqrt{x/y}=e^L$. When $y<1$, both $x\le e^{2L}$ and $1/y\le e^L$,
+so \eqref{eq:bessel} suffices directly. Subtract the three factors
+of \eqref{eq:act} successively and use \eqref{eq:energy}. This gives
+$\mathcal E_L$ for the high-frequency transfer difference.
+
+\begin{proof}[Conclusion of Theorem~\ref{th:main}]
+Only removal of $Q_x$ for $\kappa\le1$ remains. Both $\eta Q_x$ and
+$\eta Q_x^{-1}$ are bounded. In fact for $x\le1$,
+$\eta(1+|\Lambda|)\lesssim q$ by $\eta=q x^m$. Thus \eqref{eq:cross}
+gives the claimed weighted error relative to
+$Q_x^{-1} O I_x^{-1} Q_x$. To replace $I_x^{-1}$ by the identity,
+observe that $(I_x^{-1}-\id)e_4=0$. On the first three components
+$\eta Q_x$ costs at most $C\eta(1+|\Lambda|)$. Consequently
+\[
+ \norm{(\eta Q_x^{-1})O(I_x^{-1}-\id)(\eta Q_x)}
+     \lesssim \min(1,x^{-m})\,\eta(1+|\Lambda|)
+     \lesssim q.
+\]
+Together with the high-frequency estimates and the construction of the
+quotient this proves the theorem.
+\end{proof}

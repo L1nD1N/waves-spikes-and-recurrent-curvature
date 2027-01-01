@@ -1,0 +1,112 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=27mm,bottom=28mm,headheight=14pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx,fancyhdr,xcolor,booktabs}
+\definecolor{ink}{RGB}{19,48,69}
+\definecolor{link}{RGB}{0,86,94}
+\usepackage[colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Growth of a single constrained wave through recurrent curvature transitions},
+ pdfsubject={Linear perturbations of exceptional vacuum Bianchi VI(-1/9)},
+ pdfauthor={L1nD1N and OpenAI Codex (AI co-author)}}
+\setlength{\emergencystretch}{2em}
+\setlength{\jot}{4pt}
+\setlength{\parskip}{1.5pt plus 1pt minus 1pt}
+\setlength{\parindent}{1.15em}
+\linespread{1.02}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{One wave through recurrent transitions}}
+\fancyhead[R]{\small\color{ink}Exceptional vacuum Bianchi $\VI$}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\VI}{\mathrm{VI}_{-1/9}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\ve}{\varepsilon}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\wt}{\mathcal W}
+\newcommand{\Obs}{\mathcal O}
+\newcommand{\Dq}{\mathcal D}
+\newcommand{\kb}{\mathfrak b}
+\newcommand{\kbp}{\mathfrak p}
+\newcommand{\kbq}{\mathfrak q}
+\newcommand{\WW}{\mathscr W}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\pre}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\hex}[1]{\href{https://hexagonmath.org/pdf/#1}{Hexagon #1}}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\im}{Im}
+\numberwithin{equation}{section}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\color{ink}\LARGE\bfseries Growth of a single constrained wave\\[4pt]
+through recurrent curvature transitions\par}
+\vspace{7pt}
+{\large Exceptional vacuum Bianchi $\VI$ with two spatial symmetries}\\[12pt]
+{\large L1nD1N and OpenAI Codex (AI co-author)}\\[5pt]
+{\small Research manuscript \quad $\cdot$ \quad 31 December 2026}
+\end{center}
+\begin{abstract}
+We follow one solution of the linearized vacuum equations along a single
+oscillatory homogeneous background. The perturbation preserves a marked
+commuting pair of spacelike Killing fields and has a fixed nonzero wave
+number in a logarithmic group coordinate. For almost every exceptional
+Bianchi $\VI$ background we select transverse curvature returns at Hubble
+times $T_j\to\infty$ before choosing any wave. For each frequency and launch
+time, prescribe a point on each returning slice. For almost every incident
+vector, the norm of four real variations at these points tends to infinity
+and, for each $p>1/4$, eventually exceeds $C\sqrt{T_j}/j^p$. Events are
+matched locally by the orbit area and the off-diagonal shape coordinate.
+The full profile allows $p>1/8$.
+
+The proof computes a signed determinant through the entire intervening
+evolution. Two observation maps cancel the small factors in the
+constrained propagator, leaving an accumulated background integral and
+regular endpoint factors. A real minor estimate controls measurements
+at prescribed points. At a launch cut with $W(\tau_0)\ne0$, one
+compact perturbation on the quotient line reproduces the wave throughout
+a prescribed bounded group interval. Here $W$ is the normalized spatial
+derivative of orbit shape. We verify the
+normalized modal theorem in Lean. The spacetime interpretation and the
+cutoff argument are analytic.
+\end{abstract}
+
+\section{The initial value question}\label{sec:intro}
+
+A wave can grow through one curvature transition and decay through the next.
+Arbitrarily large single-step gains can coexist with bounded evolution
+from the initial cut. Prior contraction can reduce the incident wave
+by as much as the next step amplifies it. In an oscillatory cosmology,
+long intervals between transitions also contribute to the arriving data.
+We ask what a fixed initial perturbation does after \emph{all} this
+evolution.
+
+We work in the exceptional vacuum model with a nonzero twist. Retain the
+commuting plane of the homogeneous group and allow dependence on the
+remaining spatial coordinate $\xi\in\R$. Let $k\ne0$ be the frequency of
+$\exp(\ii k\xi)$ and take real parts to obtain a real disturbance.
+We fix the generators of the plane, their orientation convention and
+the twist constants. This specifies the rulers used to compare events.
+The resulting measurements are invariant under relabeling the spatial
+base coordinate. Their interpretation depends on this marking.
+
+\input{statement}
+\input{system}
+\input{propagation}
+\input{measurements}
+\input{returns}
+\input{growth}
+\input{localization}
+\input{discussion}
+\input{references}
+\end{document}

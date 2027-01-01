@@ -1,0 +1,66 @@
+{
+  "Nonlinear.physical_alternative": {
+    "project_nodes": 3940,
+    "audit_roots": 220
+  },
+  "Nonlinear.nonlinear_alternative": {
+    "project_nodes": 3820,
+    "audit_roots": 185
+  },
+  "Nonlinear.dense_null": {
+    "project_nodes": 3352,
+    "audit_roots": 47
+  },
+  "Nonlinear.sharp_dense": {
+    "project_nodes": 2984,
+    "audit_roots": 44
+  },
+  "Nonlinear.physical_returns": {
+    "project_nodes": 417,
+    "audit_roots": 68
+  },
+  "Nonlinear.physical_captured": {
+    "project_nodes": 413,
+    "audit_roots": 66
+  },
+  "Nonlinear.Wedge.returns_physical_rank": {
+    "project_nodes": 521,
+    "audit_roots": 95
+  },
+  "Nonlinear.Wedge.sharp_physical_rank": {
+    "project_nodes": 511,
+    "audit_roots": 92
+  },
+  "Nonlinear.Alternates.signs": {
+    "project_nodes": 180,
+    "audit_roots": 2
+  },
+  "Nonlinear.Layer.modulation_integral": {
+    "project_nodes": 106,
+    "audit_roots": 33
+  },
+  "Nonlinear.Layer.Column.reconstruction": {
+    "project_nodes": 62,
+    "audit_roots": 17
+  },
+  "Nonlinear.Layer.Trajectory.reflection": {
+    "project_nodes": 23,
+    "audit_roots": 11
+  },
+  "Nonlinear.Layer.Trajectory.width_bound": {
+    "project_nodes": 44,
+    "audit_roots": 18
+  },
+  "Nonlinear.Layer.perturbed_law": {
+    "project_nodes": 73,
+    "audit_roots": 20
+  },
+  "Nonlinear.Joint.cancellation": {
+    "project_nodes": 112,
+    "audit_roots": 20
+  },
+  "Nonlinear.Joint.terminal_arc": {
+    "project_nodes": 165,
+    "audit_roots": 42
+  }
+}

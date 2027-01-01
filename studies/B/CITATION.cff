@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript and proof together. The contribution record identifies the roles of the AI systems."
+title: "Growth of a single constrained wave through recurrent curvature transitions"
+authors:
+  - name: "L1nD1N"
+  - name: "OpenAI Codex (AI co-author)"
+abstract: >-
+  We study linearized vacuum perturbations of exceptional Bianchi VI(-1/9)
+  with a fixed marked Killing pair. The signed determinant of constrained
+  transfer gives growth for one nonzero group character and almost every
+  incident vector along a common sequence of transverse returns. The
+  real-event estimate holds at points specified before the input is chosen.
+keywords:
+  - general relativity
+  - spatially homogeneous cosmology
+  - linearized gravity
+  - oscillatory singularities
+  - constrained evolution
+  - Lean 4
+license:
+  - MIT
+  - CC-BY-4.0

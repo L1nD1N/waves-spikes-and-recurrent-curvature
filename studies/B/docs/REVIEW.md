@@ -1,0 +1,19 @@
+# Review record
+
+These are internal adversarial checks performed with separate Codex agents and Gemini Neon. They are distinct from the independent proof-term check with Nanoda and from external academic peer review.
+
+| Objection | Resolution in the manuscript and proof |
+|---|---|
+| A sequence of large single-step gains may have bounded products. | The [free determinant](../paper/propagation.tex) is derived from the exact constrained generator along the full orbit. Multiplication through a cut uses uniqueness, and regularity is only needed for the chosen observations. |
+| A moving spatial origin changes the signed complex determinant. | The [endpoint theorem](../paper/measurements.tex) fixes group phase. In the tilted phase the phase factor is raised to the fourth power. The real-event map [restores the phase](../Proof/Repeated/Event.lean) before taking real parts. |
+| Projecting away a coordinate mode at every cut can change the solution. | [Restore](../Proof/Repeated/Restore.lean) integrates the relabeling coefficient from zero on the initial cut. [Physical](../Proof/Repeated/Physical.lean) checks both reconstruction constraints and rates on that single lift. |
+| Relative measurements can blow up simply because the background tilt is small. | The first instrument retains this qualification. The second matches area and shape. At fixed twist its last row may be replaced by the variation of the logarithmic squared norm of the area gradient, with a constant row change. Its local comparison uses a fixed Killing pair. |
+| A change of Killing basis could mimic a pointwise signal. | The [metric discussion](../paper/localization.tex) includes the constant fiber shear counterexample and specifies what is held fixed. No result for arbitrary changes of the marking is claimed. |
+| A large complex amplitude may have zero real value at a node. | The [minor argument](../Proof/Repeated/Minor.lean) and [affine section estimate](../Proof/Repeated/Slab.lean) control small *real* values on each bounded ball of inputs. Positions precede the exceptional set in [the final theorem](../Proof/Repeated/Event.lean). |
+| The return sequence might be chosen using the perturbation. | [Returns](../Proof/Repeated/Late.lean) depends only on the background. The incident exceptional set is allowed to depend on frequency, launch time and, for point values, the prescribed positions. |
+| A compact cutoff might violate the constraints or miss an unbounded sequence of locations. | The [corollary](../paper/localization.tex) uses a signed root on the initial graph, requires a regular launch and holds on a prescribed bounded group interval. Only the free fields are cut off. The construction is an analytic consequence of the finite radius. |
+| A large input-to-output volume could be mistaken for a growth rate of every individual component. | The [fixed-row result](../Proof/Repeated/Main.lean) has a further subsequence and a hyperplane exclusion. The finite-cut figure illustrates the coexistence of large and small singular values. |
+
+After assembly, separate readers checked the geometric reduction and localization, the quantitative proof and measure restrictions, and the real pointwise connection to the Lean statements. Revisions separated point values from complex coefficients in the displacement formula, stated the regular launch and bounded interval in the abstract and introduction, and specified the time leg of the tetrad and the relative speed in the normalized metric estimate.
+
+The checked dependency paths reach the individual homogeneous attractor theorem and the occupation sampling result. The [verification record](../VERIFICATION.md) identifies which statements the kernels checked. The comparison with recent literature has an [explicit unavailable-source limitation](../PRIOR_ART.md).

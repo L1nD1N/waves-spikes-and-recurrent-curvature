@@ -1,0 +1,139 @@
+def Nonlinear.Exact : Data → ℝ → Prop :=
+fun x ε =>
+  IsOpen (seedStrip x) ∧
+    (∀ p ∈ seedStrip x, Ehlers.SolutionAt (fun z => Ehlers.transfer ε (seedProfile x z)) p) ∧
+      ∀ (t ξ : ℝ), seedGroupPoint x t ξ ∈ seedStrip x
+def Nonlinear.Ehlers.SolutionAt : Ehlers.Profile → Ehlers.Domain → Prop :=
+fun f p =>
+  have a := f p;
+  0 < a.z.im ∧
+    HasDerivAt (fun r => (Ehlers.timeLine f p r).l) (a.N / 2 - 1) 0 ∧
+      ∃ dU eU,
+        Ehlers.Jet (Ehlers.timeLine f p) (Ehlers.V a.U) dU a.M ∧
+          Ehlers.Jet (Ehlers.spaceLine f p) (Ehlers.T a.U) eU (-a.flux) ∧
+            dU = Transition.Tilt.J eU + Transition.Tilt.F a.U a.N
+def Nonlinear.SmoothApproach : (ℕ → Data) → (ℕ → ℝ) → Data → ℝ → Prop :=
+fun y e x ε =>
+  ∀ (k : ℕ) (K : Set ℝ),
+    IsCompact K →
+      TendstoUniformlyOn (fun i => iteratedDeriv k (reading (y i) (e i) 0)) (iteratedDeriv k (reading x ε 0)) atTop K ∧
+        TendstoUniformlyOn (fun i => iteratedDeriv k fun ξ => (initialFields (y i) (e i) ξ).z)
+            (iteratedDeriv k fun ξ => (initialFields x ε ξ).z) atTop K ∧
+          TendstoUniformlyOn (fun i => iteratedDeriv k fun ξ => (initialFields (y i) (e i) ξ).c)
+              (iteratedDeriv k fun ξ => (initialFields x ε ξ).c) atTop K ∧
+            TendstoUniformlyOn (fun i => iteratedDeriv k fun ξ => (initialFields (y i) (e i) ξ).N)
+              (iteratedDeriv k fun ξ => (initialFields x ε ξ).N) atTop K
+def Nonlinear.PhysicalRecurs : Data → Prop :=
+fun x =>
+  ∃ T S q,
+    Repeated.Returns (↑x) T q ∧
+      Tendsto S atTop atTop ∧
+        Tendsto (fun j => orbit (↑x) (S j)) atTop (𝓝 Trap.sharp) ∧
+          ∀ (ε h L K : ℝ),
+            ∀ᶠ (j : ℕ) in atTop,
+              ∀ ξ ≥ L,
+                (Wedge.physical x ε h (T j) ξ).1 < -K ∧
+                  K < (Wedge.physical x ε h (S j) ξ).1 ∧ (ε ≠ 0 → Wedge.physicalWedge x ε h (T j) ξ ≠ 0)
+def Nonlinear.PhysicalTail : Data → Prop :=
+fun x =>
+  ∀ (ε h L K : ℝ),
+    ∀ᶠ (t : ℝ) in atTop, ∀ ξ ≥ L, K < (Wedge.physical x ε h t ξ).1 ∧ (ε ≠ 0 → Wedge.physicalWedge x ε h t ξ ≠ 0)
+def Nonlinear.SpatialFocus : Data → ℝ → ℝ → (ℕ → ℝ) → Prop :=
+fun x ε b T =>
+  have loc := fun j r => Focus.ξ x ε (T j) r;
+  have value := fun r j => invariants x ε (T j) (loc j r);
+  Tendsto (fun j => loc j 0) atTop atBot ∧
+    (∀ (r : ℝ),
+        Tendsto (fun j => (loc j r - loc j 0) / orbit (↑x) (T j) 5) atTop (𝓝 (r / (2 * √3 * b))) ∧
+          Tendsto (fun j => loc j r - loc j 0) atTop (𝓝 0) ∧
+            Tendsto (fun j => reading x ε (T j) (loc j r)) atTop (𝓝 (Ehlers.spin (phaseModel r) ![-1, √3 * b, 0, 0])) ∧
+              Tendsto (value r) atTop (𝓝 (Wedge.scalars (limitJet (frameCenter b) (phaseModel r))))) ∧
+      Tendsto (value 0) atTop (𝓝 (210, 0)) ∧
+        Tendsto (value (-1)) atTop (𝓝 (-12, -102)) ∧ Tendsto (value 1) atTop (𝓝 (-12, 102))
+def Nonlinear.Wedge.physical : Data → ℝ → ℝ → ℝ → ℝ → ℝ × ℝ :=
+fun x ε h t ξ => Real.exp (2 * Wedge.chi x ε h t ξ) • Wedge.scalars (Wedge.actualJet x ε t ξ)
+def Nonlinear.Wedge.physicalWedge : Data → ℝ → ℝ → ℝ → ℝ → ℝ :=
+fun x ε h t ξ => Wedge.det (deriv (fun u => Wedge.physical x ε h u ξ) t) (deriv (Wedge.physical x ε h t) ξ)
+def Nonlinear.Wedge.actualJet : Data → ℝ → ℝ → ℝ → Transition.Curved.Jet :=
+fun x ε t ξ =>
+  have f := Wedge.profile x ε;
+  have y := seedGroupPoint x t ξ;
+  ((f y).U, -√(f y).N, deriv (fun r => (Ehlers.spaceLine f y r).U) 0)
+def Nonlinear.Gate.Quiet : Vec → Prop :=
+fun x => Tendsto (orbit x) atTop (𝓝 Trap.sharp)
+Nonlinear.dense_null : Dense {x | Gate.Quiet ↑x} ∧ volume {x | x ∈ luData ∧ Gate.Quiet x} = 0
+Nonlinear.sharp_approximation (x : Data) :
+  ∃ y, Tendsto y atTop (𝓝 x) ∧ ∀ (n : ℕ), Tendsto (orbit ↑(y n)) atTop (𝓝 Trap.sharp)
+Nonlinear.nonlinear_alternative :
+  ∀ᵐ (z : Vec),
+    z ∈ luData →
+      ∃ x,
+        ↑x = z ∧
+          (∀ (ε : ℝ), Exact x ε) ∧
+            Recurs x ∧
+              Alternates x ∧
+                (∃ b T, (b = 1 ∨ b = -1) ∧ Tendsto T atTop atTop ∧ ∀ (ε : ℝ), 0 < ε * b → SpatialFocus x ε b T) ∧
+                  ∃ y,
+                    Tendsto y atTop (𝓝 x) ∧
+                      (∀ (n : ℕ),
+                          y n ≠ x ∧ Gate.Quiet ↑(y n) ∧ Settles (y n) ∧ PositiveTail (y n) ∧ ¬Alternates (y n)) ∧
+                        ∀ (ε : ℝ) (e : ℕ → ℝ),
+                          Tendsto e atTop (𝓝 ε) → SmoothApproach y e x ε ∧ ∀ (n : ℕ), Exact (y n) (e n)
+Nonlinear.physical_alternative :
+  ∀ᵐ (z : Vec),
+    z ∈ luData →
+      ∃ x,
+        ↑x = z ∧
+          (∀ (ε : ℝ), Exact x ε) ∧
+            PhysicalRecurs x ∧
+              ∃ y,
+                Tendsto y atTop (𝓝 x) ∧
+                  (∀ (n : ℕ), y n ≠ x ∧ Gate.Quiet ↑(y n) ∧ PhysicalTail (y n)) ∧
+                    ∀ (ε : ℝ) (e : ℕ → ℝ), Tendsto e atTop (𝓝 ε) → SmoothApproach y e x ε ∧ ∀ (n : ℕ), Exact (y n) (e n)
+Nonlinear.Wedge.returns_limit.{u_1} {ι : Type u_1} {l : Filter ι} {ξ : ι → ℝ} {L ε : ℝ} (x : Data) (h : ℝ) {T : ℕ → ℝ}
+  {q : State} {j : ι → ℕ} (hε : ε ≠ 0) (hr : Repeated.Returns (↑x) T q) (hj : Tendsto j l atTop)
+  (hξ : ∀ᶠ (i : ι) in l, L ≤ ξ i) :
+  Wedge.Limit x ε h (fun i => T (j i)) ξ l (-441 / 256, -2025 / 64 * (q 4 / (12 * √3 / 25))) (-172257552 / 2401)
+Nonlinear.Wedge.sharp_limit.{u_1} {ι : Type u_1} {l : Filter ι} {t ξ : ι → ℝ} {L ε : ℝ} (x : Data) (h : ℝ) (hε : ε ≠ 0)
+  (ho : Tendsto (orbit ↑x) atTop (𝓝 Trap.sharp)) (ht : Tendsto t l atTop) (hξ : ∀ᶠ (i : ι) in l, L ≤ ξ i) :
+  Wedge.Limit x ε h t ξ l (9312 + 5376 * √3, 0) (-96)
+Nonlinear.Layer.modulation_integral {p : ℝ → Layer.Point} {Γ a d : ℝ → ℝ} {s t : ℝ} (j : ∀ u ∈ uIcc s t, Layer.Jet p u)
+  (l : ∀ u ∈ uIcc s t, Layer.Column p Γ a d u) (h : ∀ u ∈ uIcc s t, (p u).Interior) (ha : ∀ u ∈ uIcc s t, a u ≠ 0)
+  (ε : ℝ) (upper : ℝ → Bool) (im : IntervalIntegrable (fun u => (p u).dm) volume s t)
+  (ib : IntervalIntegrable (fun u => Layer.clockError (upper u) p u) volume s t)
+  (ig : IntervalIntegrable (Layer.seedError p Γ a d) volume s t) :
+  (p t).m - (p s).m = ∫ (u : ℝ) in s..t, (p u).dm ∧
+    (p t).clock ε t - (p s).clock ε s = ∫ (u : ℝ) in s..t, Layer.clockError (upper u) p u ∧
+      Layer.seed a d t - Layer.seed a d s = ∫ (u : ℝ) in s..t, Layer.seedError p Γ a d u
+Nonlinear.Layer.Column.reconstruction {p : ℝ → Layer.Point} {Γ a d : ℝ → ℝ} {t s : ℝ} (hst : s ≤ t)
+  (jets : ∀ u ∈ Icc s t, Layer.Jet p u) (cols : ∀ u ∈ Icc s t, Layer.Column p Γ a d u)
+  (pos : ∀ u ∈ Icc s t, 0 < (p u).R) (hX : (p s).R + (p s).X ≠ 0) (hΓ : Γ s = 0) (ha : a s = 1)
+  (hd : d s = (p s).W / ((p s).R + (p s).X)) (ht : a t ≠ 0) :
+  (p t).X = (p t).R * ((1 - Layer.profile Γ a d t ^ 2) / (1 + Layer.profile Γ a d t ^ 2)) ∧
+    (p t).W = (p t).R * (2 * Layer.profile Γ a d t / (1 + Layer.profile Γ a d t ^ 2))
+Nonlinear.Layer.Trajectory.reflection {m M : ℝ} {r : ℝ → ℝ} (h : Layer.Trajectory m M r) :
+  Tendsto r atBot (𝓝 m) ∧ Tendsto r atTop (𝓝 (4 / m))
+Nonlinear.Layer.Trajectory.width_bound {m M : ℝ} {r : ℝ → ℝ} (h : Layer.Trajectory m M r) {Γ : ℝ → ℝ} {D E s t : ℝ}
+  (hD : 0 < D) (herr : |Γ t - Γ s - ∫ (v : ℝ) in s..t, r v| ≤ E) :
+  |Real.log (1 / Layer.width Γ D t) - Real.log (1 / Layer.width Γ D s) - Layer.twoSlopes m M (t - s)| ≤
+    E + Layer.allowance m M (r s)
+Nonlinear.Layer.perturbed_law {p : ℝ → Layer.Point} {Γ : ℝ → ℝ} {s t : ℝ} (j : ∀ u ∈ uIcc s t, Layer.Jet p u)
+  (h : ∀ u ∈ uIcc s t, (p u).Interior) (dΓ : ∀ u ∈ uIcc s t, HasDerivAt Γ (p u).R u)
+  (im : IntervalIntegrable (Layer.projectedError p Γ Layer.Point.m Layer.Point.dm s) volume s t)
+  (iM : IntervalIntegrable (Layer.projectedError p Γ Layer.Point.M Layer.Point.dM s) volume s t) :
+  Real.exp (2 * (Γ t - Γ s - (t - s))) =
+    ((p t).m * Layer.weight p Γ Layer.Point.M Layer.Point.dM s t -
+        (p t).M * Layer.weight p Γ Layer.Point.m Layer.Point.dm s t) /
+      (p t).gap
+Nonlinear.Joint.cancellation {f : Ehlers.Profile} {p : Ehlers.Domain} (h : Joint.Regular f p) :
+  Joint.TimeAt (Joint.corrected f) p (Joint.spatial (Joint.residual f) p)
+Nonlinear.Joint.terminal_arc {f : Ehlers.Profile} {b K M T : ℝ} (hK : 0 ≤ K) (hM : 0 ≤ M) (hb : 0 < b)
+  (ha : b ≤ Joint.arc K M) (ht : 0 ≤ T) (h : ∀ θ ∈ Icc (-b) b, ∀ t ∈ Icc 0 T, Joint.Smooth f (t, θ))
+  (hx : ∀ θ ∈ Icc (-b) b, 1 ≤ Joint.X f (T, θ)) (hc : ∀ θ ∈ Icc (-b) b, Joint.C f (T, θ) ≤ 1)
+  (ho : ∀ θ ∈ Icc (-b) b, 1 / 3 ≤ Joint.slope f (T, θ) ∧ Joint.slope f (T, θ) ≤ M)
+  (he : ∀ θ ∈ Icc (-b) b, Joint.budget f (T, θ) ≤ K) (hw : |Joint.ω f (T, 0)| ≤ b / 12) (θ : ℝ) :
+  θ ∈ Icc (-b) b →
+    |Joint.momentum f (T, θ)| ≤ K ∧
+      |Joint.W f (T, θ) / (2 * Joint.radius f (T, θ) * Joint.Λ f (T, θ)) *
+            (Joint.ω f (T, θ) - Joint.Λ f (T, θ) * Joint.W f (T, θ) / (Joint.radius f (T, θ) + Joint.X f (T, θ)))| <
+        1 / 2

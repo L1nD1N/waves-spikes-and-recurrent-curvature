@@ -1,0 +1,132 @@
+\section{Constrained evolution through the gaps}\label{sec:prop}
+\subsection{One lift of the quotient solution}
+
+We recall the quotient of \cite{wave} in fixed logarithmic units.
+Initially use the tilted phase $e^{w\theta}$, where $w=\ii k$ and $k$
+is real and nonzero. Put
+\[
+ \begin{gathered}
+  (v,g_1,l)=(\delta U,\delta\mu,\delta\log c),\qquad
+  p=\delta P,\qquad q=e^P\delta Q,\\
+  D_k=w+\lambda,\qquad E_k=w-N/2,\qquad H=W+\sigma Y.
+ \end{gathered}
+\]
+These are amplitudes after removing the phase. In particular the mode
+variable for the second shape field is weighted by the background $e^P$.
+Using \eqref{eq:red} and \eqref{eq:momentum} gives
+\begin{equation}\label{eq:full}
+\begin{aligned}
+ (I+\sigma J)\dot v&=w\sigma Jv+F_Uv+NUg_1-\sigma l JB,\\
+ \dot g_1&=-U\cdot v/2+Ng_1/2,\qquad \dot l=Ng_1,\\
+ 0&=(JU+\sigma U)\cdot v+2\sigma E_k g_1-2\sigma M l .
+\end{aligned}
+\end{equation}
+Here $F_U$ holds $N$ fixed. The reconstruction constraints and rates are
+\begin{equation}\label{eq:shapes}
+\begin{aligned}
+ w\sigma p&=v_Z-Zl+\sigma v_X,&
+ \dot p&=v_X,\\
+ (w+3)\sigma q&=v_W-Wl+\sigma v_Y-Hp,&
+ \dot q&=(1+X)q+v_Y-Yp .
+\end{aligned}
+\end{equation}
+The shift by $3$ comes from $P_\theta|_u=-3$. The spatial constraints
+determine both primitives since $w(w+3)\sigma\ne0$. They give the
+displayed rates at every time. For example, differentiating the first
+constraint and using the $Z$ component of \eqref{eq:full} leaves
+$w\sigma(\dot p-v_X)=0$. With this identity the derivative of the
+second leaves $(w+3)\sigma(\dot q-(1+X)q-v_Y+Yp)=0$.
+Equivalently one can evolve the two rates and use propagation of $Z_0,W_0$.
+
+The spatial relabeling line is spanned by $(B,M,D_k)$. In fact a
+pullback by $\psi(\theta)\partial_\theta|_s$ contributes the negative
+of this column times the Fourier amplitude of $\psi$. The column solves
+\eqref{eq:full} by covariance, or by differentiating
+\eqref{eq:background}. Write
+\[
+       \eta=l/D_k,\qquad f=v-\eta B,\qquad \kb=g_1-\eta M .
+\]
+Then the constraint and evolution on the four-dimensional quotient take
+the form
+\begin{align}
+ \kb&=-\frac{(JU+\sigma U)\cdot f}{2\sigma E_k},
+       &\dot\eta&=N\kb/D_k,\label{eq:read}\\
+ (I+\sigma J)\dot f&=w\sigma J f+F_U f+N\kb(U-F/D_k).
+       \label{eq:f}
+\end{align}
+In particular the representative with $l=0$ at any one cut has shape
+primitives
+\begin{equation}\label{eq:shapes0}
+ \kbp=\frac{f_Z+\sigma f_X}{w\sigma},\qquad
+ \kbq=\frac{f_W+\sigma f_Y-H\kbp}{(w+3)\sigma}.
+\end{equation}
+
+\begin{lemma}[Global modal reconstruction]\label{lem:lift}
+For every interior orbit, finite $\tau_0$, $k\ne0$ and $v_0\in\C^4$,
+the initial condition $(v,g_1,l)=(v_0,\kb(v_0),0)$ yields a unique
+solution of \eqref{eq:full}--\eqref{eq:shapes} on the entire Hubble
+time line. Its quotient solves \eqref{eq:read}--\eqref{eq:f}.
+\end{lemma}
+\begin{proof}
+Both $|D_k|$ and $|E_k|$ are at least $|k|$, and
+$(I+\sigma J)^{-1}=(I-\sigma J)/L_0$. Multiplying the tilted rates
+by $\gamma$ gives continuous linear equations on every compact Hubble
+time interval. The full evolution preserves its constraint by the
+linearized $\mathcal C$ identity. Project it by the displayed formulas.
+Since $\dot D_k=NM$, $\dot l=Ng_1$ gives $\dot\eta=N\kb/D_k$.
+Subtracting the relabeling solution and its coefficient derivative gives
+\eqref{eq:f}. Conversely the reduced solution and the integral of
+$\dot\eta$ with $\eta(\tau_0)=0$ reproduce the full solution by uniqueness
+of the reduced equation and this scalar integral. Equations
+\eqref{eq:shapes} give the primitives. Uniqueness on overlaps gives
+one solution for all finite times. Replacing it at every cut by
+$(f,\kb,0)$ would generally violate $\dot l=Ng_1$.
+\end{proof}
+
+\subsection{The signed determinant}
+
+In group phase, multiply the tilted amplitude by
+$e^{w(\Phi(\tau)-\Phi(\tau_0))}$. This fixes the incident phase origin.
+Let $A_u$ be the generator in $u$ obtained from \eqref{eq:f} by adding
+$w\sigma^2I/L_0$. Write $\mathcal F(t,s_0)$ for the propagator with
+Hubble-time generator $\gamma A_u$, from Hubble time $s_0$ to $t$.
+The variable $s_0$ here denotes a time, distinct from the area label $s$.
+
+\begin{lemma}[Free determinant]\label{lem:det}
+With all background factors evaluated at the indicated time, set
+\begin{equation}\label{eq:weight}
+    \wt_k(t)= e^{2S(t)}\left(\frac{a}{\Delta}\right)^2
+                  \frac{E_k}{D_k}.
+\end{equation}
+Then $\det_{\C}\mathcal F(t,s_0)=\wt_k(t)/\wt_k(s_0)$
+on every interior orbit.
+\end{lemma}
+\begin{proof}
+For the part independent of $\kb$, $\tr F_U=2N-2$ and
+$\tr(JF_U)=0$. The trace of the principal part is
+$-4w\sigma^2/L_0$ in the tilted phase and cancels the phase correction.
+The remaining term has rank at most one. Since
+$(JU+\sigma U)^{\mathsf T}(I+\sigma J)^{-1}=(JU)^{\mathsf T}$,
+its trace is
+\[
+ -\frac{N}{2\sigma E_k}\,JU\cdot(U-F/D_k)
+ =-\frac{2NM}{E_k}\left(1-\frac{N-1}{2D_k}\right)
+ =-\frac{NM}{E_k}-\frac{NM}{D_k}.
+\]
+We used \eqref{eq:background}, the flux identity following
+\eqref{eq:momentum} and $D_k-E_k=N-1$. Consequently
+\begin{equation}\label{eq:trace}
+ \tr A_u=\frac{2N-2}{L_0}-\frac{NM}{E_k}-\frac{NM}{D_k}.
+\end{equation}
+Using $S'=2\rho$ and \eqref{eq:dprime}, one obtains
+\[
+  2S'+2a'/a-2\Delta'/\Delta=(2N-2)d,\quad
+  E_k'=-\gamma NM,\qquad D_k'=\gamma NM .
+\]
+Thus $\wt_k'/\wt_k=\gamma\tr A_u$ without choosing a complex logarithm.
+Liouville's formula and the identity initial matrix prove the claim.
+\end{proof}
+
+The free determinant still contains $a^2$. At the returns of interest
+$a$ tends to zero. The observation Jacobians determine whether any
+expansion survives in measured coordinates.

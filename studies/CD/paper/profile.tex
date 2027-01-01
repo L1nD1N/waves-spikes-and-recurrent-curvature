@@ -1,0 +1,117 @@
+\section{Where the spatial contrast goes}\label{sec:escape}
+
+The convergence on each right half-line admits a geometric
+complement. We describe a sequence of spatial profiles on the
+\emph{same} recurrent solution. Their location explains why the
+half-line in the preceding results cannot be replaced by the full
+spatial line.
+In this section $u$ denotes the signed spatial profile coordinate
+$(1+\epsilon\omega)/(\epsilon\Lambda)$, replacing the earlier notation
+for tilted time. We retain the original spacetime orientation for
+both signs of $b$.
+
+\begin{theorem}\label{thm:escape}
+Let $B_j,b$ be as in \eqref{eq:three} and fix $\epsilon b>0$.
+Put $a_j=a(B_j)$ and use a subscript $0$ for evaluation at $\xi=0$.
+For $u$ in any fixed compact interval, the following positions are
+well defined for large $j$:
+\begin{equation}\label{eq:placement}
+ \xi_j(u)=\tfrac14\log\{\epsilon(\Lambda_0(B_j)u-\omega_0(B_j))\}.
+\end{equation}
+Then $\xi_j(0)\to-\infty$ and
+\[
+  \frac{\xi_j(u)-\xi_j(0)}{a_j}\longrightarrow
+       \frac{u}{2\sqrt3\,b}.
+\]
+On these cuts, let $(F,G)$ be the lapse-normalized scalars of
+\eqref{eq:weyl}. Their limiting profile is
+\begin{equation}\label{eq:profile}
+ \begin{split}
+ F_\infty(u)&=\frac{6(u^8-26u^6+460u^4-502u^2+35)}{(1+u^2)^4},\\
+ G_\infty(u)&=\frac{12u(u^6-85u^4+323u^2-103)}{(1+u^2)^4}.
+ \end{split}
+\end{equation}
+Convergence holds with each fixed number of $u$ derivatives on
+compact sets. In particular at the center the pair tends to $(210,0)$,
+whereas at $u=\pm1$ it tends to $(-12,\pm102)$.
+The curvature pair has rank two at the centers for large $j$.
+Figure~\ref{fig:profile} shows the two limiting functions.
+\end{theorem}
+
+\input{figure}
+
+\begin{proof}
+Write $\nu_0=\sqrt3\,b_H/(2a)$. At these positions
+\[
+ \epsilon\Lambda=(u+\nu_0)^{-1},\qquad
+ f=\epsilon\Lambda(u+\ii),\qquad h=(u-\ii)/(u+\ii).
+\]
+Since $a_j\nu_0(B_j)\to\sqrt3\,b/2$, the logarithm in
+\eqref{eq:placement} has positive argument eventually, and that
+argument tends to zero by \eqref{eq:decay}. Subtracting the center
+amounts to taking $\frac14\log(1+u/\nu_0)$, giving the width limit.
+For differentiation extend $u=(1+\epsilon\omega)/(\epsilon\Lambda)$
+to the surrounding spacetime. The exact identities
+\[
+ Eu=Y-uZ,\qquad
+ \partial_\tau u=2\sqrt3\, n+2(1+x)u,\qquad
+ \partial_\xi u=4(u+\nu_0)
+\]
+follow from the potential equations. With $v_0=\sqrt3\,b$ the seed
+$U$ tends to $(-1,v_0,0,0)$ and $EU\to0$. Thus the transformed
+$U$ and $E\widehat U$ tend respectively to
+\[
+  U_\infty=(X,-v_0 X,v_0 W,W),\qquad v_0\partial_u U_\infty,
+  \qquad X=\frac{1-u^2}{1+u^2},\quad W=\frac{-2u}{1+u^2}.
+\]
+The seed $N$ tends to zero. All these statements are smooth
+on compact $u$ sets, by the explicit rational formulas. Substitution
+into \eqref{eq:tidal}--\eqref{eq:weyl} yields \eqref{eq:profile}.
+The accompanying symbolic calculation also evaluates the full tensor
+directly in the limiting metric of the companion article at its
+central time and parameter $\sqrt3$. This is an algebraic comparison
+of profiles. The parameters in that article's resolving existence
+theorem lie near $3$.
+
+For the last assertion work at $(\tau,u)=(B_j,0)$. At the
+limiting frame transition one has $z_H=n=r=a=0$ and
+$3b_H^2=3-x^2$. The limiting center jet has
+\[
+ \widehat X=1+x,\quad\widehat Y=-\sqrt3 b_H,\quad
+ \widehat Z=\widehat W=0,\qquad
+ E\widehat U=(0,0,-6b_H^2,-2(1+x)\sqrt3 b_H).
+\]
+At this jet $F=6(2x+5)(4x+7)$ by the same calculation.
+Time differentiation at fixed $u$ is legitimate here. The expression
+for $E\widehat U$ uses $Eu=Y-uZ$, so it and $F$ are smooth functions
+of the state and $u$ near the limiting transition. No derivative of
+$b_H/a$ enters. The limiting state vector field is tangent to the
+frame transition, with $x'=-6$ at $x=0$. Hence
+$\partial_\tau F\to-6\cdot204$ at fixed $u=0$.
+Also $\partial_\tau\xi|_u=-(\partial_\tau u)/(\partial_\xi u)\to0$.
+From $f=\epsilon\Lambda(u+\ii)$ and \eqref{eq:chi}, at these centers
+\[
+ \partial_\tau\widehat\chi|_u\to10,\quad
+ \partial_\tau\ell_K|_u\to 20-6\cdot204/210=496/35,\qquad
+ \partial_u\ell_K\to0 .
+\]
+The other row has bounded time derivative and
+$\partial_u L_2\to-206/35$. This gives a nonzero limiting determinant
+in $(\tau,u)$, whose change of coordinates at every finite center
+is invertible.
+\end{proof}
+
+There is an absolute scale attached to \eqref{eq:placement}.
+The transverse proper length on the $\tau=B_j$ slice between
+$u_1<u_2$, divided by $a_j/\HH(B_j)$, tends to
+\[
+ \frac13\int_{u_1}^{u_2}\sqrt{1+u^2}\,\dd u .
+\]
+Indeed the length element is $|f|\,|\dd\xi|/(\HH a)$ and
+$|\partial_u\xi|=1/(4|u+\nu_0|)$.
+At the center $\widehat{\mathcal N}=|f|/(\HH\sqrt\Delta)$ is
+asymptotic to $a_j/(\sqrt3\HH(B_j))$. The length is therefore of
+the order of the central curvature radius $|\mathcal K|^{-1/4}$.
+These slices do not give repeated concentration on a fixed compact
+interval. The center escapes, even though its physical contrast
+remains visible on its own scale.

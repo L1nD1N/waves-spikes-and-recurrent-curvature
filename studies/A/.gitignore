@@ -1,0 +1,14 @@
+Proof/.lake/
+__pycache__/
+*.pyc
+paper/*.aux
+paper/*.log
+paper/*.out
+*.ndjson
+*.zip
+.venv/
+scratch/
+agents/
+review/
+lit/
+local/

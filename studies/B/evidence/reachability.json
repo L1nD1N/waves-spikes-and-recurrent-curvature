@@ -1,0 +1,38 @@
+{
+  "Repeated.pointwise_instability": {
+    "project_nodes": 1872,
+    "audit_roots": 119
+  },
+  "Repeated.repeated_instability": {
+    "project_nodes": 1838,
+    "audit_roots": 105
+  },
+  "Repeated.single_wave": {
+    "project_nodes": 1828,
+    "audit_roots": 104
+  },
+  "Repeated.Returns.one_channel": {
+    "project_nodes": 455,
+    "audit_roots": 69
+  },
+  "Repeated.two_passages": {
+    "project_nodes": 292,
+    "audit_roots": 29
+  },
+  "Repeated.finite_passages": {
+    "project_nodes": 259,
+    "audit_roots": 36
+  },
+  "Repeated.partition_chi": {
+    "project_nodes": 293,
+    "audit_roots": 43
+  },
+  "Repeated.partition_pair": {
+    "project_nodes": 306,
+    "audit_roots": 45
+  },
+  "Repeated.horizon": {
+    "project_nodes": 601,
+    "audit_roots": 7
+  }
+}

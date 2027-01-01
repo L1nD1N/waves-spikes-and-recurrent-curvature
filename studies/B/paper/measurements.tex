@@ -1,0 +1,158 @@
+\section{Two measurements and an endpoint law}\label{sec:obs}
+\subsection{Local matching by area and shape}
+
+The Jacobian of the two event labels in the areal frame, with its second
+row scaled, is
+\[
+   \begin{pmatrix}Ds&Es\\e^PDQ&e^PEQ\end{pmatrix}
+       =\begin{pmatrix}1&0\\Y&W\end{pmatrix}.
+\]
+Thus $W\ne0$ suffices for a local inverse. For a scalar $A$ the variation
+at matching values is
+\begin{equation}\label{eq:matched}
+  \Dq A=\delta A-\delta s\,DA-\frac{e^P\delta Q-Y\delta s}{W}EA .
+\end{equation}
+All variations here are point values. Solving for the infinitesimal
+displacement gives this formula, in which changes of base coordinates cancel. In areal gauge $\delta s=0$.
+In particular $\Dq\chi=\Dq P-2\Dq\mu$ for fixed $K$.
+We apply the matching separately near each event. No global
+one-to-one property of $(s,Q)$ is needed.
+
+For $A=(P,X,W,\mu)$ the background spatial derivatives are
+$EA=-\sigma(X+4,B_X,B_W,M)$. Hence the complex coefficient of
+\eqref{eq:Rintro} in the tilted phase is
+\begin{equation}\label{eq:pair}
+   (p,v_X,v_W,g_1)+\frac{\sigma q}{W}(X+4,B_X,B_W,M).
+\end{equation}
+Subtracting $\eta(B,M,D_k)$ from the lift subtracts
+$\eta(X+4,B_X,B_W,M)$ from the first vector and adds $\eta$ to
+$\sigma q/W$ by \eqref{eq:shapes} and \eqref{eq:background}.
+This gives the linear map on the quotient
+\begin{equation}\label{eq:OQ}
+ \Obs_Q f=(\kbp,f_X,f_W,\kb)+
+                \frac{\sigma\kbq}{W}(X+4,B_X,B_W,M).
+\end{equation}
+Its expression on the full lift in \eqref{eq:pair} uses no inverse
+power of $\sigma$ or $N$.
+
+\subsection{A level of the logarithmic area gradient}
+
+Let $A_\chi=D\chi=4+X-2M$ on the background. Use the level of
+$\chi$ passing through the specified point when $A_\chi\ne0$.
+Along the background, $E\chi=-\sigma A_\chi$ and
+$V=-E\chi/D\chi=\sigma$. We observe
+$\mathcal L=\delta_\chi(X,W,\mu,\log|V|)$.
+The minus displacement in $u$ at fixed $\theta$ is
+$T=(p-2g_1)/A_\chi$. Varying $E\chi$ gives
+\[
+  w\sigma(p-2g_1)-\sigma\delta(D\chi)-\sigma l A_\chi .
+\]
+The term in $\delta(D\chi)$ cancels in the ratio defining $V$.
+The fourth entry at the displaced point is therefore
+$l-(w+\lambda)T$. Subtracting $\eta$ times the relabeling column
+changes $T$ to $T-\eta$, leaving all four entries unchanged. In the
+representative with $l=0$ the complex observation map is
+\begin{equation}\label{eq:Ochi}
+ \Obs_\chi f=(f_X-B_X T,\ f_W-B_W T,\ \kb-MT,\ -D_kT),
+       \qquad T=(\kbp-2\kb)/A_\chi .
+\end{equation}
+
+On the background level $u=u_j$, choose $y=s-u_j=\theta$ with the
+original phase origin. Differentiation along a level with respect to $s$
+is $D+E/V$. The background values of the four observed fields are
+constant on each such level, so the first variations are independent
+of a tangential shift. If $b$ is any one tilted coefficient, the real
+signal $h(y)=\re(e^{\ii ky}b)$ satisfies
+\begin{equation}\label{eq:decode}
+        b=e^{-\ii k y}\big(-h''(y)/k^2-\ii h'(y)/k\big).
+\end{equation}
+The derivatives here are with respect to $y$. This is a relative
+instrument. In particular $V\to0$ at the selected returns and a unit
+of $y$ need not have bounded physical length in rescaled units.
+
+\subsection{Observation determinants}
+
+\begin{lemma}\label{lem:optical}
+In the input order $(f_X,f_Y,f_Z,f_W)$ and the displayed output orders,
+\begin{align}
+  \det\Obs_\chi&=\frac{H D_k}{2\sigma^2 w E_k A_\chi},
+        &\det\Obs_Q&=\frac{(W^2+\sigma^2 Z^2)D_k}
+                     {2\sigma^2 w E_k(w+3)W}.\label{eq:obsdet}
+\end{align}
+The first formula requires $A_\chi\ne0$ and the second $W\ne0$.
+The respective maps are invertible when $A_\chi H\ne0$ and $W\ne0$.
+\end{lemma}
+\begin{proof}
+For the level map, the determinant of $f\mapsto(f_X,f_W,\kb,\kbp)$
+is $-H/(2\sigma^2 w E_k)$ by \eqref{eq:read} and
+\eqref{eq:shapes0}. Replacing $\kbp$ by $T$, subtracting multiples of $T$
+and multiplying the last row by $-D_k$ contributes $-D_k/A_\chi$.
+
+For the pair map set $z=\sigma\kbq/W$. The change
+$f\mapsto(\kbp,f_X,f_W,z)$ has determinant $-1/[w(w+3)W]$.
+In these coordinates replace the first three entries by the first
+three outputs of \eqref{eq:OQ}, keeping $z$ fixed. This has determinant
+one. The remaining factor is the fourth output when these three outputs
+vanish and $z=1$. Then $\kbp=-(X+4)$, $f_X=-B_X$, $f_W=-B_W$.
+Reconstruction gives
+\[
+ f=-B+D_k(0,W/\sigma,Z,0).
+\]
+Indeed $B_Z+\sigma B_X=\lambda Z$ and
+$B_W+\sigma B_Y-H(X+4)=(\lambda-3)W$, using $Z=-\sigma(X+4)$.
+Write $J_0=JU+\sigma U$. By the background and flux identities
+$J_0\cdot B=2\sigma M(N-1)$ and $XZ+YW=2\sigma M$.
+Consequently
+\begin{align*}
+ \kb+M
+ &=\frac{2\sigma M(N-1+E_k)
+       -D_k\big(HW/\sigma+(X+\sigma Z)Z\big)}{2\sigma E_k}\\
+ &=-\frac{D_k(W^2+\sigma^2 Z^2)}{2\sigma^2 E_k}.
+\end{align*}
+Multiplication gives the second determinant. Its numerator has a positive
+real factor when $W\ne0$, even if $H=0$.
+\end{proof}
+\subsection{Propagation between measurements}
+
+Write $i=\chi,Q$ and define the regular endpoint factors
+\begin{equation}\label{eq:boundary}
+   B_\chi^*=\frac{H d^2}{A_\chi\Delta^2},\qquad
+   B_Q^*=\frac{(W^2+\sigma^2 Z^2)d^2}{W\Delta^2}.
+\end{equation}
+The measured-to-measured map in group phase is
+$\mathcal T_i(t,s_0)=\Obs_i(t)\mathcal F(t,s_0)\Obs_i(s_0)^{-1}$.
+For an incident free vector put
+$\mathcal M_i(t,s_0)=\Obs_i(t)\mathcal F(t,s_0)$.
+
+\begin{theorem}[Exact endpoint law]\label{th:transport}
+On any interior orbit let $k\ne0$. At cuts regular for the chosen map,
+\begin{align}
+  \det_{\C}\mathcal T_i(t,s_0)
+    &=e^{2(S(t)-S(s_0))}\frac{B_i^*(t)}{B_i^*(s_0)},\label{eq:law}\\
+  \det_{\C}\mathcal M_i(t,s_0)
+    &=e^{2S(t)}\frac{B_i^*(t)}{C_i\wt_k(s_0)},\quad
+          C_\chi=2w,\quad C_Q=2w(w+3).\label{eq:lawfree}
+\end{align}
+For \eqref{eq:lawfree} only the final observation must be defined.
+For any finite sequence of regular cuts $t_0,\dots,t_m$,
+\begin{equation}\label{eq:partition}
+ \mathcal T_i(t_m,t_{m-1})\cdots\mathcal T_i(t_1,t_0)
+   =\mathcal T_i(t_m,t_0).
+\end{equation}
+No observation condition is imposed between cuts.
+\end{theorem}
+\begin{proof}
+Lemmas~\ref{lem:det} and \ref{lem:optical} give
+$\wt_k\det\Obs_i=e^{2S}B_i^*/C_i$ since $a^2/\sigma^2=d^2$.
+This proves both identities. At one intermediate cut the observation
+matrix cancels its own inverse, and uniqueness composes the two free
+evolutions. Induction proves \eqref{eq:partition}. The free propagator
+itself composes at arbitrary cuts.
+\end{proof}
+The complex determinant in \eqref{eq:law} is independent of frequency,
+although the entries need not be. In the original tilted phase both
+determinants acquire the factor
+$\exp(-4w\int_{s_0}^t a^2/d\,\dd\tau)$ of unit modulus. Signs in
+\eqref{eq:law} matter. For example $H=2\sqrt3\,n/d$ changes sign
+when the curvature variable changes sign. Using an inverse observation
+continuously through such a zero would be invalid.

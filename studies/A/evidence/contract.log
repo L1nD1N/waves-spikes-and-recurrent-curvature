@@ -1,0 +1,785 @@
+Transition.Areal.area_vacuum_of_initial_constraints {P Q : Transition.Areal.Scalar} {u : Transition.Areal.Fields}
+  {G H : Transition.Areal.Scalar} {K : ℝ} {Ω : Set Transition.Areal.Point} (he : Transition.Areal.Evolves u Ω)
+  (hr : Transition.Areal.Reconstructs u Ω P Q) (hK : K ≠ 0) (hs : Transition.Areal.Shifts u Q G H K Ω)
+  (hi : Transition.Areal.Anchored u P Q Ω) (hc : ∀ p ∈ Ω, DifferentiableAt ℝ u.c p)
+  (hG : ∀ p ∈ Ω, DifferentiableAt ℝ G p) (hH : ∀ p ∈ Ω, DifferentiableAt ℝ H p) (q : Transition.Areal.Point) :
+  q ∈ Transition.Areal.areaPoint '' Ω →
+    0 < q.1 ∧ 0 < (Transition.Areal.iwFields u P Q G H K q).a ∧ (Transition.Areal.iwFields u P Q G H K q).Vacuum
+Transition.Tilt.VI.on_shell (q : Transition.Tilt.VI) {c : ℝ} (hc : c ≠ 0) (hG : q.G = 0) (hJ : q.momentum = 0)
+  (hr : q.r ≠ 0) :
+  (q.base c).constraint = 0 ∧
+    q.muDot = (q.base c).M ∧
+      q.Udot = (q.base c).B ∧
+        q.Ndot = 2 * q.N * (q.base c).M ∧ q.logSpeedDot = (q.base c).lam ∧ q.U 2 + (q.base c).e * (q.U 0 + 4) = 0
+Transition.Tilt.VI.four_mode (q : Transition.Tilt.VI) {c : ℝ} (hc : c ≠ 0) (hG : q.G = 0) (hJ : q.momentum = 0)
+  (hr : q.r ≠ 0) {κ : ℝ} (hk : κ ≠ 0) {m : Transition.Tilt.Mode ℂ}
+  (hm : (q.base c).toComplex.lin (Transition.Tilt.freq κ) m = 0) :
+  (q.base c).toComplex.fDot (Transition.Tilt.freq κ) m ((q.base c).toComplex.rhs (Transition.Tilt.freq κ) m) =
+    (q.base c).toComplex.reduced (Transition.Tilt.freq κ) ((q.base c).toComplex.f (Transition.Tilt.freq κ) m)
+Transition.Tilt.VI.matched_augmented (q : Transition.Tilt.VI) {c : ℝ} (hc : c ≠ 0) (hG : q.G = 0) (hJ : q.momentum = 0)
+  (hr : q.r ≠ 0) {κ : ℝ} (hk : κ ≠ 0) (R p : ℂ) (hR : R ≠ 0) {m : Transition.Tilt.Mode ℂ}
+  (hm : (q.base c).toComplex.lin (Transition.Tilt.freq κ) m = 0) :
+  have A := (q.base c).toComplex;
+  have ω := Transition.Tilt.freq κ;
+  have x := A.augment ω m;
+  A.Admissible ω x ∧ (A.logRate R)⁻¹ • p • (A.augDot ω m (A.rhs ω m) + (ω * A.shiftRate) • x) = A.augMatched ω R (p • x)
+Transition.Clock.of_center_sharp {M m L ε : ℝ} {A : ℝ → Transition.Tilt.Base ℝ} {R : ℝ → ℝ} (hm : |m| ≤ M) (hL : 0 ≤ L)
+  (hs : Transition.Clock.Evolution L A) (hR : ContinuousOn R (Transition.Clock.window L)) (h₀ : R 0 = 1)
+  (dR : ∀ u ∈ Transition.Clock.source L, |(A u).e| < 1 → HasDerivAt R (-(A u).c / (1 - (A u).e ^ 2)) u)
+  (hU : ‖(A 0).U - Transition.Background.taub m 0‖ ≤ ε) (he : |(A 0).e| ≤ ε) (hN : |(A 0).N| ≤ ε)
+  (hc : |(A 0).c - 1| ≤ ε)
+  (hsmall : (8 + 4 * M ^ 2) * ε * Real.exp ((↑(Transition.Background.K M) + 1) * (L + 2)) ≤ 1 / 2) :
+  Transition.Clock.Close M m L (ε * Real.exp (↑(Transition.Background.K M) * (L + 2))) A R ∧
+    Transition.Clock.error M L (ε * Real.exp (↑(Transition.Background.K M) * (L + 2))) ≤ 1 / 2
+Transition.Uniform.taub_transfer_bound (M : ℝ) :
+  ∃ (C : ℝ),
+    0 < C ∧
+      ∀ {A : ℝ → Transition.Tilt.Base ℝ} {m κ δ a b : ℝ} {P Q : ℝ → Transition.Uniform.Op},
+        |m| ≤ M →
+          κ ≠ 0 →
+            0 ≤ δ →
+              δ ≤ 1 / 2 →
+                (∀ s ∈ Set.Ico a b, Transition.Uniform.Near (A s) (Real.exp (-s)) (Transition.Uniform.taub m s) δ) →
+                  Transition.IsTransfer (Transition.Uniform.full A (fun (s : ℝ) => Real.exp (-s)) κ) P a b →
+                    Transition.IsTransfer
+                        (Transition.Uniform.model (Transition.Uniform.taub m) (fun (s : ℝ) => Real.exp (-s)) κ) Q a b →
+                      ∀ t ∈ Set.Icc a b, ‖P t - Q t‖ ≤ C * δ * (t - a) * Real.exp (C * (t - a))
+Transition.Wall.taub_fundamental {κ : ℝ} (m : ℝ) (hκ : κ ≠ 0) (y : ℝ → Transition.Wall.Quad) :
+  Transition.Wall.Solves m κ y ↔
+    ∃! c : Transition.Wall.Quad, ∀ (t : ℝ), y t = Matrix.mulVec (Transition.Wall.matrix m κ t) c
+Transition.Normalization.one_transition {m : ℝ} (hm : 0 < m) :
+  ∃ (b : ℝ → Transition.Shear.Frame),
+    Transition.Shear.ScalarInputs m (Transition.Shear.leading m) b ∧
+      ∀ (κ : ℝ),
+        0 < κ →
+          (∀ (y : ℝ → Transition.Wall.Quad),
+              (∀ (s : ℝ),
+                  Transition.Wall.WallAt m (Transition.Wall.taubT m) (Transition.Wall.taubS m)
+                    (Transition.Wall.waveNumber κ) y s) ↔
+                ∃! c : Transition.Wall.Quad,
+                  ∀ (s : ℝ),
+                    y s =
+                      Transition.Wall.H m (Transition.Wall.taubT m s) (Transition.Wall.taubS m s)
+                        (Transition.Wall.waveNumber κ s) (b (Transition.Wall.waveNumber κ s)) c) ∧
+            ∀ (χ : ℝ),
+              0 ≤ χ →
+                Filter.Tendsto (fun (p : ℝ × ℝ) => Transition.Shear.scattering m κ χ b p.1 p.2) Filter.atTop
+                  (nhds (Transition.Shear.columns (Transition.Shear.kasner m κ)))
+Transition.Normalization.match_iff {m κ χ : ℝ} {b : ℝ → Transition.Shear.Frame} (hk : 0 < κ) (hχ : 0 ≤ χ)
+  (hb : Transition.Shear.ScalarInputs m (Transition.Shear.leading m) b)
+  (hf :
+    ∀ (t : ℝ),
+      Transition.Wall.FrameAt m (Transition.Wall.waveNumber κ) (fun (s : ℝ) => b (Transition.Wall.waveNumber κ s)) t)
+  (L R : ℝ) (u v : Transition.Shear.Coeff) :
+  Matrix.mulVec (Transition.Shear.scattering m κ χ b L R) u = v ↔
+    ∃ (y : ℝ → Transition.Wall.Quad),
+      (∀ (s : ℝ),
+          Transition.Wall.WallAt m (Transition.Wall.taubT m) (Transition.Wall.taubS m) (Transition.Wall.waveNumber κ) y
+            s) ∧
+        Transition.Shear.F false m (Transition.Shear.zin κ L) (b (Transition.Shear.zin κ L)) u =
+            Transition.Shear.interface (Transition.Shear.scale χ (Transition.Shear.decay m L)) (y (-L)) ∧
+          Transition.Shear.F true m (Transition.Shear.zout κ R) (b (Transition.Shear.zout κ R)) v =
+            Transition.Shear.interface (Transition.Shear.scale χ (Transition.Shear.decay m R)) (y R)
+Transition.Crossover.low_x_basis {m : ℝ} (hm : 0 < m) :
+  ∃ (b : ℝ → Transition.Shear.Frame),
+    Transition.Shear.ScalarInputs m (Transition.Shear.leading m) b ∧
+      (∀ (κ : ℝ),
+          0 < κ →
+            ∀ (t : ℝ),
+              Transition.Wall.FrameAt m (Transition.Wall.waveNumber κ)
+                (fun (s : ℝ) => b (Transition.Wall.waveNumber κ s)) t) ∧
+        ∀ (k : ℝ) (α : Type) (l : Filter α) (κ L R : α → ℝ),
+          Transition.Crossover.Windows l m κ L R →
+            Filter.Tendsto
+              (fun (t : α) =>
+                Transition.Crossover.scaled m (κ t) (Transition.Crossover.phase k (Transition.Shear.zin (κ t) (L t)))
+                  (L t) (R t) b)
+              l (nhds (Transition.Shear.columns (Transition.Crossover.low m (Transition.Shear.leading m))))
+Transition.Wave.one_pass :
+  (∀ (κ : ℝ),
+      0 < κ →
+        (1 / 2 ≤ ‖Transition.Wave.data κ (Real.log κ)‖ ∧ ‖Transition.Wave.data κ (Real.log κ)‖ ≤ 7) ∧
+          ∀ (t : ℝ),
+            have a := Transition.Wave.bg (3 / 2) (Transition.Wall.taubT (3 / 2) t) (Transition.Wall.taubS (3 / 2) t);
+            have ω := Complex.I * ↑(Transition.Wall.waveNumber κ t);
+            a.lin ω (Transition.Wave.state κ t) = 0 ∧
+              HasDerivAt (Transition.Wave.state κ) (a.rhs ω (Transition.Wave.state κ t)) t) ∧
+    Filter.Tendsto (fun (κ : ℝ) => √κ * Transition.Wave.signal κ) (nhdsWithin 0 (Set.Ioi 0)) (nhds (111 / 50)) ∧
+      Filter.Tendsto Transition.Wave.signal (nhdsWithin 0 (Set.Ioi 0)) Filter.atTop
+Transition.PhysicalGain.exists_gain_center {L ε : ℕ → ℝ} {A : ℕ → ℝ → Transition.Tilt.Base ℝ} {R : ℕ → ℝ → ℝ}
+  (hl : Filter.Tendsto L Filter.atTop Filter.atTop) (hL : ∀ (n : ℕ), 0 ≤ L n)
+  (h : ∀ (n : ℕ), Transition.PhysicalGain.Center (L n) (ε n) (A n) (R n))
+  (hs : ∀ (n : ℕ), Transition.PhysicalGain.centerLoss (L n) (ε n) ≤ 1 / 2)
+  (hd :
+    Filter.Tendsto (fun (n : ℕ) => Transition.PhysicalGain.centerLoss (L n) (ε n) * Real.exp (6 * L n)) Filter.atTop
+      (nhds 0)) :
+  ∃ (U : ℕ → ℝ → Transition.Gain.Op),
+    (∀ (n : ℕ),
+        Transition.IsTransfer (Transition.PhysicalGain.generator (Transition.Clock.matched (L n) (A n) (R n)) (L n))
+          (U n) (-L n) 0) ∧
+      Filter.Tendsto
+          (fun (n : ℕ) =>
+            √(Transition.Gain.kappa (L n)) *
+              Transition.PhysicalGain.crest (A n) (L n) ((U n 0) (Transition.Gain.incoming (L n))))
+          Filter.atTop (nhds (111 / 50)) ∧
+        Filter.Tendsto
+          (fun (n : ℕ) => Transition.PhysicalGain.crest (A n) (L n) ((U n 0) (Transition.Gain.incoming (L n))))
+          Filter.atTop Filter.atTop
+Transition.Counterfactual.strict_excess :
+  ∃ δ > 0,
+    ∀ κ ∈ Set.Ioo 0 δ,
+      (∃ (y : ℝ → Transition.Wall.Quad), Transition.Counterfactual.Matched κ y) ∧
+        ∀ (y : ℝ → Transition.Wall.Quad),
+          Transition.Counterfactual.Matched κ y → |Transition.Counterfactual.freeSignal κ y| < Transition.Wave.signal κ
+Transition.Weyl.one_pass :
+  ∀ᶠ (L : ℝ) in Filter.atTop,
+    0 < Transition.Weyl.frequency L ∧
+      (∀ (t : ℝ),
+          Transition.Wall.WallAt (3 / 2) (Transition.Wall.taubT (3 / 2)) (Transition.Wall.taubS (3 / 2))
+            (Transition.Wall.waveNumber (Transition.Weyl.frequency L))
+            (Transition.Wave.data (Transition.Weyl.frequency L)) t) ∧
+        Transition.Weyl.RegularAt (-L) ∧
+          Transition.Weyl.RegularAt L ∧
+            |Transition.Weyl.measured Transition.Weyl.Degree.quad (Transition.Weyl.frequency L) L| <
+                |Transition.Weyl.measured Transition.Weyl.Degree.quad (Transition.Weyl.frequency L) (-L)| ∧
+              8 * |Transition.Weyl.measured Transition.Weyl.Degree.cube (Transition.Weyl.frequency L) (-L)| <
+                |Transition.Weyl.measured Transition.Weyl.Degree.cube (Transition.Weyl.frequency L) L|
+Transition.Weyl.one_pass_local :
+  (∀ (L : ℝ),
+      1 / 3 ≤ ‖Transition.Wave.data (Transition.Weyl.longFreq L) (Transition.Weyl.start L)‖ ∧
+        ‖Transition.Wave.data (Transition.Weyl.longFreq L) (Transition.Weyl.start L)‖ ≤ Transition.Weyl.inputBound ∧
+          ∀ (t : ℝ),
+            Transition.Wall.WallAt (3 / 2) (Transition.Wall.taubT (3 / 2)) (Transition.Wall.taubS (3 / 2))
+              (Transition.Wall.waveNumber (Transition.Weyl.longFreq L))
+              (Transition.Wave.data (Transition.Weyl.longFreq L)) t) ∧
+    (∀ᶠ (L : ℝ) in Filter.atTop, Transition.Weyl.RegularAt (Transition.Weyl.start L) ∧ Transition.Weyl.RegularAt L) ∧
+      Filter.Tendsto
+          (fun (L : ℝ) =>
+            Transition.Weyl.parameter L ^ 5 *
+              Transition.Weyl.gradient Transition.Weyl.Degree.quad (Transition.Weyl.longFreq L) L)
+          Filter.atTop (nhds (-(2960 / 2197))) ∧
+        Filter.Tendsto
+          (fun (L : ℝ) => |Transition.Weyl.gradient Transition.Weyl.Degree.quad (Transition.Weyl.longFreq L) L|)
+          Filter.atTop Filter.atTop
+Transition.Uniform.exists_transfer_center (M : ℝ) :
+  ∃ (C : ℝ),
+    0 < C ∧
+      ∀ {A : ℝ → Transition.Tilt.Base ℝ} {R : ℝ → ℝ} {m L ε : ℝ},
+        |m| ≤ M →
+          0 ≤ L →
+            Transition.Clock.Evolution L A →
+              ContinuousOn R (Transition.Clock.window L) →
+                R 0 = 1 →
+                  (∀ u ∈ Transition.Clock.source L, |(A u).e| < 1 → HasDerivAt R (-(A u).c / (1 - (A u).e ^ 2)) u) →
+                    ‖(A 0).U - Transition.Background.taub m 0‖ ≤ ε →
+                      |(A 0).e| ≤ ε →
+                        |(A 0).N| ≤ ε →
+                          |(A 0).c - 1| ≤ ε →
+                            (8 + 4 * M ^ 2) * ε * Real.exp ((↑(Transition.Background.K M) + 1) * (L + 2)) ≤ 1 / 2 →
+                              ∀ (κ : ℝ),
+                                κ ≠ 0 →
+                                  ∃ (P : ℝ → Transition.Uniform.Op) (Q : ℝ → Transition.Uniform.Op),
+                                    Transition.IsTransfer
+                                        (Transition.Uniform.full (Transition.Clock.matched L A R)
+                                          (fun (s : ℝ) => Real.exp (-s)) κ)
+                                        P (-L) L ∧
+                                      Transition.IsTransfer
+                                          (Transition.Uniform.model (Transition.Uniform.taub m)
+                                            (fun (s : ℝ) => Real.exp (-s)) κ)
+                                          Q (-L) L ∧
+                                        ∀ t ∈ Set.Icc (-L) L,
+                                          ‖P t - Q t‖ ≤
+                                            C *
+                                                  Transition.Clock.error M L
+                                                    (ε * Real.exp (↑(Transition.Background.K M) * (L + 2))) *
+                                                (t + L) *
+                                              Real.exp (C * (t + L))
+Transition.InteriorSeed.exists_seed {m ε : ℝ} (hm : 0 < m) (hε : 0 < ε) :
+  ∃ (q : Transition.Tilt.VI), Transition.InteriorSeed.Candidate m ε q
+Transition.Clock.Evolution.onShell {L : ℝ} {A : ℝ → Transition.Tilt.Base ℝ} (h : Transition.Clock.Evolution L A)
+  (hL : 0 ≤ L) (hsmall : ∀ s ∈ Transition.Clock.window L, |(A s).e| < 1) (hN : 0 < (A 0).N) (hc : 0 < (A 0).c)
+  (hC : (A 0).constraint = 0) (hZ : (A 0).U 2 + (A 0).e * ((A 0).U 0 + 4) = 0) (s : ℝ) :
+  s ∈ Transition.Clock.window L →
+    0 < (A s).N ∧ 0 < (A s).c ∧ (A s).constraint = 0 ∧ (A s).U 2 + (A s).e * ((A s).U 0 + 4) = 0
+Transition.Joint.one_transition {m : ℝ} (hm : 0 < m) :
+  ∃ (b : ℝ → Transition.Shear.Frame),
+    Transition.Joint.Basis m b ∧
+      (∀ ε > 0,
+          ∃ (L₀ : ℝ),
+            ∀ L ≥ L₀,
+              ∀ (κ : ℝ),
+                0 < κ →
+                  Transition.Joint.Small ε (Transition.Joint.error m b κ L) ∧
+                    (κ ≤ 1 →
+                      Transition.Joint.Small ε
+                        (Transition.Joint.scaledAt m b κ L - Transition.Joint.law m b (Transition.Shear.zin κ L)))) ∧
+        have k := fun (n : ℕ) => Real.exp (-2 * ↑n);
+        Filter.Tendsto
+            (fun (n : ℕ) => Matrix.mulVec (Transition.Shear.scattering m (k n) 0 b ↑n ↑n) (Transition.Shear.basis 2))
+            Filter.atTop (nhds 0) ∧
+          ¬Filter.Tendsto
+              (fun (n : ℕ) =>
+                Transition.Shear.scattering m (k n) 0 b ↑n ↑n -
+                  Transition.Shear.columns (Transition.Shear.kasner m (k n)))
+              Filter.atTop (nhds 0)
+Transition.Passage.preserves {A : ℝ → Transition.Tilt.Base ℝ} {R : ℝ → ℝ} {P : ℝ → Transition.Uniform.Op} {L ε κ t : ℝ}
+  {v : Transition.Uniform.Space} (hs : Transition.Clock.Evolution L A) (h : Transition.Clock.Data L ε A R)
+  (hC : (A 0).constraint = 0) (hZ : (A 0).U 2 + (A 0).e * ((A 0).U 0 + 4) = 0) (hk : κ ≠ 0)
+  (hP :
+    Transition.IsTransfer (Transition.Uniform.full (Transition.Clock.matched L A R) (fun (s : ℝ) => Real.exp (-s)) κ) P
+      (-L) L)
+  (hv :
+    (Transition.Clock.matched L A R (-L)).toComplex.Admissible (Transition.Tilt.freq κ)
+      (Transition.Uniform.pack.symm v))
+  (ht : t ∈ Set.Icc (-L) L) :
+  (Transition.Clock.matched L A R t).toComplex.Admissible (Transition.Tilt.freq κ)
+    (Transition.Uniform.pack.symm ((P t) v))
+Transition.Passage.canonical_output {A : ℝ → Transition.Tilt.Base ℝ} {R : ℝ → ℝ} {P : ℝ → Transition.Uniform.Op}
+  {L ε κ t : ℝ} (m : ℝ) (i : Transition.Shear.Frame) (u : Transition.Shear.Coeff) (hs : Transition.Clock.Evolution L A)
+  (h : Transition.Clock.Data L ε A R) (hC : (A 0).constraint = 0) (hZ : (A 0).U 2 + (A 0).e * ((A 0).U 0 + 4) = 0)
+  (hk : κ ≠ 0)
+  (hP :
+    Transition.IsTransfer (Transition.Uniform.full (Transition.Clock.matched L A R) (fun (s : ℝ) => Real.exp (-s)) κ) P
+      (-L) L)
+  (hp : (Transition.Clock.matched L A R (-L)).toComplex.pivot ≠ 0) (ht : t ∈ Set.Icc (-L) L) :
+  have d := (Transition.Clock.matched L A R t).toComplex;
+  have x :=
+    Transition.Uniform.pack.symm ((P t) (Transition.Passage.enter m κ (Transition.Clock.matched L A R (-L)) i u));
+  have y := d.lift (Transition.Tilt.freq κ) x.1;
+  d.lin (Transition.Tilt.freq κ) y = 0 ∧
+    d.augment (Transition.Tilt.freq κ) y = x ∧ d.Admissible (Transition.Tilt.freq κ) x
+Transition.Passage.send_model {m κ L : ℝ} {Q : ℝ → Transition.Uniform.Op} {b : ℝ → Transition.Shear.Frame}
+  (h : Transition.Joint.Basis m b) (hL : 0 ≤ L) (hk : 0 < κ)
+  (hQ :
+    Transition.IsTransfer (Transition.Uniform.model (Transition.Uniform.taub m) (fun (s : ℝ) => Real.exp (-s)) κ) Q (-L)
+      L)
+  (hi : Bool) (u : Transition.Shear.Coeff) :
+  Transition.Passage.send hi m κ (Transition.Passage.ref m (-L)) (Transition.Passage.ref m L)
+      (b (Transition.Shear.zin κ L)) (b (Transition.Shear.zout κ L)) (Q L) u =
+    Transition.Passage.colored (Matrix.mulVec (Transition.Shear.scattering m κ 0 b L L) u)
+Transition.Passage.uniform_cuts {m L ε : ℝ} {b : ℝ → Transition.Shear.Frame} (hb : Transition.Joint.Basis m b)
+  (hL : 0 ≤ L) (hε : 0 < ε) :
+  ∃ δ > 0,
+    ∀ (x : Transition.Passage.Trial), Transition.Passage.Fits m L x → x.η ≤ δ → Transition.Passage.Accurate m L ε b x
+Transition.Passage.uniform_interior {m ε : ℝ} {b : ℝ → Transition.Shear.Frame} (hb : Transition.Joint.Basis m b)
+  (hε : 0 < ε) : ∃ L₀ ≥ 0, ∀ L ≥ L₀, Transition.Passage.Realized m L ε b
+Transition.Passage.one_transition {m : ℝ} (hm : 0 < m) :
+  ∃ (b : ℝ → Transition.Shear.Frame),
+    Transition.Joint.Basis m b ∧ ∀ ε > 0, ∃ L₀ ≥ 0, ∀ L ≥ L₀, Transition.Passage.Realized m L ε b
+Transition.Passage.along_returns {m : ℝ} {b : ℝ → Transition.Shear.Frame} {Q : ℕ → Transition.Tilt.VI}
+  {A : ℕ → ℝ → Transition.Tilt.Base ℝ} {e : ℕ → ℝ} (hb : Transition.Joint.Basis m b) (he : ∀ (n : ℕ), 0 < e n)
+  (hv : ∀ᶠ (j : ℕ) in Filter.atTop, Transition.Passage.Visit m (Q j) (A j))
+  (hz : Filter.Tendsto (fun (j : ℕ) => Transition.InteriorSeed.budget m (Q j)) Filter.atTop (nhds 0))
+  (hc : ∀ D ≥ 0, ∀ᶠ (j : ℕ) in Filter.atTop, Transition.Clock.Evolution D (A j)) :
+  ∃ (L : ℕ → ℝ) (k : ℕ → ℕ) (R : ℕ → ℝ → ℝ),
+    Filter.Tendsto L Filter.atTop Filter.atTop ∧
+      StrictMono k ∧ ∀ (n : ℕ), ↑n ≤ L n ∧ Transition.Passage.Window m (L n) (e n) b (Q (k n)) (A (k n)) (R n)
+Transition.Passage.interior_counterexample {m : ℝ} (hm : 0 < m) :
+  ∃ (b : ℝ → Transition.Shear.Frame) (L : ℕ → ℝ) (e : ℕ → ℝ) (Q : ℕ → Transition.Tilt.VI) (A :
+    ℕ → ℝ → Transition.Tilt.Base ℝ) (R : ℕ → ℝ → ℝ),
+    Transition.Joint.Basis m b ∧
+      Filter.Tendsto L Filter.atTop Filter.atTop ∧
+        Filter.Tendsto e Filter.atTop (nhds 0) ∧
+          Filter.Tendsto (fun (n : ℕ) => Transition.InteriorSeed.budget m (Q n)) Filter.atTop (nhds 0) ∧
+            (∀ (n : ℕ), Transition.Passage.Window m (L n) (e n) b (Q n) (A n) (R n)) ∧
+              (∃ (κ : ℕ → ℝ),
+                  (∀ (n : ℕ), 0 < κ n) ∧
+                    Filter.Tendsto (fun (n : ℕ) => Transition.Shear.zin (κ n) (L n)) Filter.atTop
+                      (nhdsWithin 0 (Set.Ioi 0))) ∧
+                Transition.Passage.Obstruction m b L e A R
+Transition.Interior.one_transition (L : ℕ → ℝ) (hl : Filter.Tendsto L Filter.atTop Filter.atTop)
+  (hL : ∀ (n : ℕ), 0 ≤ L n) :
+  ∃ (q : ℕ → Transition.Tilt.VI) (a : ℕ → ℝ → Transition.Tilt.Base ℝ) (R : ℕ → ℝ → ℝ) (U : ℕ → ℝ → Transition.Gain.Op),
+    (∀ (n : ℕ),
+        Transition.Interior.Window (L n) (q n) (a n) (R n) ∧
+          (q n).twist 1 1 1 ≠ 0 ∧ Transition.Interior.RegularWindow (L n) (a n)) ∧
+      Transition.Interior.Result L a R U
+Transition.Interior.along_returns {Q : ℕ → Transition.Tilt.VI} {A : ℕ → ℝ → Transition.Tilt.Base ℝ} {D : ℕ → ℝ}
+  (hD : ∀ (n : ℕ), 0 ≤ D n) (hl : Filter.Tendsto D Filter.atTop Filter.atTop)
+  (h : ∀ᶠ (j : ℕ) in Filter.atTop, Transition.Interior.Return (Q j) (A j))
+  (hb : Filter.Tendsto (fun (j : ℕ) => Transition.InteriorSeed.budget (3 / 2) (Q j)) Filter.atTop (nhds 0))
+  (he : ∀ (n : ℕ), ∀ᶠ (j : ℕ) in Filter.atTop, Transition.Clock.Evolution (D n) (A j)) :
+  ∃ (k : ℕ → ℕ) (R : ℕ → ℝ → ℝ) (U : ℕ → ℝ → Transition.Gain.Op),
+    StrictMono k ∧
+      (∀ (n : ℕ),
+          Transition.Interior.Return (Q (k n)) (A (k n)) ∧
+            Transition.Interior.RegularWindow (D n) (A (k n)) ∧
+              Transition.PhysicalGain.Center (D n) (Transition.Interior.tolerance (D n)) (A (k n)) (R n)) ∧
+        Transition.Interior.Result D (fun (n : ℕ) => A (k n)) R U
+Transition.Passage.Window.common_lift {m L ε : ℝ} {b : ℝ → Transition.Shear.Frame} {q : Transition.Tilt.VI}
+  {A : ℝ → Transition.Tilt.Base ℝ} {R : ℝ → ℝ} (hw : Transition.Passage.Window m L ε b q A R) :
+  have D := Transition.Clock.matched L A R;
+  have B := fun (t : ℝ) => (D t).toComplex;
+  ∃ (φ : ℝ → ℝ),
+    Transition.Passage.Translation L B φ ∧
+      ∀ κ > 0,
+        ∃ (P : ℝ → Transition.Uniform.Op),
+          Transition.Passage.Physical m κ L ε b D P ∧
+            ∀ (z : Transition.Uniform.Space),
+              (B (-L)).Admissible (Transition.Tilt.freq κ) (Transition.Uniform.pack.symm z) →
+                ∃ (v : ℝ → Transition.Tilt.Mode ℂ) (p : ℝ → ℂ) (w : ℝ → ℂ),
+                  Transition.Passage.Lifted L κ B φ (fun (t : ℝ) => Transition.Uniform.pack.symm ((P t) z)) v p w
+Transition.Passage.experiment_lift {L ε : ℝ} {b : ℝ → Transition.Shear.Frame} {q : Transition.Tilt.VI}
+  {A : ℝ → Transition.Tilt.Base ℝ} {R : ℝ → ℝ} {P : ℝ → Transition.Uniform.Op}
+  (H : Transition.Curved.Experiment L ε b q A R P) :
+  have D := Transition.Clock.matched L A R;
+  have B := fun (t : ℝ) => (D t).toComplex;
+  ∃ (φ : ℝ → ℝ) (v : ℝ → Transition.Tilt.Mode ℂ) (p : ℝ → ℂ) (w : ℝ → ℂ),
+    Transition.Passage.Translation L B φ ∧
+      Transition.Passage.Lifted L (Transition.Weyl.frequency L) B φ (Transition.Curved.mode L D P) v p w
+Transition.Passage.physical_leading {m : ℝ} {b : ℝ → Transition.Shear.Frame} {L κ e : ℕ → ℝ}
+  {B : ℕ → ℝ → Transition.Tilt.Base ℝ} {P : ℕ → ℝ → Transition.Uniform.Op} (hm : 0 < m)
+  (he : Filter.Tendsto e Filter.atTop (nhds 0)) (hk : ∀ (n : ℕ), 0 < κ n) (hz : Filter.Tendsto κ Filter.atTop (nhds 0))
+  (hP : ∀ (n : ℕ), Transition.Passage.Physical m (κ n) (L n) (e n) b (B n) (P n)) (i j : Fin 4) :
+  Filter.Tendsto
+    (fun (n : ℕ) =>
+      (κ n ^ m) ^ 2 •
+        Transition.Passage.transfer m (κ n) (L n) b (B n (-L n)) (B n (L n)) (P n (L n)) (Transition.Shear.basis j) i)
+    Filter.atTop (nhds (Transition.Passage.leadingEntry m i j))
+Transition.Passage.leading_interior {m : ℝ} (hm : 0 < m) :
+  ∃ (b : ℝ → Transition.Shear.Frame) (L : ℕ → ℝ) (e : ℕ → ℝ) (Q : ℕ → Transition.Tilt.VI) (A :
+    ℕ → ℝ → Transition.Tilt.Base ℝ) (R : ℕ → ℝ → ℝ) (φ : ℕ → ℝ → ℝ),
+    Transition.Joint.Basis m b ∧
+      Filter.Tendsto L Filter.atTop Filter.atTop ∧
+        Filter.Tendsto e Filter.atTop (nhds 0) ∧
+          Filter.Tendsto (fun (n : ℕ) => Transition.InteriorSeed.budget m (Q n)) Filter.atTop (nhds 0) ∧
+            (∀ (n : ℕ), Transition.Passage.Window m (L n) (e n) b (Q n) (A n) (R n)) ∧
+              have D := fun (n : ℕ) => Transition.Clock.matched (L n) (A n) (R n);
+              have C := fun (n : ℕ) (t : ℝ) => (D n t).toComplex;
+              (∀ (n : ℕ), Transition.Passage.Translation (L n) (C n) (φ n)) ∧
+                ∀ (κ : ℕ → ℝ),
+                  (∀ (n : ℕ), 0 < κ n) →
+                    Filter.Tendsto κ Filter.atTop (nhds 0) →
+                      ∃ (P : ℕ → ℝ → Transition.Uniform.Op),
+                        (∀ (n : ℕ), Transition.Passage.Physical m (κ n) (L n) (e n) b (D n) (P n)) ∧
+                          (∀ (n : ℕ) (z : Transition.Uniform.Space),
+                              (C n (-L n)).Admissible (Transition.Tilt.freq (κ n)) (Transition.Uniform.pack.symm z) →
+                                ∃ (v : ℝ → Transition.Tilt.Mode ℂ) (p : ℝ → ℂ) (w : ℝ → ℂ),
+                                  Transition.Passage.Lifted (L n) (κ n) (C n) (φ n)
+                                    (fun (t : ℝ) => Transition.Uniform.pack.symm ((P n t) z)) v p w) ∧
+                            ∀ (i j : Fin 4),
+                              Filter.Tendsto
+                                (fun (n : ℕ) =>
+                                  (κ n ^ m) ^ 2 •
+                                    Transition.Passage.transfer m (κ n) (L n) b (D n (-L n)) (D n (L n)) (P n (L n))
+                                      (Transition.Shear.basis j) i)
+                                Filter.atTop (nhds (Transition.Passage.leadingEntry m i j))
+Transition.Passage.leading_nonzero {m : ℝ} (hm : 0 < m) : Transition.Passage.leadingEntry m 2 3 ≠ 0
+Transition.Curved.gauss_codazzi (q : Transition.Curved.Jet) :
+  Transition.Curved.Gauss.electricSum q (Transition.Curved.Gauss.testCurve q) =
+      Transition.Curved.matrix (Transition.Curved.electric q) ∧
+    Transition.Curved.Gauss.magneticSum q (Transition.Curved.Gauss.testCurve q) =
+      Transition.Curved.matrix (Transition.Curved.magnetic q)
+Transition.Curved.forms_complex (p : Transition.Curved.Pair) :
+  Transition.Curved.forms p =
+    (8 * (Transition.Curved.complexMatrix p ^ 2).trace.re, 8 * (Transition.Curved.complexMatrix p ^ 2).trace.im,
+      (Transition.Curved.complexMatrix p ^ 3).trace.im)
+Transition.Curved.interior_contractions {L u : ℝ} {A : ℝ → Transition.Tilt.Base ℝ} (he : Transition.Clock.Evolution L A)
+  (hr : Transition.Interior.RegularWindow L A) (hu : u ∈ Transition.Clock.source L) :
+  (Transition.Curved.contractions (Transition.Curved.state (A u)) fun (s : ℝ) =>
+      Transition.Curved.state (A (u + s * -(A u).e))) =
+    Transition.Curved.traces (Transition.Curved.state (A u))
+Transition.Curved.geometric_variation (s : Transition.Weyl.Degree) {a : Transition.Tilt.Base ℝ}
+  (hr : Transition.Curved.Regular a) (κ : ℝ) (v : Transition.Tilt.Aug ℂ) (imag : Bool) (τ : ℝ)
+  {q : ℝ → Transition.Curved.Jet} {γ : ℝ → ℝ → Transition.Curved.Jet} {p : ℝ → ℝ}
+  (hγ : ∀ (r : ℝ), Transition.Curved.Gauss.SpatialAt (q r) (γ r)) (hq : q 0 = Transition.Curved.state a)
+  (dq : HasDerivAt q (Transition.Curved.perturb a κ v imag + τ • Transition.Curved.motion a) 0)
+  (dp : HasDerivAt p (Transition.Curved.varLapse v imag + τ * Transition.Curved.lapseD a) 0) :
+  HasDerivAt
+    (fun (r : ℝ) =>
+      have c := Transition.Curved.contractions (q r) (γ r);
+      Transition.Weyl.ratio s c.1 c.2.1 c.2.2 -
+        Transition.Curved.rate s (Transition.Curved.state a) (Transition.Curved.motion a) / Transition.Curved.speed a *
+          (Real.log c.1 - 4 * p r))
+    (Transition.Curved.response s a κ v imag) 0
+Transition.Curved.full_lift {a : Transition.Tilt.Base ℝ} {κ : ℝ} {v : Transition.Tilt.Aug ℂ} (hk : κ ≠ 0) (hc : a.c ≠ 0)
+  (hv : a.toComplex.Admissible (Transition.Tilt.freq κ) v) :
+  have b := a.toComplex;
+  have ω := Transition.Tilt.freq κ;
+  have m := b.lift ω v.1;
+  m.2.2 = 0 ∧
+    b.lin ω m = 0 ∧
+      b.augment ω m = v ∧
+        Transition.Curved.directional a κ v = (b.rhs ω m).1 ∧
+          Transition.Curved.spatial a κ v = (ω * b.c) • m.1 - b.e • (b.rhs ω m).1 ∧
+            ∀ (imag : Bool),
+              Transition.Curved.varLapse v imag =
+                Transition.Curved.part imag m.2.1 - Transition.Curved.part imag (b.pRead ω m) / 2
+Transition.Curved.response_shift {a : Transition.Tilt.Base ℝ} (s : Transition.Weyl.Degree)
+  (hr : Transition.Curved.Regular a) (κ : ℝ) (v : Transition.Tilt.Aug ℂ) (imag : Bool) (τ : ℝ) :
+  have q := Transition.Curved.state a;
+  have w := Transition.Curved.motion a;
+  have d := Transition.Curved.perturb a κ v imag + τ • w;
+  Transition.Weyl.project (Transition.Curved.speed a) (Transition.Curved.rate s q w)
+      (Transition.Curved.clock q d (4 * (Transition.Curved.varLapse v imag + τ * Transition.Curved.lapseD a)))
+      (Transition.Curved.rate s q d) =
+    Transition.Curved.response s a κ v imag
+Transition.Curved.incident_bounds (L : ℝ) :
+  1 / 6 ≤ ‖Transition.Curved.canonical (Transition.Weyl.frequency L) (-L)‖ ∧
+    ‖Transition.Curved.canonical (Transition.Weyl.frequency L) (-L)‖ ≤ 2 * Transition.Weyl.inputBound
+Transition.Curved.one_transition :
+  ∃ (L : ℕ → ℝ) (e : ℕ → ℝ) (b : ℝ → Transition.Shear.Frame) (Q : ℕ → Transition.Tilt.VI) (A :
+    ℕ → ℝ → Transition.Tilt.Base ℝ) (R : ℕ → ℝ → ℝ) (P : ℕ → ℝ → Transition.Uniform.Op),
+    Transition.Joint.Basis (3 / 2) b ∧ Transition.Curved.Result L e b Q A R P
+Transition.Curved.along_returns {e : ℕ → ℝ} {Q : ℕ → Transition.Tilt.VI} {A : ℕ → ℝ → Transition.Tilt.Base ℝ}
+  (he : ∀ (n : ℕ), 0 < e n) (ht : Filter.Tendsto e Filter.atTop (nhds 0))
+  (hv : ∀ᶠ (j : ℕ) in Filter.atTop, Transition.Passage.Visit (3 / 2) (Q j) (A j))
+  (hz : Filter.Tendsto (fun (j : ℕ) => Transition.InteriorSeed.budget (3 / 2) (Q j)) Filter.atTop (nhds 0))
+  (hc : ∀ D ≥ 0, ∀ᶠ (j : ℕ) in Filter.atTop, Transition.Clock.Evolution D (A j)) :
+  ∃ (k : ℕ → ℕ) (L : ℕ → ℝ) (b : ℝ → Transition.Shear.Frame) (R : ℕ → ℝ → ℝ) (P : ℕ → ℝ → Transition.Uniform.Op),
+    StrictMono k ∧
+      Transition.Joint.Basis (3 / 2) b ∧
+        Transition.Curved.Result L e b (fun (n : ℕ) => Q (k n)) (fun (n : ℕ) => A (k n)) R P
+def Transition.InteriorSeed.budget : ℝ → Transition.Tilt.VI → ℝ :=
+fun (m : ℝ) (q : Transition.Tilt.VI) => |q.d - Transition.InteriorSeed.dRef m| + q.a + q.r ^ 2
+structure Transition.InteriorSeed.Centered (m : ℝ) (q : Transition.Tilt.VI) : Prop
+number of parameters: 2
+fields:
+  Transition.InteriorSeed.Centered.gauss : q.G = 0
+  Transition.InteriorSeed.Centered.momentum : q.momentum = 0
+  Transition.InteriorSeed.Centered.center : q.x = -1
+  Transition.InteriorSeed.Centered.anonneg : 0 ≤ q.a
+  Transition.InteriorSeed.Centered.branch : Transition.InteriorSeed.nRef m / 2 ≤ q.n
+constructor:
+  Transition.InteriorSeed.Centered.mk {m : ℝ} {q : Transition.Tilt.VI} (gauss : q.G = 0) (momentum : q.momentum = 0)
+    (center : q.x = -1) (anonneg : 0 ≤ q.a) (branch : Transition.InteriorSeed.nRef m / 2 ≤ q.n) :
+    Transition.InteriorSeed.Centered m q
+structure Transition.Joint.Basis (m : ℝ) (b : ℝ → Transition.Shear.Frame) : Prop
+number of parameters: 2
+fields:
+  Transition.Joint.Basis.pos : 0 < m
+  Transition.Joint.Basis.scalar : Transition.Shear.ScalarInputs m (Transition.Shear.leading m) b
+  Transition.Joint.Basis.ode : ∀ (κ : ℝ),
+      0 < κ →
+        ∀ (t : ℝ),
+          Transition.Wall.FrameAt m (Transition.Wall.waveNumber κ) (fun (s : ℝ) => b (Transition.Wall.waveNumber κ s)) t
+constructor:
+  Transition.Joint.Basis.mk {m : ℝ} {b : ℝ → Transition.Shear.Frame} (pos : 0 < m)
+    (scalar : Transition.Shear.ScalarInputs m (Transition.Shear.leading m) b)
+    (ode :
+      ∀ (κ : ℝ),
+        0 < κ →
+          ∀ (t : ℝ),
+            Transition.Wall.FrameAt m (Transition.Wall.waveNumber κ) (fun (s : ℝ) => b (Transition.Wall.waveNumber κ s))
+              t) :
+    Transition.Joint.Basis m b
+def Transition.Joint.law : ℝ → (ℝ → Transition.Shear.Frame) → ℝ → Transition.Shear.Mat :=
+fun (m : ℝ) (b : ℝ → Transition.Shear.Frame) (x : ℝ) => Transition.Joint.outAt m 1 * (Transition.Joint.jumpAt m b x)⁻¹
+def Transition.Shear.kasner : ℝ → ℝ → Transition.Shear.Coeff → Transition.Shear.Coeff :=
+fun (m κ : ℝ) =>
+  Transition.Shear.shear (2 * Transition.Shear.leading m / κ ^ m)
+    (Real.pi * m * Transition.Shear.leading m ^ 2 / (κ ^ m) ^ 2)
+structure Transition.Passage.Seed (m σ : ℝ) (q : Transition.Tilt.VI) : Prop
+number of parameters: 3
+fields:
+  Transition.Passage.Seed.center : Transition.InteriorSeed.Centered m q
+  Transition.Passage.Seed.rpos : 0 < q.r
+  Transition.Passage.Seed.apos : 0 < q.a
+  Transition.Passage.Seed.small : Transition.InteriorSeed.budget m q ≤ σ
+constructor:
+  Transition.Passage.Seed.mk {m σ : ℝ} {q : Transition.Tilt.VI} (center : Transition.InteriorSeed.Centered m q)
+    (rpos : 0 < q.r) (apos : 0 < q.a) (small : Transition.InteriorSeed.budget m q ≤ σ) : Transition.Passage.Seed m σ q
+structure Transition.Passage.Visit (m : ℝ) (q : Transition.Tilt.VI) (A : ℝ → Transition.Tilt.Base ℝ) : Prop
+number of parameters: 3
+fields:
+  Transition.Passage.Visit.centered : Transition.InteriorSeed.Centered m q
+  Transition.Passage.Visit.rpos : 0 < q.r
+  Transition.Passage.Visit.apos : 0 < q.a
+  Transition.Passage.Visit.value : A 0 = q.base (Transition.InteriorSeed.dRef m / q.d)
+constructor:
+  Transition.Passage.Visit.mk {m : ℝ} {q : Transition.Tilt.VI} {A : ℝ → Transition.Tilt.Base ℝ}
+    (centered : Transition.InteriorSeed.Centered m q) (rpos : 0 < q.r) (apos : 0 < q.a)
+    (value : A 0 = q.base (Transition.InteriorSeed.dRef m / q.d)) : Transition.Passage.Visit m q A
+def Transition.Passage.Realized : ℝ → ℝ → ℝ → (ℝ → Transition.Shear.Frame) → Prop :=
+fun (m L ε : ℝ) (b : ℝ → Transition.Shear.Frame) =>
+  ∃ σ > 0,
+    (∃ (q : Transition.Tilt.VI), Transition.Passage.Seed m σ q) ∧
+      (∀ (q : Transition.Tilt.VI),
+          Transition.Passage.Seed m σ q →
+            ∃ (A : ℝ → Transition.Tilt.Base ℝ) (R : ℝ → ℝ), Transition.Passage.Window m L ε b q A R) ∧
+        ∀ (q : Transition.Tilt.VI) (A : ℝ → Transition.Tilt.Base ℝ),
+          Transition.Passage.Visit m q A →
+            Transition.InteriorSeed.budget m q ≤ σ →
+              Transition.Clock.Evolution L A → ∃ (R : ℝ → ℝ), Transition.Passage.Window m L ε b q A R
+structure Transition.Passage.Window (m L ε : ℝ) (b : ℝ → Transition.Shear.Frame) (q : Transition.Tilt.VI)
+  (A : ℝ → Transition.Tilt.Base ℝ) (R : ℝ → ℝ) : Prop
+number of parameters: 7
+fields:
+  Transition.Passage.Window.center : Transition.Passage.Visit m q A
+  Transition.Passage.Window.twist : q.twist 1 1 1 ≠ 0
+  Transition.Passage.Window.regular : Transition.Interior.RegularWindow L A
+  Transition.Passage.Window.evolution : Transition.Clock.Evolution L A
+  Transition.Passage.Window.group : ∀ t ∈ Transition.Clock.window L, (A t).h = q.a / Transition.InteriorSeed.dRef m
+  Transition.Passage.Window.radius : ∃ η ≥ 0, Transition.Clock.Close m m L η A R ∧ Transition.Clock.error m L η ≤ 1 / 2
+  Transition.Passage.Window.waves : ∀ (κ : ℝ),
+      0 < κ →
+        ∃ (P : ℝ → Transition.Uniform.Op), Transition.Passage.Physical m κ L ε b (Transition.Clock.matched L A R) P
+constructor:
+  Transition.Passage.Window.mk {m L ε : ℝ} {b : ℝ → Transition.Shear.Frame} {q : Transition.Tilt.VI}
+    {A : ℝ → Transition.Tilt.Base ℝ} {R : ℝ → ℝ} (center : Transition.Passage.Visit m q A) (twist : q.twist 1 1 1 ≠ 0)
+    (regular : Transition.Interior.RegularWindow L A) (evolution : Transition.Clock.Evolution L A)
+    (group : ∀ t ∈ Transition.Clock.window L, (A t).h = q.a / Transition.InteriorSeed.dRef m)
+    (radius : ∃ η ≥ 0, Transition.Clock.Close m m L η A R ∧ Transition.Clock.error m L η ≤ 1 / 2)
+    (waves :
+      ∀ (κ : ℝ),
+        0 < κ →
+          ∃ (P : ℝ → Transition.Uniform.Op), Transition.Passage.Physical m κ L ε b (Transition.Clock.matched L A R) P) :
+    Transition.Passage.Window m L ε b q A R
+structure Transition.Passage.Physical (m κ L ε : ℝ) (b : ℝ → Transition.Shear.Frame) (B : ℝ → Transition.Tilt.Base ℝ)
+  (P : ℝ → Transition.Uniform.Op) : Prop
+number of parameters: 7
+fields:
+  Transition.Passage.Physical.solves : Transition.Passage.Propagates κ L B P
+  Transition.Passage.Physical.unique : ∀ (Q : ℝ → Transition.Uniform.Op),
+      Transition.Passage.Propagates κ L B Q → Set.EqOn P Q (Set.Icc (-L) L)
+  Transition.Passage.Physical.entry : Transition.Passage.Pivots (B (-L))
+  Transition.Passage.Physical.exit : Transition.Passage.Pivots (B L)
+  Transition.Passage.Physical.constrained : ∀ (v : Transition.Uniform.Space),
+      (B (-L)).toComplex.Admissible (Transition.Tilt.freq κ) (Transition.Uniform.pack.symm v) →
+        ∀ t ∈ Set.Icc (-L) L,
+          (B t).toComplex.Admissible (Transition.Tilt.freq κ) (Transition.Uniform.pack.symm ((P t) v))
+  Transition.Passage.Physical.direct : ∀ (hi : Bool) (i o : Transition.Shear.Frame) (u : Transition.Shear.Coeff),
+      Transition.Passage.send hi m κ (B (-L)) (B L) i o (P L) u =
+        Transition.Passage.send false m κ (B (-L)) (B L) i o (P L) u
+  Transition.Passage.Physical.comparison : Transition.Passage.Measured m κ L ε b (B (-L)) (B L) (P L)
+constructor:
+  Transition.Passage.Physical.mk {m κ L ε : ℝ} {b : ℝ → Transition.Shear.Frame} {B : ℝ → Transition.Tilt.Base ℝ}
+    {P : ℝ → Transition.Uniform.Op} (solves : Transition.Passage.Propagates κ L B P)
+    (unique : ∀ (Q : ℝ → Transition.Uniform.Op), Transition.Passage.Propagates κ L B Q → Set.EqOn P Q (Set.Icc (-L) L))
+    (entry : Transition.Passage.Pivots (B (-L))) (exit : Transition.Passage.Pivots (B L))
+    (constrained :
+      ∀ (v : Transition.Uniform.Space),
+        (B (-L)).toComplex.Admissible (Transition.Tilt.freq κ) (Transition.Uniform.pack.symm v) →
+          ∀ t ∈ Set.Icc (-L) L,
+            (B t).toComplex.Admissible (Transition.Tilt.freq κ) (Transition.Uniform.pack.symm ((P t) v)))
+    (direct :
+      ∀ (hi : Bool) (i o : Transition.Shear.Frame) (u : Transition.Shear.Coeff),
+        Transition.Passage.send hi m κ (B (-L)) (B L) i o (P L) u =
+          Transition.Passage.send false m κ (B (-L)) (B L) i o (P L) u)
+    (comparison : Transition.Passage.Measured m κ L ε b (B (-L)) (B L) (P L)) :
+    Transition.Passage.Physical m κ L ε b B P
+def Transition.Passage.Measured : ℝ →
+  ℝ →
+    ℝ →
+      ℝ →
+        (ℝ → Transition.Shear.Frame) → Transition.Tilt.Base ℝ → Transition.Tilt.Base ℝ → Transition.Uniform.Op → Prop :=
+fun (m κ L ε : ℝ) (b : ℝ → Transition.Shear.Frame) (a d : Transition.Tilt.Base ℝ) (P : Transition.Uniform.Op) =>
+  (∀ (i j : Fin 4),
+      ‖Transition.Passage.weight m κ ^ 2 •
+            (Transition.Passage.transfer m κ L b a d P (Transition.Shear.basis j) i -
+              ↑(Transition.Shear.columns (Transition.Shear.kasner m κ) i j))‖ <
+        ε) ∧
+    (κ ≤ 1 →
+      ∀ (i j : Fin 4),
+        ‖Transition.Passage.scaledTransfer m κ L b a d P (Transition.Shear.basis j) i -
+              ↑(Transition.Joint.law m b (Transition.Shear.zin κ L) i j)‖ <
+          ε)
+def Transition.Passage.weight : ℝ → ℝ → ℝ :=
+fun (m κ : ℝ) => min 1 (κ ^ m)
+def Transition.Passage.Obstruction : ℝ →
+  (ℝ → Transition.Shear.Frame) → (ℕ → ℝ) → (ℕ → ℝ) → (ℕ → ℝ → Transition.Tilt.Base ℝ) → (ℕ → ℝ → ℝ) → Prop :=
+fun (m : ℝ) (b : ℝ → Transition.Shear.Frame) (L e : ℕ → ℝ) (A : ℕ → ℝ → Transition.Tilt.Base ℝ) (R : ℕ → ℝ → ℝ) =>
+  ∀ (κ : ℕ → ℝ),
+    (∀ (n : ℕ), 0 < κ n) →
+      Filter.Tendsto (fun (n : ℕ) => Transition.Shear.zin (κ n) (L n)) Filter.atTop (nhdsWithin 0 (Set.Ioi 0)) →
+        ∃ (P : ℕ → ℝ → Transition.Uniform.Op),
+          (∀ (n : ℕ),
+              Transition.Passage.Physical m (κ n) (L n) (e n) b (Transition.Clock.matched (L n) (A n) (R n)) (P n)) ∧
+            Filter.Tendsto
+                (fun (n : ℕ) =>
+                  Transition.Passage.Third m (κ n) (L n) b (Transition.Clock.matched (L n) (A n) (R n)) (P n))
+                Filter.atTop (nhds 0) ∧
+              Filter.Tendsto
+                (fun (n : ℕ) =>
+                  ‖Transition.Passage.Third m (κ n) (L n) b (Transition.Clock.matched (L n) (A n) (R n)) (P n) -
+                      Transition.Passage.colored
+                        (Matrix.mulVec (Transition.Shear.columns (Transition.Shear.kasner m (κ n)))
+                          (Transition.Shear.basis 2))‖)
+                Filter.atTop (nhds 1)
+def Transition.Interior.Result : (ℕ → ℝ) →
+  (ℕ → ℝ → Transition.Tilt.Base ℝ) → (ℕ → ℝ → ℝ) → (ℕ → ℝ → Transition.Gain.Op) → Prop :=
+fun (L : ℕ → ℝ) (a : ℕ → ℝ → Transition.Tilt.Base ℝ) (R : ℕ → ℝ → ℝ) (U : ℕ → ℝ → Transition.Gain.Op) =>
+  (∀ (n : ℕ),
+      Transition.IsTransfer (Transition.PhysicalGain.generator (Transition.Clock.matched (L n) (a n) (R n)) (L n)) (U n)
+        (-L n) 0) ∧
+    (∀ (n : ℕ),
+        (1 / 2 ≤ ‖Transition.CutGain.cut (L n)‖ ∧ ‖Transition.CutGain.cut (L n)‖ ≤ 7) ∧
+          (∃ (y : ℝ → Transition.Wall.Quad), Transition.Counterfactual.Matched (Transition.Gain.kappa (L n)) y) ∧
+            ∀ (y : ℝ → Transition.Wall.Quad),
+              Transition.Counterfactual.Matched (Transition.Gain.kappa (L n)) y →
+                (fun (i : Fin 4) => ↑(y (-L n) i)) = Transition.CutGain.cut (L n) ∧
+                  |Transition.Counterfactual.freeSignal (Transition.Gain.kappa (L n)) y| ≤
+                    5 * √53 * Transition.Gain.kappa (L n) ^ 2 * √(Transition.Gain.kappa (L n))) ∧
+      (∀ᶠ (n : ℕ) in Filter.atTop, Transition.Interior.Entry (L n) (a n) (R n)) ∧
+        Filter.Tendsto
+            (fun (n : ℕ) => √(Transition.Gain.kappa (L n)) * Transition.Interior.output (L n) (a n) (R n) (U n))
+            Filter.atTop (nhds (111 / 50)) ∧
+          Filter.Tendsto (fun (n : ℕ) => Transition.Interior.output (L n) (a n) (R n) (U n)) Filter.atTop Filter.atTop ∧
+            ∀ (M : ℝ),
+              ∀ᶠ (n : ℕ) in Filter.atTop,
+                ∀ (y : ℝ → Transition.Wall.Quad),
+                  Transition.Counterfactual.Matched (Transition.Gain.kappa (L n)) y →
+                    M + |Transition.Counterfactual.freeSignal (Transition.Gain.kappa (L n)) y| <
+                      Transition.Interior.output (L n) (a n) (R n) (U n)
+structure Transition.Curved.Result (L e : ℕ → ℝ) (b : ℝ → Transition.Shear.Frame) (Q : ℕ → Transition.Tilt.VI)
+  (A : ℕ → ℝ → Transition.Tilt.Base ℝ) (R : ℕ → ℝ → ℝ) (P : ℕ → ℝ → Transition.Uniform.Op) : Prop
+number of parameters: 7
+fields:
+  Transition.Curved.Result.length : Filter.Tendsto L Filter.atTop Filter.atTop
+  Transition.Curved.Result.precision : Filter.Tendsto e Filter.atTop (nhds 0)
+  Transition.Curved.Result.small : Filter.Tendsto (fun (n : ℕ) => Transition.InteriorSeed.budget (3 / 2) (Q n))
+      Filter.atTop (nhds 0)
+  Transition.Curved.Result.actual : ∀ (n : ℕ), Transition.Curved.Experiment (L n) (e n) b (Q n) (A n) (R n) (P n)
+  Transition.Curved.Result.limits : Transition.Curved.Outcomes L
+      (fun (n : ℕ) => Transition.Clock.matched (L n) (A n) (R n)) P
+constructor:
+  Transition.Curved.Result.mk {L e : ℕ → ℝ} {b : ℝ → Transition.Shear.Frame} {Q : ℕ → Transition.Tilt.VI}
+    {A : ℕ → ℝ → Transition.Tilt.Base ℝ} {R : ℕ → ℝ → ℝ} {P : ℕ → ℝ → Transition.Uniform.Op}
+    (length : Filter.Tendsto L Filter.atTop Filter.atTop) (precision : Filter.Tendsto e Filter.atTop (nhds 0))
+    (small : Filter.Tendsto (fun (n : ℕ) => Transition.InteriorSeed.budget (3 / 2) (Q n)) Filter.atTop (nhds 0))
+    (actual : ∀ (n : ℕ), Transition.Curved.Experiment (L n) (e n) b (Q n) (A n) (R n) (P n))
+    (limits : Transition.Curved.Outcomes L (fun (n : ℕ) => Transition.Clock.matched (L n) (A n) (R n)) P) :
+    Transition.Curved.Result L e b Q A R P
+structure Transition.Curved.Experiment (L ε : ℝ) (b : ℝ → Transition.Shear.Frame) (q : Transition.Tilt.VI)
+  (A : ℝ → Transition.Tilt.Base ℝ) (R : ℝ → ℝ) (P : ℝ → Transition.Uniform.Op) : Prop
+number of parameters: 7
+fields:
+  Transition.Curved.Experiment.cuts : Transition.Curved.Cuts L
+  Transition.Curved.Experiment.window : Transition.Passage.Window (3 / 2) L ε b q A R
+  Transition.Curved.Experiment.actual : Transition.Passage.Physical (3 / 2) (Transition.Weyl.frequency L) L ε b
+      (Transition.Clock.matched L A R) P
+  Transition.Curved.Experiment.input : let B := Transition.Clock.matched L A R;
+    (B (-L)).toComplex.coords (Transition.Curved.mode L B P (-L)) =
+      Transition.Curved.canonical (Transition.Weyl.frequency L) (-L)
+  Transition.Curved.Experiment.bounds : 1 / 6 ≤ ‖Transition.Curved.canonical (Transition.Weyl.frequency L) (-L)‖ ∧
+      ‖Transition.Curved.canonical (Transition.Weyl.frequency L) (-L)‖ ≤ 2 * Transition.Weyl.inputBound
+  Transition.Curved.Experiment.admissible : ∀ t ∈ Set.Icc (-L) L,
+      (Transition.Clock.matched L A R t).toComplex.Admissible (Transition.Tilt.freq (Transition.Weyl.frequency L))
+        (Transition.Curved.mode L (Transition.Clock.matched L A R) P t)
+  Transition.Curved.Experiment.readings : Transition.Curved.Observed L ε (Transition.Clock.matched L A R) P
+constructor:
+  Transition.Curved.Experiment.mk {L ε : ℝ} {b : ℝ → Transition.Shear.Frame} {q : Transition.Tilt.VI}
+    {A : ℝ → Transition.Tilt.Base ℝ} {R : ℝ → ℝ} {P : ℝ → Transition.Uniform.Op} (cuts : Transition.Curved.Cuts L)
+    (window : Transition.Passage.Window (3 / 2) L ε b q A R)
+    (actual :
+      Transition.Passage.Physical (3 / 2) (Transition.Weyl.frequency L) L ε b (Transition.Clock.matched L A R) P)
+    (input :
+      let B := Transition.Clock.matched L A R;
+      (B (-L)).toComplex.coords (Transition.Curved.mode L B P (-L)) =
+        Transition.Curved.canonical (Transition.Weyl.frequency L) (-L))
+    (bounds :
+      1 / 6 ≤ ‖Transition.Curved.canonical (Transition.Weyl.frequency L) (-L)‖ ∧
+        ‖Transition.Curved.canonical (Transition.Weyl.frequency L) (-L)‖ ≤ 2 * Transition.Weyl.inputBound)
+    (admissible :
+      ∀ t ∈ Set.Icc (-L) L,
+        (Transition.Clock.matched L A R t).toComplex.Admissible (Transition.Tilt.freq (Transition.Weyl.frequency L))
+          (Transition.Curved.mode L (Transition.Clock.matched L A R) P t))
+    (readings : Transition.Curved.Observed L ε (Transition.Clock.matched L A R) P) :
+    Transition.Curved.Experiment L ε b q A R P
+structure Transition.Curved.Outcomes (L : ℕ → ℝ) (B : ℕ → ℝ → Transition.Tilt.Base ℝ)
+  (P : ℕ → ℝ → Transition.Uniform.Op) : Prop
+number of parameters: 3
+fields:
+  Transition.Curved.Outcomes.input : ∀ (s : Transition.Weyl.Degree),
+      Filter.Tendsto (fun (n : ℕ) => Transition.Curved.signal s (L n) (B n) (P n) (-L n)) Filter.atTop
+        (nhds ↑(Transition.Curved.entryValue s))
+  Transition.Curved.Outcomes.input_nonzero : ∀ (s : Transition.Weyl.Degree), Transition.Curved.entryValue s ≠ 0
+  Transition.Curved.Outcomes.ratios : ∀ (s : Transition.Weyl.Degree),
+      Filter.Tendsto (fun (n : ℕ) => Transition.Curved.ratio s (L n) (B n) (P n)) Filter.atTop
+        (nhds ↑(Transition.Weyl.raw s))
+  Transition.Curved.Outcomes.gains : ∀ᶠ (n : ℕ) in Filter.atTop,
+      ‖Transition.Curved.signal Transition.Weyl.Degree.quad (L n) (B n) (P n) (L n)‖ <
+          ‖Transition.Curved.signal Transition.Weyl.Degree.quad (L n) (B n) (P n) (-L n)‖ ∧
+        8 * ‖Transition.Curved.signal Transition.Weyl.Degree.cube (L n) (B n) (P n) (-L n)‖ <
+          ‖Transition.Curved.signal Transition.Weyl.Degree.cube (L n) (B n) (P n) (L n)‖
+  Transition.Curved.Outcomes.incident : Filter.Tendsto
+      (fun (n : ℕ) => Transition.Curved.localSignal (L n) (B n) (P n) (-L n)) Filter.atTop
+      (nhds ↑(2 / 37 * Transition.Curved.entryValue Transition.Weyl.Degree.quad))
+  Transition.Curved.Outcomes.incident_nonzero : 2 / 37 * Transition.Curved.entryValue Transition.Weyl.Degree.quad ≠ 0
+  Transition.Curved.Outcomes.amplified : Filter.Tendsto
+      (fun (n : ℕ) =>
+        ↑(Transition.Curved.scale (L n)) *
+          Transition.Curved.localSignal (L n) (B n) (P n) (Transition.Curved.mid (L n)))
+      Filter.atTop (nhds ↑(-(2960 / 2197)))
+  Transition.Curved.Outcomes.divergent : Filter.Tendsto
+      (fun (n : ℕ) => ‖Transition.Curved.localSignal (L n) (B n) (P n) (Transition.Curved.mid (L n))‖) Filter.atTop
+      Filter.atTop
+constructor:
+  Transition.Curved.Outcomes.mk {L : ℕ → ℝ} {B : ℕ → ℝ → Transition.Tilt.Base ℝ} {P : ℕ → ℝ → Transition.Uniform.Op}
+    (input :
+      ∀ (s : Transition.Weyl.Degree),
+        Filter.Tendsto (fun (n : ℕ) => Transition.Curved.signal s (L n) (B n) (P n) (-L n)) Filter.atTop
+          (nhds ↑(Transition.Curved.entryValue s)))
+    (input_nonzero : ∀ (s : Transition.Weyl.Degree), Transition.Curved.entryValue s ≠ 0)
+    (ratios :
+      ∀ (s : Transition.Weyl.Degree),
+        Filter.Tendsto (fun (n : ℕ) => Transition.Curved.ratio s (L n) (B n) (P n)) Filter.atTop
+          (nhds ↑(Transition.Weyl.raw s)))
+    (gains :
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ‖Transition.Curved.signal Transition.Weyl.Degree.quad (L n) (B n) (P n) (L n)‖ <
+            ‖Transition.Curved.signal Transition.Weyl.Degree.quad (L n) (B n) (P n) (-L n)‖ ∧
+          8 * ‖Transition.Curved.signal Transition.Weyl.Degree.cube (L n) (B n) (P n) (-L n)‖ <
+            ‖Transition.Curved.signal Transition.Weyl.Degree.cube (L n) (B n) (P n) (L n)‖)
+    (incident :
+      Filter.Tendsto (fun (n : ℕ) => Transition.Curved.localSignal (L n) (B n) (P n) (-L n)) Filter.atTop
+        (nhds ↑(2 / 37 * Transition.Curved.entryValue Transition.Weyl.Degree.quad)))
+    (incident_nonzero : 2 / 37 * Transition.Curved.entryValue Transition.Weyl.Degree.quad ≠ 0)
+    (amplified :
+      Filter.Tendsto
+        (fun (n : ℕ) =>
+          ↑(Transition.Curved.scale (L n)) *
+            Transition.Curved.localSignal (L n) (B n) (P n) (Transition.Curved.mid (L n)))
+        Filter.atTop (nhds ↑(-(2960 / 2197))))
+    (divergent :
+      Filter.Tendsto (fun (n : ℕ) => ‖Transition.Curved.localSignal (L n) (B n) (P n) (Transition.Curved.mid (L n))‖)
+        Filter.atTop Filter.atTop) :
+    Transition.Curved.Outcomes L B P
+structure Transition.Passage.Translation (L : ℝ) (B : ℝ → Transition.Tilt.Base ℂ) (φ : ℝ → ℝ) : Prop
+number of parameters: 3
+fields:
+  Transition.Passage.Translation.cont : Continuous φ
+  Transition.Passage.Translation.center : φ 0 = 0
+  Transition.Passage.Translation.deriv : ∀ t ∈ Set.Icc (-L) L,
+      HasDerivAt (fun (s : ℝ) => ↑(φ s)) (Transition.Passage.scale B t * (B t).shiftRate) t
+constructor:
+  Transition.Passage.Translation.mk {L : ℝ} {B : ℝ → Transition.Tilt.Base ℂ} {φ : ℝ → ℝ} (cont : Continuous φ)
+    (center : φ 0 = 0)
+    (deriv :
+      ∀ t ∈ Set.Icc (-L) L, HasDerivAt (fun (s : ℝ) => ↑(φ s)) (Transition.Passage.scale B t * (B t).shiftRate) t) :
+    Transition.Passage.Translation L B φ
+structure Transition.Passage.Lifted (L κ : ℝ) (B : ℝ → Transition.Tilt.Base ℂ) (φ : ℝ → ℝ)
+  (x : ℝ → Transition.Tilt.Aug ℂ) (v : ℝ → Transition.Tilt.Mode ℂ) (p w : ℝ → ℂ) : Prop
+number of parameters: 8
+fields:
+  Transition.Passage.Lifted.initial : (v (-L)).2.2 = 0
+  Transition.Passage.Lifted.same : ∀ t ∈ Set.Icc (-L) L,
+      (B t).augment (Transition.Tilt.freq κ) (v t) = Transition.Passage.phase κ φ t • x t
+  Transition.Passage.Lifted.constraint : ∀ t ∈ Set.Icc (-L) L, (B t).lin (Transition.Tilt.freq κ) (v t) = 0
+  Transition.Passage.Lifted.recover : ∀ t ∈ Set.Icc (-L) L,
+      (B t).pError (Transition.Tilt.freq κ) (v t) (p t) = 0 ∧
+        (B t).qError (Transition.Tilt.freq κ) (v t) (p t) (w t) = 0
+  Transition.Passage.Lifted.motion : ∀ t ∈ Set.Icc (-L) L,
+      HasDerivWithinAt v (Transition.Passage.scale B t • (B t).rhs (Transition.Tilt.freq κ) (v t)) (Set.Icc (-L) L) t
+  Transition.Passage.Lifted.shapes : ∀ t ∈ Set.Icc (-L) L,
+      HasDerivWithinAt p (Transition.Passage.scale B t * Transition.Tilt.Base.pRate (v t)) (Set.Icc (-L) L) t ∧
+        HasDerivWithinAt w (Transition.Passage.scale B t * (B t).qRate (v t) (p t) (w t)) (Set.Icc (-L) L) t
+constructor:
+  Transition.Passage.Lifted.mk {L κ : ℝ} {B : ℝ → Transition.Tilt.Base ℂ} {φ : ℝ → ℝ} {x : ℝ → Transition.Tilt.Aug ℂ}
+    {v : ℝ → Transition.Tilt.Mode ℂ} {p w : ℝ → ℂ} (initial : (v (-L)).2.2 = 0)
+    (same : ∀ t ∈ Set.Icc (-L) L, (B t).augment (Transition.Tilt.freq κ) (v t) = Transition.Passage.phase κ φ t • x t)
+    (constraint : ∀ t ∈ Set.Icc (-L) L, (B t).lin (Transition.Tilt.freq κ) (v t) = 0)
+    (recover :
+      ∀ t ∈ Set.Icc (-L) L,
+        (B t).pError (Transition.Tilt.freq κ) (v t) (p t) = 0 ∧
+          (B t).qError (Transition.Tilt.freq κ) (v t) (p t) (w t) = 0)
+    (motion :
+      ∀ t ∈ Set.Icc (-L) L,
+        HasDerivWithinAt v (Transition.Passage.scale B t • (B t).rhs (Transition.Tilt.freq κ) (v t)) (Set.Icc (-L) L) t)
+    (shapes :
+      ∀ t ∈ Set.Icc (-L) L,
+        HasDerivWithinAt p (Transition.Passage.scale B t * Transition.Tilt.Base.pRate (v t)) (Set.Icc (-L) L) t ∧
+          HasDerivWithinAt w (Transition.Passage.scale B t * (B t).qRate (v t) (p t) (w t)) (Set.Icc (-L) L) t) :
+    Transition.Passage.Lifted L κ B φ x v p w
+def Transition.Passage.leadingEntry : ℝ → Fin 4 → Fin 4 → ℂ :=
+fun (m : ℝ) (i j : Fin 4) => if i = 2 ∧ j = 3 then ↑(-(Real.pi * m * Transition.Shear.leading m ^ 2)) else 0

@@ -1,0 +1,86 @@
+
+\subsection{Which long waves change sign?}\label{sec:comoving}
+The estimate \eqref{eq:main} cannot be interpreted as a relative
+estimate on each wave. For instance, for fixed $m$ and
+$x\to0$, $L\to\infty$, $\delta e^{CL}\to0$, \eqref{eq:swap} implies
+\[
+ \Tr^{\act}_{L,\kappa}e_3
+     =\eta Q_x^{-1}(E_m^{-1}e_4+o(1))=o(1),
+         \qquad \Sc_\kappa e_3=e_3.
+\]
+We used boundedness of $\eta Q_x^{-1}$. In the original coefficients
+the absolute error on this unit vector tends to one. This argument
+gives no asymptotic equivalent at the smaller scale $\eta^2$.
+
+For a separate description which does not extrapolate the free modes,
+use the cut coordinates
+\begin{equation}\label{eq:modular}
+ r_c=N_w/W,\qquad j_c=W\beta_1,\qquad
+ q_c=p+r_c,\qquad y_c=(q_c,d_1,r_c,j_c).
+\end{equation}
+The normalization by $W$ is part of the statement. In particular
+boundedness in this chart need not follow from boundedness of $f$.
+Set $T_L=\tanh(mL)$, $S_L=\sech(mL)$ and
+\[
+ G_L=mLT_L-1,\qquad B_L=T_L+mL S_L^2,\quad
+ a_L=T_L B_L+S_L^2 G_L.
+\]
+Let $\mathcal M_L$ be the real matrix which sends incoming values
+to the following outgoing values, with complex-linear extension.
+\begin{equation}\label{eq:modularmatrix}
+ \begin{split}
+ q_{c,o}&=-a_L q_{c,i}-2T_LG_L d_{1,i}/m,\quad
+ d_{1,o}=-2m S_L^2 B_L q_{c,i}-a_L d_{1,i},\\
+ r_{c,o}&=r_{c,i},\qquad
+ j_{c,o}=j_{c,i}+d_{1,o}-d_{1,i}+2mT_L r_{c,i}.
+ \end{split}
+\end{equation}
+
+\begin{proposition}[A fixed group frequency]\label{prop:comoving}
+For $0<\kappa\le1$ the interior evolution of \eqref{eq:modular} obeys
+\[
+ \|y_{c,o}-\mathcal M_L y_{c,i}\|
+       \le C e^{CL}(\delta+\kappa^2)\|y_{c,i}\|.
+\]
+For a fixed nonzero wave number $k$ in the logarithmic group coordinate
+$\upsilon=h\zeta$, this error is $o(1)$ per unit incoming vector under
+the return convention. In particular on bounded data
+$d_{1,o}=-d_{1,i}+o(1)$ and $r_{c,o}=r_{c,i}+o(1)$.
+\end{proposition}
+
+\begin{proof}
+For $\kappa\le1$, the maps \eqref{eq:cutinv} and \eqref{eq:modular}
+at both ends and their inverses on the constraint spaces cost at most
+$Ce^{CL}$. Here one can use the ambient extension of the outgoing
+map reading $p,b$ directly. Their differences cost $\mathcal E_L$.
+Thus it suffices to compare the Taub system with its continuous
+extension in the parameter $\kappa^2$ at zero. In
+$(p,d_1,N_w,\beta_1)$ the two systems have a common bound for their
+propagators $Ce^{CL}$ by \eqref{eq:energy} and the cut maps, first
+for positive $\kappa$ and then by continuity on a fixed interval.
+Their generators differ by $O(\kappa^2 e^{2L})$.
+Variation of constants proves the asserted error, also after
+\eqref{eq:modular}. Setting the parameter to zero here concerns
+only this four-dimensional matrix equation.
+
+At zero the equations in the new coordinates are
+$\dot q_c=d_1$, $\dot d_1=-2H^2q_c$, $\dot r_c=0$,
+$\dot j_c=-H^2(2q_c-r_c)$.
+Thus $j_c-d_1-mT r_c$ is constant. The columns $T,mtT-1$
+solve the second-order equation for $q_c$ and have time Wronskian $m$.
+Evaluating their fundamental matrix at the two cuts gives
+\eqref{eq:modularmatrix}.
+Finally $\upsilon=A w_g$ is the logarithm of the determinant of
+the group action on the abelian ideal, since $\tr B_0=A$.
+Recentring on the same group changes this coordinate at most by
+an additive constant, by multiplicativity of that determinant.
+Thus $\kappa=|k|h=|k|A/d_*$, up to complex conjugation, and
+$A\le\delta$. This proves the last assertion since $a_L\to1$.
+\end{proof}
+
+Keeping a group frequency fixed in this way differs from prescribing
+$z_i$ of order one. In fact $\kappa c=|k|\sigma$ on the actual
+background. On a near return this can stay very small throughout
+the chart. A large free coefficient obtained by extrapolation need
+not indicate a large local wave. The experiments below control a
+measured quantity for a specified incident scale.

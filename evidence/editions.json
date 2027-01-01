@@ -1,0 +1,23 @@
+{
+  "A": {
+    "archive": "exceptional-vi-wave-transfer.zip",
+    "sha256": "58e4453fff3b89372cd30d0f507c582e25e388a6f43b238fb66baa8da5a6131e",
+    "file_count": 237,
+    "component_manifest_sha256": "762f1b9871ee4d63267ba91819508f3b3989f40fc173d3b3572d303f728f64fd",
+    "all_archived_files_identical": true
+  },
+  "B": {
+    "archive": "exceptional-vi-recurrent-waves.zip",
+    "sha256": "ebda4282b3fd2f04f98fdf1fb15281d2a92090fd701f0a5b38a3186fe7787cdf",
+    "file_count": 373,
+    "component_manifest_sha256": "39b26e6a95a90bafe7241b19ed067898ab3051310bba725180357cc3a4f00f87",
+    "all_archived_files_identical": true
+  },
+  "CD": {
+    "archive": "exceptional-vacuum-spikes-and-recurrence.zip",
+    "sha256": "bcb2c1af87c9b3acc6cd7bd6c28f0dcbbd29971301cc3536fc0e0cd5c91b3459",
+    "file_count": 540,
+    "component_manifest_sha256": "6545e32bd4ef0d6a9471d344f93227d71f2a7dd9276c87c5056e9ea083b2ebd3",
+    "all_archived_files_identical": true
+  }
+}

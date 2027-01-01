@@ -1,0 +1,175 @@
+\section{Two commuting Killing fields and the vacuum equations}
+\subsection{Areal coordinates}
+We recall the areal formulation to specify the geometric content of the
+unknowns. These local equations follow from
+\cite[Sec.~2, (1), (6)--(12)]{iw} and the reduction in \cite{wave}.
+The equations apply both on intervals and in periodic charts.
+Set $R=e^{-s}$ and take $\theta$ constant along the area normals.
+Choose temporal gauge for the plane connection, and choose a constant
+basis of its two generators in which the first twist vanishes. The metric
+and the two connection quadratures in these conventions are
+\begin{equation}\label{eq:metric}
+\begin{split}
+ g={}&e^{2(\nu-U_0)}(-\alpha\,\dd R^2+\dd\theta^2)\\
+     &+R e^P\big[\dd y+Q\,\dd v+(G_c+QH_c)\,\dd\theta\big]^2
+          +R e^{-P}(\dd v+H_c\,\dd\theta)^2,\\
+ U_0={}&(P-s)/2,\quad \beta=\nu+\tfrac12\log\alpha,\qquad
+ (H_c)_R=\frac{K e^{2\beta}}{\sqrt\alpha\, R^3},\quad
+ (G_c)_R=-Q(H_c)_R .
+\end{split}
+\end{equation}
+Here $K\ne0$ stays fixed under perturbation. Direct inversion on the base
+gives $\chi=P+3s-2\mu+2\log|K|$ with $\mu=\log|K|+\beta+s$.
+Use
+\[
+ \begin{gathered}
+ c=R\sqrt\alpha,\qquad D=\partial_s,\qquad E=c\partial_\theta|_s,\qquad N=e^{2\mu},\\
+ U=(X,Y,Z,W)=(DP-1,e^P DQ,EP,e^P EQ).
+ \end{gathered}
+\]
+Thus $D=\nabla s/g^{-1}(\dd s,\dd s)$ on the base. Write
+$JU=(Z,W,X,Y)$, $\lambda=N/2-1$ and $M=1-U\cdot U/4+N/4$.
+Dots between vectors denote the bilinear pairing, also over $\C$.
+The reduced vacuum equations become
+\begin{align}
+ DU&=J EU+F,\qquad D\log c=\lambda,\quad D\mu=M,\label{eq:reduced}\\
+ F&=\big(\tfrac N2X+Y^2-W^2,\;(\lambda-X)Y+ZW,\;
+                \lambda Z,\;(\tfrac N2+X)W-ZY\big),\notag\\
+ 0&=\mathcal C=E\mu+\tfrac14U\cdot JU.\label{eq:momentum}
+\end{align}
+In particular the two second-order equations give the first two
+components of \eqref{eq:reduced} upon using $D=-R\partial_R$. The last
+two use $[D,E]=\lambda E$. The first-order equations for $\alpha,\beta$
+give the other rows. To reconstruct, evolve $DP=1+X$ and $DQ=e^{-P}Y$.
+The defects $Z_0=EP-Z$ and $W_0=e^PEQ-W$ satisfy
+\[
+ DZ_0=\lambda Z_0,\qquad DW_0=(N/2+X)W_0-YZ_0 .
+\]
+Since $U\cdot JF=(N-1)U\cdot JU/2$ and $EN=2NE\mu$, one also has
+$D\mathcal C=(N-1)\mathcal C$. The initial three constraints therefore
+suffice. On an interval the initial connection functions may be changed
+by choosing the fiber origins. On a circle their period integrals
+remain as holonomy data, modulo any fiber lattice.
+
+\subsection{The fractional linear action}
+
+The algebra below is the one-Killing solution generator in a two-Killing
+gauge \cite{bm,lim}. It will be important that the second twist does
+not change. Put $\Lambda=Re^P$, the squared length of the generator
+in the twist kernel.
+
+\begin{proposition}\label{prop:inversion}
+On a simply connected base choose the primitive determined up to a
+constant by $D\omega=\Lambda W$, $E\omega=\Lambda Y$. Write
+\[
+  \zeta=\omega+\ii\Lambda,\qquad V=W+\ii X,\qquad T=Y+\ii Z.
+\]
+Let $A_1,B_1,C_1,D_1$ be real constants with
+$A_1D_1-B_1C_1=1$. The substitution
+\begin{equation}\label{eq:invert}
+  f=C_1\zeta+D_1,\qquad h=\bar f/f,\qquad
+  \widehat\zeta=(A_1\zeta+B_1)/f,\qquad
+  (\widehat V,\widehat T)=h(V,T)
+\end{equation}
+preserves \eqref{eq:reduced}--\eqref{eq:momentum} at fixed
+$c,\mu,K$. It reconstructs a vacuum solution locally, and on a strip with
+connected time fibers and a transverse graph, with
+$\widehat P=P-2\log|f|$ and base metric multiplied by $|f|^2$.
+\end{proposition}
+\begin{proof}
+The equation $D(\Lambda Y)-E(\Lambda W)=\lambda\Lambda Y$
+is exactly the compatibility condition in the frame $D,E$.
+Now $(D\zeta,E\zeta)=\Lambda(V,T)$, $f\ne0$, and
+$\Im\widehat\zeta=\Lambda/|f|^2$. The derivative of the fractional
+linear map is $f^{-2}$. The evolution reads
+\[
+ DV-ET=\tfrac N2 V-\ii WV+\ii YT,\qquad
+ DT-EV=\lambda T+J_*,\quad J_*=\Im(\bar VT).
+\]
+Since $h-1=-2\ii C_1\Lambda/f$, we have
+$h^{-1}Dh=-\ii(\widehat W-W)$ and
+$h^{-1}Eh=-\ii(\widehat Y-Y)$. These give the first transformed
+equation. For the second, use
+$WT-YV=\ii J_*$ and $\widehat W T-\widehat Y V=\ii\bar h J_*$.
+Both $|V|^2+|T|^2$ and $\bar VT$ are unchanged. This gives
+the two scalar equations and the momentum constraint.
+The last row of the transformed four-component evolution gives
+compatibility of
+$D\widehat Q=e^{-\widehat P}\widehat Y$,
+$E\widehat Q=e^{-\widehat P}\widehat W$.
+The connection quadratures in \eqref{eq:metric} then apply locally,
+and on strips with connected time fibers they can be anchored on
+a transverse graph. The base factor follows from $2U_0=P-s$.
+\end{proof}
+
+\subsection{A curvature convention}
+
+We recall the frame calculation from \cite{wave} to fix the sign and
+normalization of the observables. Write the areal lapse as
+$\N=e^{\beta-(P+s)/2}=e^{-\chi/2}$.
+Let
+$\vartheta=K e^{\beta+s}$ and set $A_D=M-2-X/2$,
+$A_E=-U\cdot JU/4-Z/2$, the $D,E$ derivatives of $\log\N$.
+Take the coframe $\omega^0=\N\dd s$, $\omega^1=(\N/c)\dd\theta$,
+and $\omega^2,\omega^3$ from the last two squares of \eqref{eq:metric},
+including their length factors. With $\omega^{ij}=\omega^i\wedge\omega^j$
+direct differentiation gives
+\begin{equation}\label{eq:cartan}
+ \begin{split}
+ \N\dd\omega^0&=-A_E\omega^{01},\qquad
+ \N\dd\omega^1=(A_D-\lambda)\omega^{01},\\
+ \N\dd\omega^2&=\tfrac12(X\omega^{02}+Z\omega^{12})
+                     +Y\omega^{03}+W\omega^{13},\\
+ \N\dd\omega^3&=-(1+X/2)\omega^{03}-\tfrac12 Z\omega^{13}
+                                      -\vartheta\omega^{01}.
+ \end{split}
+\end{equation}
+The Koszul formula gives $\N$ times the connection coefficients as
+linear combinations of the entries on the right. Consequently
+$\N^2\mathrm{Riem}$ in this frame is polynomial in
+$(U,\vartheta,DU,EU)$, since $D\vartheta=M\vartheta$,
+$E\vartheta=-(U\cdot JU)\vartheta/4$.
+Simultaneous reversal of the two plane legs preserves orientation,
+changes the sign of $\vartheta$ and fixes the other structure variables.
+Therefore all scaled complete scalar contractions are even polynomials in
+$\vartheta$. Their arguments can be taken as $(U,N,DU,EU)$.
+
+For an independent way to evaluate the matrices, let $c_{ijk}$ be
+$\N$ times the spatial brackets with the output index last. Up to
+antisymmetry the only entries are
+$c_{122}=-Z/2$, $c_{132}=-W$, $c_{133}=Z/2$.
+The scaled spatial connection and positive-sign second form are
+\[
+  \Gamma_{ijk}=\tfrac12(c_{ijk}-c_{jki}+c_{kij}),\quad
+  k=\begin{pmatrix}
+  -(|U|^2+N)/4-X/2&0&-\vartheta/2\\
+   0&X/2&Y/2\\ -\vartheta/2&Y/2&-1-X/2
+  \end{pmatrix}.
+\]
+In fact $k_{11}=A_D-\lambda$, and the off-diagonal entries are the
+symmetric part of the time coefficients in \eqref{eq:cartan}. For
+a scaled coefficient $f$ of either array put
+$\partial_i^* f=\delta_{i1}(Ef-A_E f)$. The subtraction differentiates
+the inverse lapse. With repeated indices summed, Gauss and Codazzi give
+\begin{equation}\label{eq:tidal}
+ \begin{split}
+ \mathsf E_{jk}={}&\partial_i^*\Gamma_{jki}
+   -\partial_j^*\Gamma_{iki}
+   +\Gamma_{jkl}\Gamma_{ili}-\Gamma_{ikl}\Gamma_{jli}
+   -c_{ijl}\Gamma_{lki}+(\tr k)k_{jk}-(k^2)_{jk},\\
+ \mathsf B_{ij}={}&\epsilon_i{}^{ab}
+   \big(\partial_a^*k_{bj}-\Gamma_{abl} k_{lj}-\Gamma_{ajl} k_{bl}\big).
+ \end{split}
+\end{equation}
+This version needs only $(U,\vartheta,EU)$ and the momentum constraint.
+
+Here $\epsilon_{123}=+1$ and the electric and magnetic arrays include a
+factor $\N^2$. We choose the dual orientation so that the quadratic
+Weyl scalars obey
+\begin{equation}\label{eq:weyl}
+ F_c=\N^4\mathcal K=8(|\mathsf E|^2-|\mathsf B|^2),\qquad
+ G_c^{\rm W}=\N^4\mathcal P=16\,\mathsf E\cdot\mathsf B .
+\end{equation}
+The dot contracts all matrix entries. Here $\mathcal K$ is the
+Kretschmann scalar and $\mathcal P$ the contraction with one dual.
+Reversing the orientation changes only the sign of the latter.

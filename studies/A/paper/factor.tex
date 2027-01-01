@@ -1,0 +1,197 @@
+\section{Removing the two Kasner evolutions}\label{sec:factor}
+\subsection{The interface}
+On either cut take the following four coordinates of the matched state.
+\begin{equation}\label{eq:cut}
+  \mathcal D(f,b,p)=(p,d_1,N_w,\beta_1)
+       =\left(p,f_X,f_W-Wp,\frac{2b+Xp}{W}\right).
+\end{equation}
+Here and below $\beta_1$ is a momentum coordinate, distinct from the
+lapse variation $b$. For the inverse use
+\begin{equation}\label{eq:cutinv}
+ \begin{split}
+ b&=(W\beta_1-Xp)/2,\quad f_X=d_1,\quad f_W=N_w+Wp,\quad
+ f_Z=\omega c p-\sigma d_1,\\
+ f_Y&=-\frac{(1-\sigma^2)Z d_1+(X+\sigma Z)\omega cp+
+                (Y+\sigma W)f_W+(2\omega c-\sigma N)b}{W+\sigma Y}.
+ \end{split}
+\end{equation}
+These equations are exactly \eqref{eq:aug} solved for the remaining
+components. The pivots are bounded below by Lemma~\ref{lem:bg}.
+The chart is a choice of identification for the comparison. In particular
+on the interior $\beta_1$ need not equal $\ii f_Y/z$. The distinction
+is significant for small $\kappa$.
+
+On the reference solution take
+$\delta P=p\cos(\kappa\zeta)$ and
+$e^{P_*}\delta Q=w\sin(\kappa\zeta)$, with the complex-linear extension
+understood. Use dots for $\partial_t$ and put
+\[
+  H=mS,\qquad v=1-mT,\qquad \rho=\dot w-vw,\qquad H_1=Hp+zw .
+\]
+Then $f=(\dot p,-\ii\rho,\ii zp,H_1)$,
+$2b=mT p+H\rho/z$ and \eqref{eq:cut} is exactly
+$(p,\dot p,zw,\rho/z)$. Equation \eqref{eq:red} gives
+\begin{equation}\label{eq:wall}
+ \ddot p=-z^2p-2H H_1,\qquad
+ \dot w=vw+\rho,\qquad \dot\rho=-v\rho-z^2w-2Hzp .
+\end{equation}
+The transverse sine convention is useful for real waves. With complex
+coefficients these equations cover all nonzero modes.
+
+\subsection{A fundamental system and the free frames}
+Let
+\[
+  U_0=a_0J_0(z)+b_0Y_0(z),\qquad V=a_mJ_m(z)+b_mY_m(z)
+\]
+in the usual Bessel notation. Thus $\ddot U_0=-z^2U_0$ and
+$\ddot V=(m^2-z^2)V$. For a coefficient vector
+$\mathbf a=(a_0,b_0,a_m,b_m)$ define the matrix $\mathcal H_t$
+by the following output in the cut coordinates.
+\begin{equation}\label{eq:Hmatrix}
+ \begin{split}
+ p&=-T U_0-SV,\qquad \beta_1=-S U_0+TV,\\
+ d_1&=-T\dot U_0-S\dot V+mS\beta_1,\qquad
+ N_w=S\dot U_0+mV-T\dot V .
+ \end{split}
+\end{equation}
+In particular the constraint gives $b=-m U_0/2$.
+To verify the formula, use $\dot T=m S^2,\dot S=-mST,\dot z=-z$.
+In the cut coordinates \eqref{eq:wall} reads
+\[
+ \dot p=d_1,\quad \dot d_1=-(z^2+2H^2)p-2H N_w,\quad
+ \dot N_w=-mT N_w+z^2\beta_1,\quad
+ \dot\beta_1=mT\beta_1-N_w-2Hp.
+\]
+Substitution yields all four rows. The inverse in the order
+$(U_0,\dot U_0,V,\dot V)$ is
+\[
+ \left(-Tp-S\beta_1,\ -T d_1+SN_w+mS^2p,\
+       -Sp+T\beta_1,\ -Sd_1-TN_w+m\beta_1-mSTp\right).
+\]
+Expanding the alternating form on consecutive pairs shows that the
+transformation from the four seed entries preserves it. The two
+scalar frames both have time Wronskian $-2/\pi$ \cite[Sec.~10.5]{dlmf}.
+This proves invertibility and completeness, including at the center.
+
+The two free Kasner systems have $H=0$, $v=1+m$ at entry and $v=1-m$
+at exit. Extrapolate each free equation to its cut, independently of the
+other. We choose the following phases in the same cut coordinates.
+\begin{equation}\label{eq:free}
+ \begin{split}
+ \mathcal F_-(z)\mathbf a&=(U_0,\dot U_0,mV+\dot V,-V),\\
+ \mathcal F_+(z)\mathbf a&=(-U_0,-\dot U_0,mV-\dot V,V).
+ \end{split}
+\end{equation}
+Substitution in the free equations verifies these solutions. Equivalently,
+$w$ uses the orders $m+1$ and $m-1$, with the latter signed even for $m<1$
+\cite[Sec.~10.6]{dlmf}. Both free matrices pull back the alternating form
+to the same factor $-2/\pi$ times its coefficient version. In particular
+the sign of the outgoing longitudinal pair in \eqref{eq:free} is part of
+the definition of the shear.
+
+Set $x_i=\kappa e^L$ and $y_o=\kappa e^{-L}$. Define
+\begin{align}
+  E_-&=\mathcal F_-(x_i)^{-1}\mathcal H_{-L},\qquad
+  E_+=\mathcal F_+(y_o)^{-1}\mathcal H_L,\qquad
+  \Tr^*_{L,\kappa}=E_+E_-^{-1},\label{eq:E}\\
+  \Tr^{\act}_{L,\kappa}
+     &=\mathcal F_+(y_o)^{-1}\mathcal D_L\,
+        P(L,-L)\,\mathcal D_{-L}^{-1}\mathcal F_-(x_i).
+        \label{eq:act}
+\end{align}
+On the reference solution the second formula equals the first by
+\eqref{eq:Hmatrix}. Thus the reference finite transfer is symplectic.
+We make no finite-window symplectic assertion for the interior chart.
+The shear \eqref{eq:shear} preserves the same form by direct inspection.
+
+\subsection{The transition law at the incoming wavelength}\label{sec:cross}
+The operator bound in Theorem~\ref{th:main} discards information when
+$\kappa$ is small. We give a second estimate which retains all columns.
+For $0<\kappa\le1$ let
+\[
+  x=x_i,\qquad \Lambda=\tfrac2\pi\log\min(1,x),\qquad
+  Q_x\mathbf a=(a_0+\Lambda b_0,b_0,\eta a_m,b_m/\eta).
+\]
+Here $Q_x$ is a coefficient matrix, unrelated to the metric potential
+$Q$. It is symplectic by multiplication of the two determinants.
+In these coordinates the longitudinal pair is
+$(J_0,H_0)$ with $H_0=Y_0-\Lambda J_0$ and the transverse pair is
+$(J_m/\eta,\eta Y_m)$. The shift $\Lambda$ is held constant when
+differentiating. Write
+\[
+ j(z)=z^{-m}J_m(z),\qquad Y(z)=z^m Y_m(z),\qquad
+ j_*=\frac{1}{\pi m C_m},\qquad D_m=2C_m,\quad E_m=\pi m C_m^2 .
+\]
+Define $(a_x,b_x)$ by expressing the two values $(j,\dot j)$ at $x$
+in the order-zero frame $(J_0,H_0)$ at $x$. Equivalently, with
+$[f,g]=f\dot g-\dot f g$,
+\[
+ a_x=-\tfrac\pi2[j,H_0](x),\qquad b_x=-\tfrac\pi2[J_0,j](x).
+\]
+Define $O$ and $I_x$ on a generic scaled input $(a,b,A,B)$ by
+\begin{equation}\label{eq:Ix}
+ \begin{split}
+ O(a,b,A,B)&=(a-D_m B,b,A-D_m b-E_m B,B),\\
+ I_x(a,b,A,B)&=(a-2a_x A,\ b-2b_x A,\ A,\\[-3pt]
+     &\hspace{58pt} B+2(a_xb-b_xa)-\pi m j(x)^2 A).
+ \end{split}
+\end{equation}
+Both are symplectic and $Q_x\Sc_\kappa Q_x^{-1}=O$.
+
+\begin{theorem}[Four-channel comparison]\label{th:cross}
+Uniformly for $0<\kappa\le1$,
+\begin{equation}\label{eq:cross}
+ \norm{Q_x\Tr^{\act}_{L,\kappa}Q_x^{-1}-O I_x^{-1}}
+ \le C\big[\delta e^{CL}+e^{-mL}+(1+L)^2 e^{-2\min(m,1)L}\big] .
+\end{equation}
+The right side tends to zero under the same return convention. For fixed
+$m$ the leading matrix tends to $O$ as $x\to\infty$ and, as $x\to0$, to
+\begin{equation}\label{eq:swap}
+ (a,b,A,B)\longmapsto
+ \left(a+\frac{4b}{\pi m}-D_m B,\ b,\ -E_m B,\
+       B-2j_*b+\pi m j_*^2 A\right).
+\end{equation}
+In particular the third basis vector is sent to $E_m^{-1}$ times the
+fourth in the latter limit. A shear inferred solely from the
+fixed-frequency limit would leave this vector unchanged.
+\end{theorem}
+
+\subsection{Scalar estimates}
+Here and in the proof, implicit constants may depend on $I$.
+For $z\ge1$ a Bessel jet matrix with rows value and time derivative,
+multiplied on the left by $\diag(\sqrt z,1/\sqrt z)$, and its inverse in
+these scaled variables, are bounded uniformly for orders $0$ and $m$.
+This follows from the large-argument expansions and the Wronskian
+\cite[Secs.~10.5, 10.17]{dlmf}. Alternatively, $y=\sqrt z V$ obeys
+$y_{zz}+(1-(m^2-1/4)z^{-2})y=0$. The logarithmic derivative in $z$ of
+$y^2+y_z^2$ for a nonzero real solution is bounded by
+$|m^2-1/4|/z^2$.
+For $0<z\le1$ let
+\[
+ P_m(z)=z^{2m}\left(1+\int_z^1 r^{1-2m}\,\dd r\right),\qquad
+ H_\Lambda(z)=1+|\tfrac2\pi\log z-\Lambda|.
+\]
+Then
+\begin{equation}\label{eq:bessel}
+ \begin{split}
+ J_0&=1+O(z^2),\quad \dot J_0=O(z^2),\quad H_0=O(H_\Lambda),\\
+ \dot H_0&=-2/\pi+O(z^2 H_\Lambda),\\
+ |j-j_*|+|\dot j|&\lesssim z^2,\qquad
+ |Y+C_m|+|\dot Y|\lesssim P_m(z).
+ \end{split}
+\end{equation}
+For $H_0$ isolate $(2\pi^{-1}\log z-\Lambda)J_0$ before differentiating.
+The remaining analytic series is a constant plus $O(z^2)$ including
+one time derivative of the error. The series for $j$ is uniformly
+convergent with its differentiated series on this compact order range.
+See \cite[Secs.~10.2, 10.7, 10.8]{dlmf} for the series and limits.
+To control $Y$ even at integral orders, set $s'=-\log z$. Then
+$\ddot Y+2m\dot Y+e^{-2s'}Y=0$. Integrating the damped equation
+twice bounds $|Y(s')|$ by a constant plus
+$(2m)^{-1}\int_0^{s'} e^{-2v}|Y(v)|\,\dd v$.
+Gronwall bounds $Y$ uniformly. The first integration again gives the
+bound by $P_m$ for $\dot Y$, and integrating the tail to the known limit
+$-C_m$ gives the same order for the value. Indeed the integral of the
+tail is bounded by $(|\dot Y|+Cz^2)/(2m)$ using the damped equation
+started at $s'$, and $z^2\lesssim P_m(z)$ uniformly. In particular
+$P_m(z)\lesssim(1+|\log z|)z^{2\min(m,1)}$.

@@ -1,0 +1,34 @@
+Vacuum, bivector and phase identities hold exactly.
+All three finite-frequency scalar variations agree exactly.
+order 2: entry = 1, exit offset = -(m**2 + 2*m + 4)/(m**2 - 2*m + 4), slope in r^2 = (m + 2)/((m - 4)*(m - 2)*(m - 1))
+order 3: entry = 1, exit offset = -(m**2 + 2*m + 4)/(m**2 - 2*m + 4), slope in r^2 = (m - 2)*(m + 2)/(m**2*(m - 4)*(m - 1))
+Both cancellation radii and both projected combinations agree exactly.
+Free modes, unnormalized offsets, and both raw transfer laws agree.
+Maximum absolute discrepancy in 192 raw metric jet entries: 8.955e-60
+Outgoing samples at tau=44. Last two columns include division by g_j.
+m    r/r2     A2/(h gamma)     A2/(h gamma g2)   A3/(h gamma g3)
+1.25 1/2        -0.70920449813      -1.9744897959      -2.3957142857
+1.25 1       -4.2060198859e-13  -1.1709941728e-12      -1.6848979592
+1.25 2            2.8368179925       7.8979591837       1.1583673469
+1.25 r3/r2        1.6810773289       4.6802721088  -4.1992971571e-12
+1.50 1/2         -1.0946745562      -2.1346153846      -2.7670940171
+1.50 1       -9.3349542417e-55  -1.8203160771e-54      -2.5299145299
+1.50 2            4.3786982249       8.5384615385      -1.5811965812
+1.50 r3/r2          11.6765286       22.769230769  -2.5411604625e-55
+1.75 1/2         -1.2037989711      -2.2236842105      -2.9497851772
+1.75 1        1.1625925934e-51   2.1475668738e-51      -2.9044038668
+1.75 2            4.8151958844       8.8947368421      -2.7228786251
+1.75 r3/r2        77.043134151       142.31578947   1.9489012601e-48
+Additional entry/exit tests. Largest r tests the additive error.
+m=0.25 entry max error=0.05909  r=5.4032e-31 exit max error=4.153e-6
+m=0.75 entry max error=5.245e-7  r=5.7741e-18 exit max error=2.288e-16
+m=1.25 entry max error=7.807e-12  r=6.1705e-5 exit max error=4.735e-27
+m=1.75 entry max error=3.392e-12  r=6.5941e+8 exit max error=6.21e-38
+Maximum exact free-subtraction sample error, including m=1,4: 1.3354e-14
+L= 8 signed raw ratios: -0.718555180947 -8.51278939623
+L=16 signed raw ratios: -0.718584770433 -8.51282828693
+L=32 signed raw ratios: -0.718584780377 -8.51282830002
+-log(kappa)=30, input gradient=0.93162314, kappa^(1/4) times signed output gradient=-1.606439195
+-log(kappa)=60, input gradient=0.93162314, kappa^(1/4) times signed output gradient=-1.347323877
+-log(kappa)=90, input gradient=0.93162314, kappa^(1/4) times signed output gradient=-1.347291765
+All checks passed.

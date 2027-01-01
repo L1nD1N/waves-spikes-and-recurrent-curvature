@@ -1,0 +1,262 @@
+\section{Areal coordinates and genuine returns}\label{sec:bg}
+\subsection{The local equations}
+Fix a commuting pair with spacelike orbits and timelike area gradient.
+Write $R=e^{-s}$ for the area density of the pair. Align the nonzero
+twist vector with the second generator by a constant change of basis.
+Use the orientation and the sign of the constant $K$ specified by the
+last equation below. The base coordinate $\theta$ is constant along
+the area normals. In temporal gauge, the metric is
+\begin{equation}\label{eq:metric}
+ \begin{split}
+ g={}&e^{2(\nu-U_{\rm I})}(-\alpha\,\dd R^2+\dd\theta^2)\\
+ &+R e^P[\dd y+Q\,\dd v+(G+Q H_c)\,\dd\theta]^2+
+             R e^{-P}(\dd v+H_c\,\dd\theta)^2,\\
+ &P=2U_{\rm I}+s,\qquad \beta=\nu+\tfrac12\log\alpha,\qquad
+ G_R=-Q(H_c)_R,\quad (H_c)_R=\frac{K e^{2\beta}}{\sqrt\alpha R^3}.
+ \end{split}
+\end{equation}
+Here $U_{\rm I},Q,G,H_c$ are the fields $U,A,G,H$ of
+\cite[Sec.~2, (1), (6)--(12)]{iw}. The subscript on $H_c$ stands for
+connection. Changing the two fiber origins by functions of the base
+sets the temporal components of the connection to zero. The remaining
+functions of $\theta$ prescribe its two integration constants on a graph.
+
+Set
+\[
+ c=e^{-s}\sqrt\alpha,\qquad D=\partial_s,\quad E=c\partial_\theta,\qquad
+ \mu=\log|K|+\beta+s,\qquad N=K^2 e^{2(\beta+s)}.
+\]
+At $K=0$ use $\beta+s$ for $\mu$ and set $N=0$. Define
+\begin{equation}\label{eq:fields}
+ U=(X,Y,Z,W)=(DP-1,e^P DQ,EP,e^P EQ),\qquad JU=(Z,W,X,Y).
+\end{equation}
+With $\lambda=N/2-1$ and $M=1-|U|^2/4+N/4$, the equations are
+\begin{align}
+ DU&=J EU+F(U,N),\qquad D\log c=\lambda,\quad D\mu=M,
+ \label{eq:system}\\
+ F(U,N)&=\left(\tfrac N2 X+Y^2-W^2,\ 
+       (\lambda-X)Y+ZW,\ \lambda Z,\ (\tfrac N2+X)W-ZY\right),
+       \notag\\
+ 0&=\mathcal C=E\mu+\tfrac14 U\cdot JU.\label{eq:momentum}
+\end{align}
+Indeed $D=-R\partial_R$. The two wave equations of \cite{iw} give the
+first two rows of $DU$, with the $\alpha_\theta$ terms included in $E^2$.
+The commutator $[D,E]=\lambda E$ gives the other two. The three
+first-order equations for $\beta,\alpha$ give the remaining rows.
+Conversely evolve $DP=1+X$, $DQ=e^{-P}Y$. The defects
+$Z_0=EP-Z$ and $W_0=e^PEQ-W$ satisfy
+\[
+ DZ_0=\lambda Z_0,\qquad DW_0=(N/2+X)W_0-YZ_0.
+\]
+Using $EN=2NE\mu$, symmetry of $J$ and
+$U\cdot JF=(N-1)U\cdot JU/2$ gives $D\mathcal C=(N-1)\mathcal C$.
+Thus the three constraints need only hold initially. Together with
+\eqref{eq:metric} this recovers the local areal vacuum system. No global
+existence theorem for a compact torus is used.
+
+\subsection{The return and its clock}
+In the signed convention of \cite{lu,spacetime}, let
+$(x,z_H,r,b_H,n,a)$ denote $(\Sigma_1,\Sigma_3,R_1,R_3,N_-,A)$.
+Write $d=2-z_H$, $s_H=n^2+a^2$, and use a prime here for the Hubble
+time $\tau$ increasing to the past. The normalized equations are
+\begin{equation}\label{eq:H}
+ \begin{aligned}
+ x'&=2s_Hx-6b_H^2+8n^2,& z_H'&=2s_H z_H+6r^2-4n^2-3a^2,\\
+ r'&=(2s_H-x-2z_H)r,& b_H'&=(2s_H+2x+z_H)b_H-4na,\\
+ n'&=-2(1-s_H+x)n+3b_Ha,& a'&=(-2+2s_H+z_H)a .
+ \end{aligned}
+\end{equation}
+The constraints are
+\begin{equation}\label{eq:HC}
+ x^2+x z_H+z_H^2+3(r^2+b_H^2+n^2+a^2)=3,\qquad xa+2b_Hn=0 .
+\end{equation}
+We use the interior $a,r>0$. At the central event set $\tau=0$, $x=-1$,
+$d=d_c$, $a=A$, $r=r_0$ and choose the joint sign of $(n,b_H)$ so $n>0$.
+Then $b_H=A/(2n)$ and
+$n^2=d_c(3-d_c)/3-r_0^2-A^2-b_H^2$.
+We always take the branch $n(0)\ge n_*/2$, where
+$n_*=m d_* /(2\sqrt3)$. This branch condition matters because swapping
+the two smallness roles of $n$ and $b_H$ would also be compatible with a
+small $\delta$. On our branch $n(0)=n_*+O_I(\delta)$.
+
+There are exact interior centers with arbitrarily small $\delta$,
+independently of any recurrence theorem. For $v>0$ sufficiently small set
+\[
+  x=-1,\quad d_c=d_*,\quad r_0=b_H(0)=v,\quad
+  n(0)=\sqrt{\frac{n_*^2-2v^2}{1+4v^2}},\quad A=2v n(0).
+\]
+Both constraints in \eqref{eq:HC} follow by substitution, since
+$n_*^2=d_*(3-d_*)/3$. The branch condition holds for small $v$ and
+$\delta=2v n(0)+v^2\to0$. This family varies the homogeneous data.
+The next argument instead selects visits of a single background.
+
+\begin{proof}[Proof of Corollary~\ref{cor:visits}, given the estimates]
+Use Lebesgue measure in $(z_H/a,b_H/a,n/a,r/a)$, $a>0$, $r\ge0$.
+The hyperplane $r=0$ is null. The individual assertion
+\texttt{typical\_attractor} in \cite{attractor} gives, simultaneously for
+all $m$, returns arbitrarily close to
+$(-1,2-d_*,0,0,n_*,0)$ or its joint sign image at arbitrarily late times.
+At the target $x'=6n_*^2>0$. Continuous dependence and the implicit
+function theorem give nearby crossings of $x=-1$ with time shifts
+tending to zero. At each crossing choose the center as above. If needed, reverse
+the first spatial leg, changing $b_H,n$ together. We use the indicated
+orientation in the resulting frame for all signed measurements.
+The errors $\delta$ tend to zero. One can choose $L\to\infty$ slowly
+enough for all the stated bounds, and restrict it further to keep the
+whole window later than any prescribed starting time. Indeed
+$\dd t/\dd\tau=t_u\Delta/d$ stays bounded below on the controlled
+window. For crossings at $\tau_j\to\infty$ one can take
+$L_j=\min\{\sqrt{\log(1/\delta_j)},\sqrt{\tau_j}\}$ eventually. This uses the
+individual limit-set statement, since the union of limit sets alone would
+not suffice.
+\end{proof}
+
+\subsection{From the homogeneous frame to the areal fields}
+Multiply the metric by the square of the Hubble factor at the selected
+event. Denote the new Hubble factor by $\mathcal H$, so
+$\mathcal H(0)=1$ and $\mathcal H'/\mathcal H=3-2s_H$.
+For clarity we give details of the chart. The orthonormal frame at the
+central event determines the semidirect product coordinates
+$(\xi^1,\xi^2,w_g)$ with plane action
+\[
+  B_0=\begin{pmatrix}2A&-n_c\\0&-A\end{pmatrix},\qquad
+  n_c=2\sqrt3\, n(0),\qquad E_g(w_g)=\exp(w_gB_0).
+\]
+Here the plane directions span the abelian ideal and the last direction
+acts by $B_0$. This chart has no division by $A$.
+Write the moving plane frame as the columns of $E_g M_g$ and the remaining
+spatial vector as $(E_g V_g,C_g)$, with
+$M_g=\left(\begin{smallmatrix}P_g&D_g\\0&Q_g\end{smallmatrix}\right)$.
+The temporal brackets of \cite{spacetime} give, starting at $(I_2,0,1)$,
+\[
+ \begin{aligned}
+ P_g'&=(1+x)P_g,& Q_g'&=(1-x-z_H)Q_g,\\
+ D_g'&=(1-x-z_H)D_g-2\sqrt3\, b_H P_g,&
+ C_g'&=(1+z_H)C_g,\\
+ V_g'&=(1+z_H)V_g-2\sqrt3\,r(D_g,Q_g)^{\mathsf T}.
+ \end{aligned}
+\]
+The two bracket identities
+\[
+ C_g A=\mathcal H a,\qquad
+ C_g(n_c Q_g-3A D_g)=2\sqrt3\,\mathcal H nP_g
+\]
+hold by differentiation. Both sides of the second identity obey
+$Y'=(2-x)Y+6\sqrt3\,\mathcal H a b_H P_g$.
+The dual metric has base
+$-\mathcal H^{-2}\dd\tau^2+C_g^{-2}\dd w_g^2$, orbit matrix
+$(E_gM_g)^{-\mathsf T}(E_gM_g)^{-1}$ and connection
+$-E_g V_g\,\dd w_g/C_g$. It follows that
+\[
+ \begin{split}
+ R&=\frac{e^{-A w_g}}{P_g Q_g},\qquad
+ U_{\rm I}=-\log P_g-2A w_g,\\
+ Q&=-e^{3A w_g}D_g/Q_g+n_c\int_0^{w_g} e^{3A v}\,\dd v .
+ \end{split}
+\]
+Put $\Delta=d^2-a^2$. Expanding \eqref{eq:HC} gives
+\[
+ d\mp a=\tfrac14(d\mp a)^2+
+ \tfrac13(x+z_H/2\mp3a/2)^2+r^2+(b_H\mp n)^2 .
+\]
+Thus $d>|a|$ and $g^{-1}(\dd s,\dd s)=-\mathcal H^2\Delta<0$.
+Choose
+\begin{equation}\label{eq:chart}
+ \begin{split}
+ \theta&=d_*(w_g+F_g(\tau)),\quad F_g'=\frac{A C_g^2}{d\mathcal H^2},
+       \quad F_g(0)=0,\quad h=A/d_*,\\
+ u&=s-h\theta=\int_0^\tau \frac{\Delta}{d}\,\dd\tau',\qquad
+ \sigma=hc=a/d .
+ \end{split}
+\end{equation}
+The quotient gradients of $s,\theta$ are orthogonal. Their coordinate
+Jacobian is $d_*\Delta/d$. For each admissible $u$ the whole line in
+$\theta$ is available in this group chart. The base metric and twist give
+\begin{equation}\label{eq:c}
+ \begin{split}
+ c&=\frac{d_* C_g}{\mathcal H d},\qquad
+ \beta=U_{\rm I}-\log(\mathcal H R\sqrt\Delta),\\
+ K&=-\frac{2\sqrt3\,\mathcal H r}{P_g Q_g^2}
+       =-2\sqrt3\,r_0,\qquad
+ N=\frac{12r^2}{\Delta}.
+ \end{split}
+\end{equation}
+In fact the exterior derivative of the connection is
+$2\sqrt3\,r E_g(D_g,Q_g)^{\mathsf T}\dd\tau\wedge\dd w_g/C_g$.
+Its entries have ratio $-Q$ and its second entry in $(R,\theta)$ gives
+\eqref{eq:metric}. The constancy of $K$ follows from the logarithmic
+derivatives above. This also displays why the limiting value $N=0$ does
+not impose orthogonal transitivity on any interior solution.
+In particular $U,c,N$ depend on $u$ alone. Applying $D,E$ before restricting
+to a homogeneous slice gives
+\begin{equation}\label{eq:bridge}
+ U=\frac{2}{\Delta}
+ \begin{pmatrix}
+ -d(1+x)+2a^2\\ \sqrt3\,(d b_H-a n)\\ a(1+x-2d)\\
+ \sqrt3\,(d n-a b_H)
+ \end{pmatrix},\qquad Z=-\sigma(X+4).
+\end{equation}
+For example $\partial_\theta P|_u=-3h$ and
+$Z=c(\partial_\theta P|_u-hDP)$, giving the last identity.
+The tilted slice $u=\text{constant}$ is spacelike. It is also homogeneous.
+In contrast, fixing $s$ would generally cut across the homogeneous slices.
+
+\subsection{Uniform comparison of the backgrounds}
+From now on a subscript $u$ denotes differentiation in the tilted time.
+On the background the equations read
+\begin{equation}\label{eq:bg}
+ B=U_u=(I_4+\sigma J)^{-1}F,\quad c_u=\lambda c,\quad
+ N_u=2MN,\quad \sigma_u=\lambda\sigma,\quad U\cdot JU=4\sigma M.
+\end{equation}
+For $\delta=0$ the centered solution in the same normalization is
+\begin{equation}\label{eq:taub}
+ \begin{gathered}
+ P_*=t-\log\cosh(mt),\quad Q_*=m\zeta,\quad
+ \beta_*=-\log d_*-\tfrac14m^2t,\quad
+ \alpha_*=1,\quad G_*=H_{c,*}=0,\\
+ U_*=(-mT,0,0,mS),\quad c_*=e^{-t},\quad
+ N_*=h_*=0,\qquad (t,\zeta)=(u,\theta).
+ \end{gathered}
+\end{equation}
+The actual clock and spatial coordinate are fixed by
+\begin{equation}\label{eq:clock}
+ \Phi(u)=\int_0^u\frac{c\sigma}{1-\sigma^2}\,\dd u',\quad
+ \zeta=\theta-\Phi(u)=d_* w_g,\qquad
+ e^{-t}=1-\int_0^u\frac{c}{1-\sigma^2}\,\dd u'.
+\end{equation}
+Indeed $\Phi=d_*F_g$ and the base metric is
+$(d_*C_g)^{-2}(-e^{-2t}\dd t^2+\dd\zeta^2)$.
+No claim of global positivity of the right side for $e^{-t}$ is needed.
+
+\begin{lemma}[Growing charts]\label{lem:bg}
+With exponential control, $t$ covers $[-L,L]$ and
+\[
+ |u-t|+|t_u-1|+|\Phi|+|\sigma|+N+|U-U_*|+|ce^t-1|
+ \le C\delta e^{CL}.
+\]
+The same estimate holds for any fixed number of derivatives of the
+differences with adjusted constants. We may assume $|\sigma|\le1/2$,
+$N\le1$, and $W,W+\sigma Y\ge c_I e^{-mL}$ throughout the window.
+\end{lemma}
+\begin{proof}
+Use first the system \eqref{eq:H} in $u$, dividing by $\Delta/d$ and using
+$r^2$ in place of $r$. Its reference orbit has $a=b_H=r=0$ and
+\[
+ d=\frac{12}{4+m^2-2m\tanh(mu)},\quad
+ x=-1+\tfrac12 m d\tanh(mu),\quad n=\frac{m d\sech(mu)}{2\sqrt3}.
+\]
+This follows by substitution. The entire family including its two ends
+lies in a compact subset of $d>0,\Delta>0$. On a fixed neighborhood the
+vector field has bounded derivatives. The initial difference is $O_I(\delta)$.
+Gronwall up to the first exit in either time direction gives a bound
+$C\delta e^{CL}$ on $|u|\le L+3$. Decreasing the allowed error excludes
+an exit and the continuation criterion supplies this interval.
+Differentiating the equations gives the derivative bounds.
+Equation \eqref{eq:bridge} then applies, and
+$(\log(ce^u))_u=N/2$ with $c(0)=d_*/d_c$. Integrate \eqref{eq:clock}.
+The absolute error in $e^{-t}$ relative to $e^{-u}$, even after division
+by $e^{-u}$, is of exponential control type. Taking a logarithm and
+using $t_u=ce^t/(1-\sigma^2)$ proves the assertion, including invertibility
+and the stated coverage. The pivot bounds follow by comparison with
+$m\sech(mt)\ge m e^{-mL}$ after increasing the exponent.
+\end{proof}

@@ -1,0 +1,463 @@
+\section{A fixed support on the quotient line}\label{sec:support}
+
+The extent of the initial modification depends on the propagation
+radius of the reference solution. To keep it fixed as the data
+converge, we select the captured seeds with control of the integral
+along their entire orbits. This section gives an analytic argument.
+It uses estimates in the construction of the pencil in \cite{mixed}
+in addition to the conclusion of Theorem~\ref{thm:capture}.
+
+Write $a_p(\tau)$ and $\sigma_p(\tau)$ for $a$ and $a/d$ along
+$\Phi_\tau p$. Define
+\begin{equation}\label{sup:radii}
+ \mathcal L(p)=\int_0^\infty a_p\,\dd\tau,\qquad
+ H^\pm(p)=\int_0^\infty a_p(1\pm\sigma_p)\,\dd\tau .
+\end{equation}
+We use the same marked Killing pair, twist constants $(0,K)$ with
+$K\ne0$, and coordinates on the launch graph
+$u=s-\theta=0$, $\theta=\xi$, throughout.
+
+\begin{theorem}[Fixed support]\label{thm:support}
+For almost every $p\in\mathcal M$ in the ratio chart,
+$\mathcal L(p)<\infty$ and there are $p_j\in\mathcal M$ such that
+\begin{equation}\label{sup:selection}
+ p_j\longrightarrow p,\qquad
+ \lim_{\tau\to\infty}\Phi_\tau p_j=q_*,\qquad
+ \int_0^\infty |a_{p_j}-a_p|\,\dd\tau\longrightarrow0 .
+\end{equation}
+Fix any $\epsilon\in\R$ and any sequence of nonzero real numbers
+$\epsilon_j\to\epsilon$. The reference is $g_{p,\epsilon}$ from
+\eqref{eq:parabolic}, in particular the homogeneous seed for
+$\epsilon=0$.
+
+For any bounded closed interval $I=[l,r_0]$ of area-normal labels
+and any $\eta>0$, set
+\[
+ \alpha=l-H^+(p)-\eta,\qquad
+ \beta=r_0+H^-(p)+\eta .
+\]
+For all sufficiently large $j$ there are smooth vacuum data on the
+launch graph with the same marking and twists, equal to those of
+$g_{p_j,\epsilon_j}$ on $[\alpha,\beta]$ and to the reference data
+outside $[\alpha-\eta,\beta+\eta]$. The differences of the induced
+metrics and second forms from the reference tend to zero in every
+$C^k$ and every fixed finite Sobolev norm on the quotient line.
+
+Each such datum admits a development agreeing exactly with
+$g_{p_j,\epsilon_j}$ on
+\[
+ u\ge0,\qquad l-\eta/2<\theta<r_0+\eta/2 .
+\]
+For each such $j$ the Kretschmann scalar is positive throughout
+this region at all sufficiently large $u$, with threshold depending
+on $j$. For the reference there are sequences $u_n^-,u_n^+\to\infty$
+such that it is strictly negative throughout the indicated label
+interval at $u_n^-$ and strictly positive throughout it at $u_n^+$.
+\end{theorem}
+
+The support interval depends only on $p,I,\eta$. The transition
+collars may depend on the fixed $\epsilon$ and are independent of $j$.
+Their signs need not agree. Support refers to the quotient by the two
+translations. In the full
+slice the changes extend along their orbits. The development in the
+theorem need only contain the indicated region and a neighborhood of
+the launch graph. The late behavior of the transition regions is
+left open.
+
+\subsection{Selection with control of the integral}
+
+We first prove \eqref{sup:selection}. Use the log coordinates from
+Section~\ref{cap:section}, writing $u_b$ for the second wall to
+reserve $u$ for the tilted time. In this subsection
+$A=a^2+b_H^2$ and $E=a^2/A$ as in \eqref{cap:sphere}. Put
+\[
+ m=-\log r,\quad
+ u_b=-\tfrac12\log A,\quad v=-\tfrac12\log E,\quad
+ \ell=u_b+v=-\log a .
+\]
+Both $u_b$ and $v$ are nonnegative by \eqref{cap:sphere}.
+The velocities of all three logs are bounded absolutely by
+\eqref{cap:evolution} and $E'/E=-4H(H-2S)$, even at $H=0$.
+
+\paragraph{Choice of central orbits.}
+By \cite[Proposition~6]{recurrent}, $\mathcal L$ is finite almost
+everywhere. It is lower semicontinuous as the increasing limit of
+continuous finite-time integrals. The sampling measure $\nu_*$ of
+\cite[Lemma~2]{mixed} has density $a(0)^2/y_4$ in our ratio chart,
+since its last coordinate there is $\log y_4$. This is a smooth
+positive density on $\mathcal M$. For each positive rational $B$,
+discard the portion of $\{\mathcal L<B\}$ outside the support of
+$\nu_*$ restricted to this set. Each deletion is null by the
+countable base of the chart. Fix a remaining $p$ with
+$\mathcal L(p)<\infty$.
+
+Given an open neighborhood $\mathcal O$ of $p$ and a rational
+$B>\mathcal L(p)$, the set $\mathcal O\cap\{\mathcal L<B\}$ has
+positive measure. Choose a compact subset $D_*$ of positive measure
+there on which both inequalities of \cite[Proposition~3]{mixed} hold
+with a common constant. Indeed their restrictions to integer bounds
+on the constant are measurable by rational-time testing, so one can
+restrict first and then use inner regularity. This is precisely the
+sampling setup of \cite[Lemma~4]{mixed}. Only the central launch of
+each family is sampled from $D_*$. We impose no integral bound on the
+neighboring launches at this stage.
+
+\paragraph{The sections and their inverse images.}
+Use the construction in the proof of \cite[Proposition~9]{mixed}
+with $D_*$ and the countable exclusion of
+Section~\ref{cap:section}. We record the uniformity needed below.
+For $i_0\le i\le k$ take
+\[
+ T_i=2^i,\qquad \eta_i=c_0\,2^{-\nu\min(i,k-i)},\qquad
+ L_i=(\log T_i)^2,\qquad \tau_i=\vartheta_0 T_i ,
+\]
+where the sample uses a single uniform $\vartheta_0\in[1,1.1]$
+independent of the launch. The $L_i$ are the physical log cuts in
+\cite[\S4]{mixed}. For the estimates below take a common polynomial
+majorant $\mathcal P_i=C\eta_i^{-b}$, $b\ge1$, for the losses in
+\cite[Lemmas~6, 7 and Proposition~8]{mixed}, including the changes of
+chart and margin restrictions in the variation argument. The number
+of exponents is finite and they are fixed before $\nu$ is chosen.
+We can include fixed factors in this majorant, in particular reserving
+a factor of two in the lower bounds for the passive wall distances.
+
+With $\kappa$ as in the scale map of \cite{mixed}, take
+$0<\nu<\min\{\kappa,1/(8b)\}$ satisfying also the smallness conditions
+in its Proposition~9. Then choose $0<c_0<1/10$ so that the sum of the
+exceptional probabilities in its Lemma~6 is bounded by
+$2C_0c_0^{1/5}/(1-2^{-\nu/5})<1/4$. Here $C_0$ is the constant in
+that lemma. The final parameter is $\eta_k=c_0$, so the density
+bound of its Lemma~4 on the final interior region permits restriction
+to a compact set avoiding the excluded backward angles at additional
+cost less than $1/4$. Indeed the excluded directions form a null set
+in the smooth line charts. These choices require no independence
+between scales. Finally increase $i_0$ so that
+$\eta_i\ge c_0T_i^{-\nu}\ge T_i^{-\kappa}\ge T_i^{-1/2}$ and
+\begin{equation}\label{sup:loss}
+ \mathcal P_i\le C' T_i^{1/8},\qquad
+ C_1\mathcal P_i^2(1+L_i)<T_i/2,\qquad
+ 2\mathcal P_i L_i<T_i
+\end{equation}
+for all the indices, with $C_1\ge1$ larger than the log velocity
+bounds. Constants may depend on $D_*$ and the fixed choices above.
+
+For each sufficiently large $k$ choose one successful realization
+with central datum $d_k\in D_*$. The sections have the heights of
+$\Phi_{\tau_i}d_k$. Consecutive central times differ by
+$\vartheta_0 T_i\in[0.8T_i,1.3T_i]$, and the next sample has all
+three logs at least $2^{1-\nu}\eta_iT_i$. These are the time and
+terminal interior conditions for the scale map. As in the proof of
+\cite[Proposition~9]{mixed}, take the connected interval through the
+central parameter whose images stay within the successive closed
+half-balls, including the final one. Its last angular image has a
+uniform positive radius on both sides. Passing to a subsequence
+and restricting to a common closed interval gives \eqref{cap:pencil}
+at scale $T_k$.
+
+Retain the actual inverse images along this construction. For any
+member of the resulting family let $y_k$ denote its launch, obtained
+by following that member back to the first section and then applying
+$\Phi_{-\tau_{i_0}}$. Uniformly over these choices,
+\begin{equation}\label{sup:near}
+ \operatorname{dist}(y_k,d_k)\longrightarrow0
+ \qquad(k\to\infty)
+\end{equation}
+in the ratio chart. In fact the transported tangent estimate in the
+proof of \cite[Proposition~9]{mixed} bounds the derivative of each
+section-$i$ line coordinate with respect to the last angle by
+$C2^{-3(k-i)/4}$. The final angular displacement is bounded in the
+chosen chart. The segment back to the central angle lies in the
+original connected image even if the common subinterval omits the
+center. Integrate the estimate at $i=i_0$. Here the scale is fixed,
+$\eta_{i_0}\ge c_0T_{i_0}^{-\nu}$, and the coordinate changes on
+the selected sign sheet have uniform bounds. The central first
+sections come from the compact $D_*$ at times in
+$[T_{i_0},1.1T_{i_0}]$. Uniform continuity of the inverse flow and
+the local coordinate changes on this compact range proves
+\eqref{sup:near}.
+
+\paragraph{Integral between successive sections.}
+For each retained member and $i_0\le i<k$ we claim
+\begin{equation}\label{sup:block}
+ \int_{\text{section }i}^{\text{section }i+1} a\,\dd\tau
+       \le C T_i e^{-L_i}.
+\end{equation}
+The integration limits mean the actual crossing times of this
+member. For every retained input, the last part of the proof of
+\cite[Proposition~8]{mixed} bounds the difference between the
+elapsed time to the terminal crossing and the prescribed height
+gain by $\mathcal P_i(1+L_i)$ in physical units. Comparing with
+the central elapsed time bounds the duration by $CT_i$.
+
+On each free gap all three logs are at least $L_i$. At an incoming
+cut the two passive logs are at least $T_i/\mathcal P_i$.
+Indeed the polynomial lower bounds at ideal hits in
+\cite[Lemma~6]{mixed} persist on the restricted balls. The comparison
+for every prefix in the proof of its Proposition~8 puts the actual
+cut within $\mathcal P_i(1+L_i)$ of that hit in physical log units.
+The reserved margin and \eqref{sup:loss} absorb this displacement.
+By \cite[Lemma~7]{mixed} each passage lasts at most
+$\mathcal P_i(1+L_i)$. At least one of $u_b,v$ is passive there
+and hence stays above $T_i/(2\mathcal P_i)>L_i$ by
+\eqref{sup:loss}. The other is nonnegative. Thus
+$a=e^{-\ell}\le e^{-L_i}$ over the whole block, proving
+\eqref{sup:block}. The bounds are summable since
+$\sum_i 2^i\exp(-i^2(\log 2)^2)<\infty$.
+
+\paragraph{From the last section to the trapped orbit.}
+Use Lemma~\ref{cap:access} for this limiting pencil. Fix the finite
+word and a compact parameter interval about $p_\star$. Denote its
+parameter by $w$, the corresponding exact state on the last section
+by $b_k(w)$ and the positive continuous ideal duration by
+$\Delta_h(w)=h(Y_1(w))-h_0$. The endpoint of the word lies strictly
+inside the last incoming leg. The following estimate holds for some
+$c_*>0$ and all large $k$ on the subsequence,
+\begin{equation}\label{sup:word}
+ \ell\bigl(\Phi_{t\Delta_h(w)T_k} b_k(w)\bigr)\ge c_*T_k
+ \qquad(0\le t\le1)
+\end{equation}
+uniformly in $w$.
+
+To prove it, take any subsequence with parameters $w_k\to w$.
+After division by $T_k$ the left hand sides for $w_k$ have a common
+Lipschitz bound in $t$, since $\ell'=d-2\rho$ is bounded.
+For $0<t<1$ away from the finitely many hits of the limiting path,
+truncate that path at elapsed time $t\Delta_h(w)$. Its endpoints
+are interior. The initial states converge at scale $T_k$ by
+\eqref{cap:pencil} and the angle conversion in
+Section~\ref{cap:section}. In particular all starting logs exceed
+$\sqrt{T_k}$ eventually. The fixed-path comparison
+\cite[\S6.1, item~1]{essential} gives convergence of the scaled log
+sum at elapsed time $t\Delta_h(w)T_k$ to the ideal sum $u_b+v$.
+Replacing $\Delta_h(w)$ by $\Delta_h(w_k)$ changes the scaled sum
+by $o(1)$. This gives convergence on a dense set, hence uniform
+convergence in $t$ by a finite mesh and continuity of the ideal
+position. The limiting sum is strictly positive even at hits since
+they are simple. A failure of \eqref{sup:word} would give a sequence
+with scaled sums tending to zero, contradicting this argument after
+taking a convergent subsequence of parameters. The integral on the
+word is therefore at most $CT_k e^{-c_*T_k}$.
+
+By the terminal comparison in the proof of
+Theorem~\ref{thm:capture}, the logs $m,u_b,v$ and the difference
+$u_b-v$ at the end of the word are all at least $c_*T_k$, decreasing
+$c_*$ if necessary. Choose $0<\delta\le1/5$ below both absolute
+endpoint limits of the score $F$ there. For each sufficiently large
+$k$ the whole family satisfies \eqref{cap:ready} and its scores
+straddle the band. Lemma~\ref{cap:shoot} gives a member staying in
+the band forever. From now on $y_k$ denotes the launch of this
+member. If $e_k$ is its time of entry, the estimate on $A$ in that
+lemma gives
+\[
+ a_{y_k}(e_k+t)\le e^{-u_b(e_k)}e^{-t/6}\quad(t\ge0),\qquad
+ \int_{e_k}^\infty a_{y_k}\,\dd\tau\le6e^{-c_*T_k}.
+\]
+Thus the estimate on the final tail uses the exact band dynamics.
+All applications of regular passage end before the exceptional
+curvature reflection.
+
+\paragraph{Return to the given launch.}
+For fixed $i_1>i_0$ the time $t_{k,i_1}$ when the chosen member
+reaches section $i_1$ is bounded independently of $k>i_1$ by the
+block durations and the bounded first sample time. By
+\eqref{sup:near} and finite-time continuous dependence near $D_*$,
+\[
+ \int_0^{t_{k,i_1}} a_{y_k}\,\dd\tau
+   =\int_0^{t_{k,i_1}} a_{d_k}\,\dd\tau+o(1)\le B+o(1).
+\]
+The two integrals use the same elapsed time, irrespective of the
+central crossing time. Combining the remaining estimates yields
+\[
+ \limsup_{k\to\infty}\mathcal L(y_k)
+    \le B+C\sum_{i\ge i_1}T_i e^{-L_i}.
+\]
+Let $i_1\to\infty$ with $D_*$ fixed. Also $y_k\in\mathcal O$
+eventually by \eqref{sup:near} and compactness of $D_*$.
+
+Now take neighborhoods shrinking to $p$ and rational
+$B_j\downarrow\mathcal L(p)$ from above. In each choose a captured
+$p_j$ with $\mathcal L(p_j)\le B_j+1/j$. Lower semicontinuity gives
+$\mathcal L(p_j)\to\mathcal L(p)$. On every finite interval
+$a_{p_j}\to a_p$ uniformly, so for each $T$,
+\[
+ \int_T^\infty a_{p_j}\,\dd\tau\longrightarrow
+ \int_T^\infty a_p\,\dd\tau .
+\]
+Choose $T$ making the right side small and then enlarge it for the
+finitely many remaining indices. Positivity gives uniformly small
+tails and proves \eqref{sup:selection}. In particular
+$H^\pm(p_j)\to H^\pm(p)$ separately, by finite-time continuity
+and $0<a(1\pm\sigma)\le2a$.
+
+\subsection{The launch graph and its domain of dependence}
+
+For any seed with $\mathcal L<\infty$ the tilted time $u$ covers
+$[0,\infty)$ in the singular direction. Indeed $\int_0^\infty d\,\dd\tau$
+must diverge, since otherwise $(\log a)'=2\rho-d$ bounds $a$ away
+from zero. By \eqref{eq:group}--\eqref{eq:time},
+\[
+ 0\le\Phi(\tau)=\int_0^\tau a\sigma\,\dd t\le\mathcal L,\qquad
+ \frac{\dd u}{\dd\tau}=d(1-\sigma^2)>0,\qquad
+ u=\int_0^\tau d\,\dd t-\Phi(\tau).
+\]
+The transformation preserves $c=\sigma$ and the base cones by
+Proposition~\ref{prop:inversion}. In coordinates $(u,\theta)$ the
+two null speeds are $c/(1-c)$ and $-c/(1+c)$, since in $(s,\theta)$
+they are $\pm c$. Their displacement magnitudes from the graph are
+\begin{equation}\label{sup:finite}
+ h_p^\pm(u)=\int_0^u\frac{c}{1\mp c}\,\dd u'
+          =\int_0^{\tau(u)}a_p(1\pm\sigma_p)\,\dd t
+          \le H^\pm(p).
+\end{equation}
+In particular the larger radius is required on the left of the
+observation interval. This computation uses only $c<1$ at finite
+times.
+
+\paragraph{Exact constraints on two collars.}
+Further restrict $p$ to the full-measure set satisfying
+\eqref{eq:three} and $W_p(0)\ne0$, where $W_p$ is the homogeneous
+fourth component in \eqref{eq:bridge}. For the latter restriction,
+write $D_y=a^{-2}$ in the ratio chart. The equality $dn-ab_H=0$
+implies
+\[
+ 4D_y y_3^2-(y_1y_3+y_2)^2=0 ,
+\]
+a nonzero polynomial equation. These full-measure choices are
+independent of $\epsilon$.
+
+Use the normalizations of Sections~\ref{sec:system}
+and~\ref{sec:transfer} for all the exact solutions. In particular
+$\Lambda(0,\xi)=e^{-4\xi}$ for each seed and its Hubble factor at
+launch is $|K|/(2\sqrt3\,r(0))$, varying with the seed. Choose a
+common anchor for the transformed $Q$ and common initial connection
+values by the choice of fiber origins. This keeps the marked basis
+and $K$ fixed. The graph fields of $g_{p_j,\epsilon_j}$ converge
+smoothly to those of $g_{p,\epsilon}$ on each compact interval.
+
+On the reference graph the transformed component is
+\[
+ \widehat W(\theta)=
+ \Re\left(\frac{1+\epsilon\bar\zeta}{1+\epsilon\zeta}
+                     (W_p(0)+\ii X_p(0))\right),\qquad
+ \zeta=e^{-4\theta}\left(-\tfrac{\sqrt3}{2}\frac{b_H(0)}{a(0)}
+                               +\ii\right).
+\]
+It is real analytic for every finite $\theta$ and tends to
+$W_p(0)\ne0$ as $\theta\to+\infty$. Hence it cannot vanish on
+any open interval. In each of $(\alpha-\eta,\alpha)$ and
+$(\beta,\beta+\eta)$ choose a compact subinterval of positive
+length on which $|\widehat W|$ is bounded below by a positive
+constant. Use these two fixed collars for the transitions. The
+interior of the plateau may contain zeros of $\widehat W$.
+
+Interpolate just $P,Q,X,\mu,c$ between the exact data using a fixed
+smooth cutoff equal to one on $[\alpha,\beta]$, zero outside
+$[\alpha-\eta,\beta+\eta]$, and constant off the interiors of the
+collars, including neighborhoods of their endpoints. Here and below
+the variables without hats denote the fields being constructed. With
+$\partial_\theta$ taken along the graph, solve
+\begin{equation}\label{sup:constraint}
+\begin{aligned}
+ Z&=c(\partial_\theta P-1-X),&
+ W&=c(e^P\partial_\theta Q-Y),\\
+ \mathcal B&=c(\partial_\theta\mu-M)+(XZ+YW)/2=0,&
+ M&=1-|U|^2/4+e^{2\mu}/4 .
+\end{aligned}
+\end{equation}
+These equations follow from $E=c(\partial_\theta|_u-\partial_u)$
+and \eqref{eq:reduced}--\eqref{eq:momentum}. As in
+\cite[proof of Corollary~9]{recurrent}, at fixed free fields
+$W_Y=-c$, $M_Y=-(Y-cW)/2$ and
+\[
+ \mathcal B_Y=(1-c^2)W/2 .
+\]
+Here $c$ may vary across the graph. The reference has $0<c<1$,
+so this derivative has a uniform nonzero margin on the collars.
+There the implicit function theorem and compactness give a unique
+nearby smooth branch for $Y$ for all large $j$. It returns the
+corresponding exact fields near each endpoint by uniqueness.
+Elsewhere take the prescribed exact data directly. Thus the
+constraints hold globally and the differences tend smoothly to zero
+on one fixed compact support. The strict bounds $0<c<1$ persist on
+the graph.
+
+In the tilted coordinates the principal evolution is
+\begin{equation}\label{sup:tilted}
+ (I_4+cJ)\partial_u U=cJ\partial_\theta|_u U+F,\qquad
+ \partial_u\log c=\lambda,\qquad \partial_u\mu=M .
+\end{equation}
+The first matrix is positive definite. Hence these equations, the
+two primitive equations and \eqref{eq:metric} recover first time
+derivatives locally. The induced metric and second form have the
+asserted support and smooth convergence, which on fixed compact
+support also gives convergence in every fixed Sobolev norm.
+
+\paragraph{A common interior region.}
+On a short slab about the graph the reference coefficients
+$(U,\log c,\mu)$ and their derivatives of every fixed order are
+bounded on the whole line, with $c$ separated from zero and one.
+Indeed only the rotation $h$ in \eqref{eq:parabolic} introduces
+spatial dependence in these variables. For fixed $\epsilon\ne0$
+its expression in $e^{-4\theta}$ is smooth also at both ends of
+the positive half-line, using the reciprocal variable at infinity.
+This follows from \eqref{eq:pot} with $\xi=\theta-\Phi$ and
+$\Im\zeta>0$. For $\epsilon=0$ the rotation is constant.
+Apply smooth local existence for symmetric hyperbolic systems to
+\eqref{sup:tilted} for differences from this reference. The initial
+differences are small in every fixed Sobolev norm, the coefficient
+matrices are symmetric and the time matrix has a uniform positive
+lower bound. Thus a common short slab exists with $c$ still
+separated from zero and one. The possibly unbounded primitives
+$P,Q$ are recovered afterwards by quadrature, as are the connections.
+The constraint propagation of Section~\ref{sec:system} makes this
+a vacuum development on the slab.
+
+For the exact model $g_{p_j,\epsilon_j}$ put
+\[
+ \mathcal T_j=\{(u,\theta):u\ge0,\quad
+          \alpha+h_{p_j}^+(u)<\theta<\beta-h_{p_j}^-(u)\}.
+\]
+By \eqref{sup:finite} and $H^\pm(p_j)\to H^\pm(p)$ this contains
+the stated common region for every sufficiently large $j$. On the
+overlap with the slab, the two solutions agree throughout
+$\mathcal T_j$. To see this, subtract their equations, using the
+exact model's $c$ in the principal part of \eqref{sup:tilted}.
+Differences of coefficients multiply derivatives of the slab
+solution, giving bounded zeroth-order coefficients on compact
+comparison cones. The eigenspaces of $J$ are constant. The
+characteristics toward the graph have slopes given by the two null
+speeds above and zero, so the cone from any point of $\mathcal T_j$
+lies in $\mathcal T_j$ down to the agreement interval. Integration
+along the characteristics bounds the supremum of the differences
+on each cone section by a constant times its time integral from
+zero. Gronwall's inequality gives equality, and the same holds for
+the primitives and connections by their vertical quadratures.
+
+Glue the short slab to the entire exact solution on $\mathcal T_j$
+by this equality. The graph is Cauchy in the direction considered.
+Indeed the projection of a causal curve is base causal by the
+positive orbit metric in \eqref{eq:metric}. Traced toward the graph
+from the tube, it stays between the widening side characteristics
+until it enters the slab. Within the slab the base speeds are
+uniformly bounded. Thus over any finite return to the graph the
+base lies in a bounded region, and on the tube the margins from
+its sides cannot decrease in this direction. On the resulting
+compact base strips the positive definite orbit metric and the
+smooth connection bound the fiber velocities with $u$ as parameter.
+The coefficients are independent of the fiber coordinates. Hence
+an inextendible causal curve toward the graph reaches it, and does
+so only once since $u$ is temporal.
+
+Finally, on the bounded label interval we have
+$\xi=\theta-\Phi(\tau)\ge l-\eta/2-\mathcal L$ for each exact
+solution, with its own value of $\mathcal L$. The sign conclusions
+follow from \eqref{eq:signs} and the full range of $u$. Explicitly,
+denote the reference tilted time by $u_p$ and take $u_n^-=u_p(T_n)$
+and $u_n^+=u_p(S_n)$. These go to infinity and are independent
+of $\theta$. At those same $u$ values the inverse clock of any
+fixed captured seed also goes to infinity along both sequences.
+Thus, for fixed $j$, the captured sign on both sequences is
+eventually positive as $n$ increases. All local
+curvature identities for the exact models apply unchanged inside
+the tube. The time after which the captured sign persists can
+depend on $j$. This completes the proof of Theorem~\ref{thm:support}.

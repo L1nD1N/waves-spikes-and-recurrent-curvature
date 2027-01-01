@@ -1,0 +1,195 @@
+\section{Nonlinear deformations through the full history}\label{sec:transfer}
+
+\subsection{The potential and its decay}
+
+Fix a seed in $\mathcal M$, write $v=b_H/a$ and take
+\begin{equation}\label{eq:pot}
+ \Lambda=e^{-4\xi}\exp\left(-2\int_0^\tau(1+x)\,\dd t\right),
+ \qquad \omega=-\tfrac{\sqrt3}{2}\Lambda v,\qquad
+ \zeta=\omega+\ii\Lambda .
+\end{equation}
+This fixes the additive constant in the potential. For a real
+$\epsilon$ denote by $g_{p,\epsilon}$ the transform of the seed $p$
+given by
+\begin{equation}\label{eq:parabolic}
+ f=1+\epsilon\zeta,\qquad
+ \widehat\zeta=\zeta/f,\qquad h=\bar f/f,\qquad
+ (\widehat V,\widehat T)=h(V,T).
+\end{equation}
+We keep $K$ fixed. The following argument also verifies that the
+normalizations of the two systems agree globally on the strip.
+
+In the group chart
+\[
+  D=(d\partial_\tau-a^2\partial_\xi)/\Delta,\qquad
+  E=(a/d)(\partial_\xi-D).
+\]
+Since $v'=2(1+x)v-4n$, the exact derivatives are
+\begin{equation}\label{eq:potder}
+ \partial_\tau\zeta=\Lambda(2\sqrt3\,n-2\ii(1+x)),\qquad
+ \partial_\xi\zeta=-4\zeta .
+\end{equation}
+Thus $D\zeta=\Lambda V$, $E\zeta=\Lambda T$ by \eqref{eq:bridge}.
+The chart image is a strip $s-\theta\in J$ with $J$ an open interval
+by \eqref{eq:time}. It is simply connected. Proposition~\ref{prop:inversion}
+and the connection quadratures give an exact vacuum spacetime throughout
+this strip. In particular every finite $\tau$ is covered. Choose
+$\widehat Q$ by its value at $(\tau,\xi)=(0,0)$ and the two connection
+origins on $\tau=0$ smoothly, with the original choices at $\epsilon=0$.
+This also gives smooth dependence of the initial fields, including the
+induced metric and second form, on every compact subinterval of the
+launch graph. Indeed the differentiated quadratures use only smooth
+functions of $(p,\epsilon,\tau,\xi)$ on each such finite domain, and
+$|f|$ stays bounded below locally in these variables.
+
+Set $S(\tau)=2\int_0^\tau\rho\,\dd t$. Two identities control all
+transitions, including those near $d=0$. From $x=-2vn$ and the Gauss
+constraint,
+\[
+ \partial_\tau\log|\zeta|=-\frac{2+x/2}{1+3v^2/4},
+ \qquad \rho(1+v^2)=1-r^2-(z_H+x/2)^2/3 .
+\]
+In particular $|x|\le2$ gives for $\tau\ge0$
+\begin{equation}\label{eq:decay}
+ |\zeta(\tau,\xi)|\le|\zeta(0,\xi)|e^{-S(\tau)/2}.
+\end{equation}
+Each mixed derivative of $\zeta$ involving at least one time derivative
+is $O(\Lambda)$ by \eqref{eq:potder} and compactness of the polynomial
+flow. Pure space derivatives are multiples of $\zeta$.
+
+We call a seed \emph{recurrent} here if it has all three types of
+subsequences in \eqref{eq:three} below. For these seeds
+$S\to\infty$ since the curvature returns have $|n|$ bounded below
+and a uniform bound on $|n'|$. One can pass to disjoint intervals
+of a fixed positive length about the returns. For seeds tending to
+$q_*$ we have $a\to0$, $\Lambda\to0$ on every right half-line
+$\xi\ge l$, and $v\to0$. To see the last fact write
+$\kappa=2\rho+2x+z_H$. Eventually $\kappa\ge1$ and $a$ decreases.
+Integrating the $b_H$ equation backwards gives
+\[
+ b_H(t)=4\int_t^\infty \exp\left(-\int_t^u\kappa\,\dd w\right)
+                    a(u)n(u)\,\dd u,\qquad
+ |v(t)|\le4\sup_{u\ge t}|n(u)|.
+\]
+Thus also on this branch $|\zeta|\to0$ uniformly on each such half-line.
+For either case and any fixed $\epsilon$, all fixed-order derivatives
+of $\log|f|$ and $h-1$, including order zero, are
+$O(|\epsilon\zeta|)$ on the tail where $|\epsilon\zeta|\le1/2$.
+For small enough $|\epsilon|$ depending on $p,l$, this estimate starts
+at launch by \eqref{eq:decay}.
+
+\subsection{A frame without small denominators}\label{sec:frame}
+
+The preceding bound controls more than the transformed potential.
+Put $L=|f|/\HH$. In the transformed metric take the first two
+orthonormal legs to be $L\,\dd\tau,(L/a)\,\dd\xi$ and use the
+transformed last two legs in \eqref{eq:metric}. Denoting this coframe
+by $\omega^\alpha$ and its wedges by $\omega^{\alpha\beta}$, we obtain
+\begin{equation}\label{eq:frame}
+\begin{aligned}
+ L\,\dd\omega^0 &=-a(\partial_\xi\log L)\omega^{01},\\
+ L\,\dd\omega^1 &=\partial_\tau\log(L/a)\,\omega^{01},\\
+ L\,\dd\omega^2 &=\tfrac12\partial_\tau\log\widehat\Lambda\,\omega^{02}
+       +\tfrac a2\partial_\xi\log\widehat\Lambda\,\omega^{12}\\
+   &\hspace{9mm}+e^{\widehat P}\partial_\tau\widehat Q\,\omega^{03}
+       +ae^{\widehat P}\partial_\xi\widehat Q\,\omega^{13},\\
+ L\,\dd\omega^3 &=\partial_\tau\log(R/\sqrt{\widehat\Lambda})\,\omega^{03}
+       +a\partial_\xi\log(R/\sqrt{\widehat\Lambda})\,\omega^{13}
+       -\operatorname{sgn}(K)2\sqrt3\,r\,\omega^{01}.
+\end{aligned}
+\end{equation}
+Here the connection terms in the third line cancel by the $G_c$
+quadrature. The last coefficient is unchanged, since the base legs
+and the last leg scale by $|f|$ and so does $L$.
+Its seed magnitude is $\sqrt{\Delta N}=2\sqrt3\,r$ by the
+determinant-one change between oriented orthonormal base frames.
+Using $\partial_\tau=dD+aE$ and $a\partial_\xi=aD+dE$ gives
+\[
+ \begin{aligned}
+ e^{\widehat P}\partial_\tau\widehat Q
+       +\ii a\partial_\xi\log\widehat\Lambda
+       &=h(dT+aV)=h(2\sqrt3\,b_H-4\ii a),\\
+ ae^{\widehat P}\partial_\xi\widehat Q
+       +\ii\partial_\tau\log\widehat\Lambda
+       &=h(dV+aT)=h(2\sqrt3\,n-2\ii(1+x)).
+ \end{aligned}
+\]
+The remaining terms use $\partial_\tau\log R=-d$,
+$\partial_\xi\log R=-1$ and $\partial_\tau\log(L/a)=-3+d+\partial_\tau\log|f|$.
+
+Consequently the structure coefficients in \eqref{eq:frame} and
+the scaled first derivatives of $\log L$ differ from the seed arrays
+by $O(|\epsilon\zeta|)$ to each fixed finite derivative order on the
+stated domain. The Koszul formula gives the same estimate for the
+scaled connection. On its scalar entries the scaled dual frame acts
+as $\partial_\tau,a\partial_\xi,0,0$. Differentiating $L^{-j}$ costs
+only a scaled first derivative of $\log L$ after factoring out $L^{-j}$.
+It follows by induction from the curvature formula that
+$L^{2+j}\nabla^j\mathrm{Riem}$ has the same error at each fixed $j$
+in the respective frames. The volume density on the slices is $LR/a$.
+Its logarithmic derivative is $-3+\partial_\tau\log|f|$, so the
+expanding Hubble factor on them is
+$L^{-1}(1-\partial_\tau\log|f|/3)$. On a sufficiently late tail
+one can equivalently use this factor to normalize the curvature.
+
+\subsection{Two incompatible asymptotics}\label{sec:tails}
+
+Consider the states
+\[
+  q_\pm=(-1,2/25,0,0,\pm12\sqrt3/25,0),\qquad
+  f_b=(0,0,0,b,0,0),\quad b=\pm1.
+\]
+By the individual limit-set statement of \cite[Theorem 1]{essential},
+for almost every seed there exist $q\in\{q_+,q_-\}$, a sign $b$
+and sequences $T_j,S_j,B_j\to+\infty$ with
+\begin{equation}\label{eq:three}
+ \Phi_{T_j}p\to q,\qquad
+ \Phi_{S_j}p\to q_*,\qquad
+ \Phi_{B_j}p\to f_b .
+\end{equation}
+The statement uses the union with the sign-flipped limit set, so the
+two sign choices are made separately. They do not depend on $\epsilon$.
+
+In the following let $F,G$ denote $F_c,G_c^{\rm W}$ for the transformed
+solution. The lapse normalization is
+\begin{equation}\label{eq:chi}
+ \widehat\chi=2\log\HH+\log\Delta-2\log|f|,\qquad
+ (\mathcal K,\mathcal P)=e^{2\widehat\chi}(F,G).
+\end{equation}
+Near $q_\pm$ or $q_*$ the denominators $d,\Delta$ stay positive.
+Thus $\widehat U-U\to0$ and $E\widehat U\to0$ on the relevant
+sequences by the potential estimate and $E=(a/d)(\partial_\xi-D)$.
+At $q_\pm$ the limiting $U$ is $(0,0,0,\pm3/2)$ and at $q_*$
+it is $(X_*,0,0,0)$ with $X_*=-4-2\sqrt3$. All these limiting jets
+have $N=0$. For $Y=Z=0$, $N=0$, $EU=0$ write
+\[
+ j_0=\tfrac14(1-(1+X)^2-W^2),\quad b_0=X/2,\quad d_0=-1-X/2 .
+\]
+The matrices in \eqref{eq:tidal} are diagonal with entries
+\begin{equation}\label{eq:diag}
+\begin{aligned}
+ \mathsf E&=(-j_0-W^2/2,\ b_0(j_0+d_0)+W^2/2,\
+                              d_0(j_0+b_0)-W^2/2),\\
+ \mathsf B&=\tfrac W2(b_0-d_0,\ j_0-2b_0+d_0,\ b_0-j_0).
+\end{aligned}
+\end{equation}
+Substitution gives
+\begin{equation}\label{eq:signs}
+ \begin{array}{c|cc}
+     &\widehat W^2& F\\ \hline
+  T_j &9/4+o(1)&-441/256+o(1)\\
+  S_j &o(1)&9312+5376\sqrt3+o(1).
+ \end{array}
+\end{equation}
+On a captured seed the second row holds as $\tau\to\infty$ without
+a subsequence. All errors are uniform on $\xi\ge l$ for each fixed
+$l$. The sign of $\mathcal K$ equals that of $F$. Since
+$\HH'/\HH\ge1$, $\Delta$ is bounded below at the specified observations
+and $|f|\to1$ uniformly on each right half-line, we have
+$\mathcal K\to-\infty$ at $T_j$ and $\mathcal K\to+\infty$ at $S_j$.
+The latter divergence holds on the entire captured tail. Along any
+continuous path with $\tau\to+\infty$ and $\xi$ bounded below,
+$\mathcal K$ therefore crosses zero infinitely often in the recurrent
+case. A horizontal path of constant $\xi$ has finite proper time
+to this end since $L=O(e^{-\tau})$. No geodesic assumption enters
+these signs.

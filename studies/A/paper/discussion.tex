@@ -1,0 +1,97 @@
+\section{Scope and verification}\label{sec:scope}
+
+Three limits have different meanings. Sending the cuts to infinity at
+fixed frequency gives a shear in two free coefficient pairs.
+Holding the entry argument fixed probes a transition at a prescribed
+incident scale. Holding a wave number fixed in the group instead gives
+the regime in Proposition~\ref{prop:comoving}. The local gradient also
+depends on the exit scale, even when the data at entry agree. These
+distinctions are essential for a stability interpretation.
+
+The measurement in Theorem~\ref{th:gain} uses the distinguished orbit
+planes. The Weyl tests in Theorem~\ref{th:weyl} dispense with them.
+One long-wavelength projection may vanish at leading order while the
+other detects a nonzero response. The construction permits general
+smooth variations of local constrained data, but the quantified examples
+use specific incident modes. Neither exact tangent realization nor the
+two-sided estimates for arbitrarily small amplitudes produce an
+order-one nonlinear effect from a ball of common radius. We have
+made no assumptions about phase correlations between visits.
+
+\subsection{The normalized statement checked in Lean}
+Here is the quantifier order of the uniform result in the accompanying
+formalization. The starting equations are the normalized equations of
+Sections~\ref{sec:bg}--\ref{sec:uniform}. Take the positive choice of
+$n$ after frame alignment. A normalized scalar frame consists of the
+two real solution pairs of orders $0,m$ with time Wronskians $-2/\pi$,
+the large-argument bounds of Section~\ref{sec:factor}, and the following
+conditions at zero. The order-zero pair is $O(1+|\log z|)$ with
+time derivatives approaching $0,-2/\pi$. For the order-$m$ pair
+$V=J_m,Y_m$ require $z^m V\to 0,-C_m$, respectively, and
+$(1-\log z)z^m(\dot V-m V)\to0$. The classical Bessel pairs meet these
+conditions. The definition allows other choices of the second solutions.
+
+\begin{proposition}[Normalized propagation]\label{prop:lean}
+For every fixed $m>0$ such frames exist. For each such frame and
+each $\ve>0$ there is $L_0\ge0$ such that for every $L\ge L_0$ there
+is a radius $\delta_0>0$ with the following properties.
+\begin{enumerate}
+\item Interior central data with $\delta\le\delta_0$ exist. Each
+such datum on the prescribed branch has a regular normalized evolution
+with a matched clock covering $[-L,L]$. One may also take a prescribed
+evolution covering $-L-2\le u\le L+2$.
+\item With that clock and one spatial translation, for all $\kappa>0$
+the unique augmented propagator preserves both constraints. Every
+admissible input has a lift satisfying \eqref{eq:lin}, \eqref{eq:lift}
+and the two temporal reconstruction equations throughout the closed
+interval, with $l=0$ at entry.
+\item Each weighted matrix entry on the left of \eqref{eq:main}
+has modulus below $\ve$. For $0<\kappa\le1$ the same holds for
+the entries of the difference in \eqref{eq:cross}.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+For the classical pairs these assertions follow from the preceding
+estimates by choosing $L$ first and then decreasing the central radius.
+For the frame convention above, the Wronskian fixes the first solutions
+and the second may differ by constant multiples of them. Indeed the
+second solution in each classical pair has nonzero prescribed tail
+coefficient, so the first solution has no component in that direction.
+The same estimates hold for each such fixed frame with constants depending
+on the frame. In \eqref{eq:Ix} use its own shifted order-zero pair.
+The Lean proof constructs normalized frames directly by ODE methods and
+uses sequential limits to prove the uniform conclusions. To obtain the
+lift, undo the translation by $e^{-\ii\kappa\Phi}$ and integrate
+$(l/D_\omega)_u=Nb/D_\omega$ from the initial cut. With $r=l/D_\omega$, the solution of \eqref{eq:lin} is
+$(f,b,0)+r(hB,hM,D_\omega)$ in the original phase convention.
+The spatial relabeling parameter for the added line is $-r$.
+\end{proof}
+
+The formal results include the leading rank-one limit, the obstruction
+on the third column, the central signal and its free comparison. They
+also include the interior limits in \eqref{eq:ratios} and
+\eqref{eq:gradient}, starting from the spatial bracket and second-form
+data of \eqref{eq:gauss}. These use limits on selected windows.
+The proofs construct sequences of interior data and also apply to
+prescribed visits with vanishing central error and eventual coverage
+of each fixed compact interval.
+
+The derivation from four-dimensional geometry, local nonlinear existence,
+the full spacetime gauge argument, identification of the classical
+Bessel functions, explicit uniform rates on compact strength intervals,
+and the nonlinear and metric norm consequences are analytic parts of
+the paper. The proof map details these boundaries. The individual
+limit-set statement is an external input to Corollary~\ref{cor:visits}.
+No result here relies on a general inhomogeneous stability or
+instability assertion for the singularity.
+
+\subsection*{Contributions and disclosure}
+L1nD1N directed the project. OpenAI Codex (AI co-author) developed the
+analysis and formalization, wrote the manuscript and coordinated
+verification. Claude Opus 5.6 and Gemini Neon contributed independent
+derivations, criticism of the matching and normalization, and checks
+of the long-wave interpretation. The accompanying contribution record
+describes the division of work. The manuscript has not undergone
+external peer review.
+
+

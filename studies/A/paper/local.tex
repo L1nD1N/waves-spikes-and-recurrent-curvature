@@ -1,0 +1,101 @@
+\subsection{Local growth modulo changes of coordinates}
+The last test has a consequence for the metric itself. This step is
+important because bounded amplitudes of differentiated variables need
+not give a bounded metric perturbation.
+
+At either cut let $n_\ell$ be a unit normal obtained from $\dd\ell$ and
+$g_+=g+2n_\ell^\flat\otimes n_\ell^\flat$. For a metric variation $h_g$
+define the pointwise norm
+\[
+  \mathfrak N_j(h_g)=\sum_{b=0}^j d_\K^{-b}|\nabla^b h_g|_{g_+}.
+\]
+All derivatives use the background connection. Denote by $\mathcal V$
+the sum of the space of smooth Lie derivatives of the metric and the
+linear span of variations through spatially homogeneous metrics on
+our domain.
+
+\begin{corollary}[Metric derivatives]\label{cor:jets}
+For the asymmetric experiment of Theorem~\ref{th:weyl}, a single
+representative of the incident variation satisfies
+$\sup_{\inc}\mathfrak N_j(h_g)\le C_j$ for every fixed $j$. At a point
+$q_o$ of maximal output gradient one has
+\[
+ \inf_{V\in\mathcal V}\mathfrak N_3(h_g+V)(q_o)
+       \ge c_0\kappa^{-1/4}.
+\]
+On a connected output piece spanning a full cycle one also has
+\[
+ \inf_{V\in\mathcal V}\sup_{\out}\mathfrak N_2(h_g+V)
+       \ge c_0\kappa^{-27/20}.
+\]
+The latter assertion uses a region growing in local curvature units.
+The first lower bound is pointwise.
+\end{corollary}
+
+\begin{proof}
+Start with $l=0$ and zero variations of the two connection primitives
+on the initial slice. Since $\kappa c\to1/2$ there, \eqref{eq:lift}
+and the scalar constraint bound $p_1,w_1,g_1$ uniformly by the size of
+$f$. The latter is bounded by the fixed-argument input formulas in
+Section~\ref{sec:curvature}. To control all derivatives, set
+\[
+ a_2=\frac{ce^{(P-s)/2}}{\N}(\delta G+Q\delta H_c),\qquad
+ a_3=\frac{ce^{(-P-s)/2}}{\N}\delta H_c,\qquad
+ \eta_g=g_1-p_1/2.
+\]
+In the fixed background coframe
+\[
+ \begin{aligned}
+ \delta\omega^0&=\eta_g\omega^0,&
+ \delta\omega^1&=(\eta_g-l)\omega^1,\\
+ \delta\omega^2&=p_1\omega^2/2+w_1\omega^3+a_2\omega^1,&
+ \delta\omega^3&=-p_1\omega^3/2+a_3\omega^1 .
+ \end{aligned}
+\]
+The evolution in this same representative uses \eqref{eq:lin} and
+\begin{equation}\label{eq:primitives}
+ \begin{aligned}
+ Dp_1&=(v_1)_X,&
+ Dw_1&=(1+X)w_1+(v_1)_Y-Yp_1,\\
+ Da_2&=(\lambda+X/2-A_D)a_2+Ya_3+\vartheta w_1,\\
+ Da_3&=(\lambda-1-X/2-A_D)a_3-\vartheta(2g_1-l).
+ \end{aligned}
+\end{equation}
+For instance $D\delta H_c=(2g_1-l)DH_c$ and
+$D\delta G+Q D\delta H_c=-\delta Q\,DH_c$. These equations and
+\eqref{eq:bg} have smooth coefficients in the bounded entry variables
+$U,\sigma,\vartheta,\kappa c$, with $|\sigma|\le1/2$. All fixed orders
+of $D$ derivatives are thus bounded at entry. In the $\theta$ phase
+an $E$ derivative acts as $\omega c-\sigma D$. Plane derivatives on the
+components vanish. By \eqref{eq:cartan}, the frame connection and the
+logarithmic derivatives of the lapse in units of $\N^{-1}$ are bounded
+with their differentiated coefficients. Iterating covariant differentiation
+now bounds $\N^b\nabla^b h_g$. The boost between the areal and
+homogeneous normals is bounded, and $\N d_\K=\sqrt{1-\sigma^2}|\ell_u|$
+is bounded above and below at both ends. This proves the input assertion.
+
+At the output we need only upper bounds for the differential of each
+measurement on an arbitrary variation $H$. Write
+$B[H]=\delta L_2[H]-((L_2)_u/\ell_u)\delta\ell[H]$, without a mode
+restriction. We claim
+\[
+ |B[H]|\le C\mathfrak N_2(H),\qquad
+ |\delta\Xi_2[H]|_{g_+}/d_\K\le C\mathfrak N_3(H).
+\]
+Indeed $\N^2\mathrm{Riem}$ and $\N^3\nabla\mathrm{Riem}$ are bounded by
+\eqref{eq:cartan} and \eqref{eq:bg}, and $F_c$ is bounded away from
+zero. Varying the connection gives terms linear in $\nabla H$.
+Varying curvature then uses $\nabla^2 H$ and products of curvature
+with $H$. Its derivative adds $\nabla^3 H$, curvature times $\nabla H$
+and differentiated curvature times $H$. The normalized contractions
+obey the same bounds by the product rule. Finally $(L_2)_u/\ell_u$
+is bounded, and the spatial differential of $B[H]$ is the pullback of
+$\delta\Xi_2[H]$, which annihilates the background normal.
+
+For every $V\in\mathcal V$ the latter differential is zero, so $B[V]$
+is spatially constant on the connected piece. The pointwise claim
+follows from \eqref{eq:gradient}. The difference of $B[h_g+V]$
+between a crest and a trough has absolute value $2|\A_{2,o}|$,
+comparable to $\kappa^{-1/4}/z_o=\kappa^{-27/20}$. This proves the
+second assertion.
+\end{proof}

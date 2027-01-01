@@ -1,0 +1,189 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=27mm,bottom=28mm,headheight=14pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx,fancyhdr,xcolor,booktabs,enumitem,bm,mathrsfs}
+\definecolor{ink}{RGB}{19,48,69}
+\definecolor{link}{RGB}{0,86,94}
+\usepackage[colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Formation and resolution of vacuum spikes without a reflection condition},
+ pdfsubject={Nonlinear vacuum dynamics with two spacelike symmetries},
+ pdfauthor={L1nD1N and OpenAI Codex (AI co-author)}}
+\setlength{\emergencystretch}{2em}
+\setlength{\jot}{4pt}
+\setlength{\parskip}{1.5pt plus 1pt minus 1pt}
+\setlength{\parindent}{1.15em}
+\linespread{1.02}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{Formation and resolution of vacuum spikes}}
+\fancyhead[R]{\small\color{ink}Twisted $G_2$ vacuum}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\VI}{\mathrm{VI}_{-1/9}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\ve}{\varepsilon}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\wt}{\mathcal W}
+\newcommand{\Obs}{\mathcal O}
+\newcommand{\Dq}{\mathcal D}
+\newcommand{\kb}{\mathfrak b}
+\newcommand{\kbp}{\mathfrak p}
+\newcommand{\kbq}{\mathfrak q}
+\newcommand{\WW}{\mathscr W}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\pre}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\hex}[1]{\href{https://hexagonmath.org/pdf/#1}{Hexagon #1}}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\im}{Im}
+\numberwithin{equation}{section}
+\newcommand{\N}{\mathcal N}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\setcounter{tocdepth}{1}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\color{ink}\LARGE\bfseries Formation and resolution of vacuum spikes\\[4pt]
+without a reflection condition\par}
+\vspace{7pt}
+{\large Two nonlinear regimes for a nonzero twist}\\[12pt]
+{\large L1nD1N and OpenAI Codex (AI co-author)}\\[5pt]
+{\small Research manuscript \quad $\cdot$ \quad 1 January 2027}
+\end{center}
+
+\begin{abstract}
+We follow spatial concentration through a large twist pulse in a
+vacuum spacetime with two commuting spacelike Killing fields. In one
+regime we prove formation and subsequent resolution on a fixed interval.
+An open ball of normalized constraint data, of radius independent of
+the delay, selects a spatial label and two pulse times. The separation
+of the pulses tends to infinity. A transverse contrast between two
+Weyl scalars, initially spread over many curvature radii, contracts to
+one curvature scale. It then disappears uniformly on a fixed arc.
+A single freely falling observer also detects the change. In a second
+regime on the circle, a moving zero persists through a twist pulse.
+We prove a two-slope law for the distance between two scalar readings
+on a common curvature level. No reflection condition fixes either
+center. Both theorems concern a family with small initial normalized
+twist term and arbitrarily long finite evolution.
+\end{abstract}
+
+\section{How to detect a transient spike}
+
+A spatial feature that occupies a shrinking coordinate interval may
+remain too broad to be seen within a curvature radius. A second
+ambiguity arises when the time needed to reach a given curvature
+varies rapidly with position. To control both effects, we measure
+spatial contrast on a hypersurface defined by one curvature scalar,
+using another dimensionless scalar as the signal. We then compare the
+distance between prescribed signals with the local curvature radius.
+The spacetime and these measurements evolve together.
+
+We consider two questions. Can a zero of a spatial derivative track
+a large nonlinear change of the surrounding velocities without any
+symmetry pinning the zero? Can a narrow feature become visible on
+the curvature scale and subsequently disappear across a \emph{fixed}
+interval? The first question admits a quantitative answer for small
+incoming speed. For the second we use a different regime, with an
+incoming speed close to one in an inverted target coordinate.
+
+\paragraph{The resolving event.}
+Our main result is Theorem~\ref{thm:resolution}. The time coordinate
+is minus the logarithm of orbit area. In normalized data close to
+\eqref{res:initial}, the initial twist term is of order $e^{-2a_*L}$
+with $a_*>0$ fixed. The admissible ball in these data has positive
+radius independent of $L$. For \emph{every} member, an incoming
+profile selects a label and a speed $n$ just below one. The twist
+pulse changes the speed to $4/n$. A second pulse, delayed by order
+$(1-n)L$, turns the motion. Near it the width in the area-normal
+spatial coordinate is comparable to the local characteristic speed.
+More precisely, if $\mathcal K$ and $\mathcal P$ are the quadratic
+Weyl invariants of \eqref{eq:weyl}, the dimensionless spatial variation
+of $\mathcal P/\mathcal K$ on a positive $\mathcal K$ level goes
+from exponentially small to order one and back to exponentially
+small. The last conclusion holds on an entire arc with a common
+outgoing velocity branch. Corollary~\ref{res:geodesic} gives a rest
+frame version along one geodesic selected at the second pulse.
+
+\paragraph{The narrowing event.}
+Theorem~\ref{thm:narrow} treats smooth members of a relatively open
+set of periodic data. The small parameter is the initial size of the
+normalized twist term. Within a fixed interval we locate the unique
+simple zero, follow its drift and prove a spatial profile through the
+pulse. With $m$ the selected small incoming speed, the inverse width
+has logarithmic slopes $m$ and $4/m$ in areal time. The corresponding
+proper length on a curvature level obeys \eqref{nar:length} with two
+different exponents. This regime illustrates the distinction between
+rapid coordinate narrowing and a large curvature-normalized gradient.
+
+\paragraph{Relation to earlier work.}
+The local velocity change is already encoded in the isolated
+twist law of Berger, Isenberg and Weaver \cite[eq.~(62)]{biw}
+by subtracting one from their velocity. Solution generation,
+spike chains, the exact non-orthogonally transitive spike and numerical
+joint transitions appear in \cite{bm,rw,hul,lim,limnum}. In particular
+the reference sequence in the second regime is familiar from
+\cite[eq.~(55)]{lim}. For rigorous results in the zero-twist Gowdy
+problem see \cite{wli,zd}. Recent manuscripts \cite{zhao,zl1,zl2}
+study special torus-symmetric families, including recurrent transients.
+The family results of \cite[Theorems 131.1 and 140.1]{liBKL} also
+motivate care with quantifiers. Selecting a member after a perturbation
+of a family and proving an estimate for every member of an open ball
+are different problems. The focused waves of \cite[Parts IV and V]{oai}
+concern a self-similar collapsing core and its stability under an echo
+map. The mechanism below depends on a zero and a twist-driven velocity
+change in a two-symmetry system. None of those recent preprint claims
+is used in the proof.
+
+\paragraph{What is proved uniformly.}
+The two theorems have different data and scales. They cannot be
+concatenated. The twist constant may stay fixed and nonzero. The
+initial area or the initial lapse normalization then varies with the
+small parameter. We make no assertion about infinitely many such
+events on a single spacetime, or about perturbations breaking the
+two Killing symmetries.
+
+\medskip
+\noindent\textit{Organization.}
+Section 2 gives the equations, the action on the fields and the
+curvature formulas. Sections~\ref{sec:narrow} and~\ref{sec:resolution}
+are independent after Section 2. Each begins with its data and the
+precise statement.
+
+\input{system}
+\input{narrow}
+\input{resolve}
+
+\section{Verification and scope}
+
+The proofs here are analytic. The accompanying Lean files
+\texttt{Nonlinear.Layer} verify the modulation identities with their
+spatial errors, the lifted angular representation and the one-dimensional
+reflection and width laws under the stated error bounds.
+The \texttt{Nonlinear.Joint} files verify the cancellations used on the
+outgoing branch. These checks cover selected steps. In particular the
+existence, energy, profile and spacetime estimates, including the
+geodesic argument, require the proofs in this article.
+The accompanying verification record maps statements to their exact
+formal hypotheses.
+
+\smallskip
+\noindent\textit{Contributions.}
+L1nD1N directed the project. OpenAI Codex (AI co-author) and its
+parallel agents developed and checked the arguments and prepared
+the text and code. See the accompanying contribution record for
+the roles of other tools and the sources of the conventions.
+\input{references}
+\end{document}

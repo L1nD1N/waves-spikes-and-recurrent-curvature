@@ -1,0 +1,313 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm,top=28mm,bottom=28mm,headheight=14pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx,fancyhdr,xcolor,booktabs}
+\definecolor{ink}{RGB}{19,48,69}
+\definecolor{link}{RGB}{0,86,94}
+\usepackage[colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Spatial waves through a curvature transition in exceptional vacuum Bianchi VI(-1/9)},
+ pdfsubject={Constrained local vacuum perturbations and Weyl curvature},
+ pdfauthor={L1nD1N and OpenAI Codex (AI co-author)}}
+\setlength{\emergencystretch}{2em}
+\setlength{\jot}{5pt}
+\setlength{\parskip}{1.5pt plus 1pt minus 1pt}
+\setlength{\parindent}{1.15em}
+\linespread{1.02}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{Spatial waves through a curvature transition}}
+\fancyhead[R]{\small\color{ink}Exceptional vacuum Bianchi $\VI$}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\VI}{\mathrm{VI}_{-1/9}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\id}{\mathrm{Id}}
+\newcommand{\ve}{\varepsilon}
+\newcommand{\K}{\mathcal K}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\Tr}{\mathcal T}
+\newcommand{\Sc}{\mathcal S}
+\newcommand{\A}{\mathcal A}
+\newcommand{\I}{\mathcal I}
+\newcommand{\B}{\mathcal B}
+\newcommand{\N}{\mathcal N}
+\newcommand{\freq}{\kappa}
+\newcommand{\inc}{\mathrm i}
+\newcommand{\out}{\mathrm o}
+\newcommand{\fr}{\mathrm{fr}}
+\newcommand{\act}{\mathrm{VI}}
+\newcommand{\Gr}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\pre}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\hex}[1]{\href{https://hexagonmath.org/pdf/#1}{Hexagon #1}}
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\im}{Im}
+\DeclareMathOperator{\re}{Re}
+\numberwithin{equation}{section}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\color{ink}\LARGE\bfseries Spatial waves through a curvature transition\\[4pt]in exceptional vacuum Bianchi $\VI$\par}
+\vspace{11pt}
+{\large L1nD1N and OpenAI Codex (AI co-author)}\\[5pt]
+{\small Research manuscript \quad $\cdot$ \quad 31 December 2026}
+\end{center}
+\begin{abstract}
+We study local vacuum waves with two commuting spatial symmetries during one
+curvature transition of an exceptional Bianchi $\VI$ solution. On a near return to
+a Taub profile we solve the linear constraints modulo gauge, match the characteristic
+clocks, and compare the resulting propagators on growing intervals. Retaining
+two constrained amplitudes gives an estimate uniform over all nonzero spatial
+frequencies. Eliminating both amplitudes destroys this uniformity in the norm
+of the four remaining derivatives.
+
+After factoring out the two Kasner evolutions we obtain an explicit symplectic
+shear, with a uniform error relative to its operator norm. We test the physical
+effect separately. For a profile of strength $3/2$, bounded incoming data give
+a clock-referenced spatial derivative asymptotic to
+$(111/50)\kappa^{-1/2}$ at the center, while the incoming Kasner continuation
+gives $O(\kappa^{5/2})$. Two Weyl contrasts separate the outgoing free term
+from the transmitted term. With identical cuts one contrast can decrease
+while the other increases by a factor exceeding eight. The conclusions apply
+on a sequence of visits of one background using the individual limit-set
+theorem. The incident wave is chosen anew on each visit.
+\end{abstract}
+
+\section{The question}\label{sec:intro}
+
+A homogeneous vacuum solution can change its Kasner exponents many times
+on the way to a spacelike singularity. What happens to a spatial wave during
+one such change? Three effects complicate the comparison. A displacement of
+the transition can be large in a time plot. The two Kasner regimes already
+produce substantial growth or decay. Finally, a small change of light speed
+can produce an order-one phase error at high frequency. We remove these
+effects separately.
+
+We follow local perturbations preserving the two translations in the derived
+abelian subgroup. These leave one spatial coordinate free. There is no
+periodic identification. The unperturbed spacetime has nonzero Killing twist
+on every comparison interval. A type II solution is used to calculate the
+limit. Neither the perturbations nor the actual backgrounds are required to
+solve the twist-free equations.
+
+\subsection{Results and conventions}
+Time increases to the past. Fix a compact interval $I\subset (0,\infty)$ and a
+strength $m\in I$. Use the near branch $|n(0)|\ge m d_* /(4\sqrt3)$ of
+a return in Section~\ref{sec:bg}. At its central slice let $d_c$ be the
+normalized area rate, $A>0$ the class B variable and $r_0>0$ the off-diagonal
+shear defined in Section~\ref{sec:bg}. Set
+\[
+ d_*=\frac{12}{4+m^2},\qquad
+ \delta=|d_c-d_*|+A+r_0^2,\qquad
+ T=\tanh(mt),\quad S=\sech(mt),\quad z=\kappa e^{-t}.
+\]
+The spatial frequency $\kappa>0$ is in the centered group coordinate $\zeta$.
+We use complex amplitudes with phase $\exp(\ii\kappa\zeta)$ and take real
+parts. Negative frequencies follow by conjugation. The matched time $t$ is
+a logarithmic conformal coordinate fixed by the central slice. Thus $z$ is
+the wave number in reference characteristic units. A change of physical
+scale from visit to visit is part of the convention. The zero mode has
+different integration constants and will be excluded throughout.
+
+A statement on $[-L,L]$ with \emph{exponential control} means that there are
+$C\ge1$ and $c>0$, independent of the return and of $L\ge1$, for which it
+holds whenever $\delta e^{CL}\le c$. An error denoted by $\mathcal E_L$ is
+bounded in absolute value or operator norm by $C\delta e^{CL}$. There are
+only finitely many such estimates at any fixed derivative order. We may
+increase $C$ and decrease $c$ to enforce them together. In particular any
+fixed power of $e^L$ multiplying such an error can be absorbed by increasing
+the exponent. For a limiting assertion we require the corresponding error
+to tend to zero. One possible choice for all fixed exponential losses is
+$L=\sqrt{\log(1/\delta)}$ along a sequence $\delta\to0$.
+
+Here is the main estimate. Sections~\ref{sec:quotient} and \ref{sec:factor}
+give the interface and the free frames. In brief, we match the variations of
+the orbit shape, its velocity, a transverse spatial derivative, and a
+momentum variable supplied by the scalar constraint. At zero twist the last
+two coordinates are $zw$ and $\rho/z$, where $w$ is a transverse shape
+variation and $\rho$ its canonical velocity. We use the same coordinates on
+the actual and comparison solutions.
+
+\begin{theorem}[One transition]\label{th:main}
+With exponential control, for every $\kappa>0$ the linearized vacuum
+system with fixed twists in the given symmetry class has a four-dimensional
+complex space of constrained modes modulo gauge. Every such mode is
+locally tangent to a family of exact vacuum solutions. In the augmented
+norm of \eqref{eq:aug} its matched evolution differs from the reference
+one by $\mathcal E_L$, uniformly in $\kappa$ in the sense of
+Proposition~\ref{prop:augmented}.
+
+Let $\Tr^{\act}_{L,\kappa}$ send the four incoming free coefficients at $-L$
+to the outgoing free coefficients at $L$ by this evolution.
+Put $C_m=2^m\Gamma(m)/\pi$, $\eta=\kappa^m$ and
+\begin{equation}\label{eq:shear}
+ \Sc_\kappa(a_0,b_0,a_m,b_m)=
+ \left(a_0-\frac{2C_m b_m}{\eta},\ b_0,\
+ a_m-\frac{2C_m b_0}{\eta}-\frac{\pi m C_m^2 b_m}{\eta^2},\ b_m\right).
+\end{equation}
+Then $\Sc_\kappa$ is symplectic in these two pairs and
+\begin{equation}\label{eq:main}
+ \sup_{\kappa>0}\min(1,\kappa^{2m})
+ \norm{\Tr^{\act}_{L,\kappa}-\Sc_\kappa}
+ \le C\big[\delta e^{CL}+(1+L)^2(e^{-mL}+e^{-2L})\big].
+\end{equation}
+The constants are uniform on $I$.
+\end{theorem}
+
+The weight in \eqref{eq:main} is comparable to $1/\norm{\Sc_\kappa}$. In
+particular, along \emph{any} joint limit $\kappa\to0$, $L\to\infty$ with
+$\delta e^{CL}\to0$ and $m$ fixed,
+\[
+  \kappa^{2m}\Tr^{\act}_{L,\kappa}
+      \longrightarrow -\pi m C_m^2\,e_3e_4^{\mathsf T}.
+\]
+Indices start at one. This controls the transfer relative to its largest
+gain. It need not give a small error relative to each individual output.
+Indeed, rescaling $(a_m,b_m)$ to $(\eta a_m,b_m/\eta)$ removes all the
+frequency powers from \eqref{eq:shear}. We therefore test amplification by
+observations defined directly from the geometry.
+
+In the next two experiments take $L\to\infty$ along the near branch
+with $\delta e^{CL}\to0$ for the enlarged common exponent.
+Input is specified by the cut tuple in \eqref{eq:cut}.
+
+\begin{theorem}[A signal and its free comparison]\label{th:gain}
+Take $m=3/2$, $\kappa=e^{-L}$. Use the bounded input in
+Section~\ref{sec:crest} with $z=1$ on the incoming cut. The signed sine
+coefficient of the first variation of the spatial derivative $\I$ in
+\eqref{eq:obs} at the central slice satisfies
+\[
+  \sqrt{\kappa}\,\I_{\sin}^{\act}(0)\longrightarrow \frac{111}{50}.
+\]
+For identical incoming cut coordinates, which at $z_i=1$ are
+the reference tuple $(p,\dot p,w,\rho)$, propagated in the incoming
+Kasner geometry alone, the absolute value of this coefficient is bounded by
+$5\sqrt{53}\,\kappa^{5/2}$. The comparison uses the same duration in the
+specified clocks. The derivative vanishes wherever $D\chi\ne0$ on homogeneous
+backgrounds whose transitive group preserves the planes and acts
+on the chosen Killing pair by constant basis changes.
+\end{theorem}
+
+We can dispense even with the choice of a Killing pair in the measurement.
+Write $\K=C_{abcd}C^{abcd}$ for the quadratic Weyl contraction,
+$\ell=\log\K$ where $\K>0$, and $L_2=C_{abcd}{}^\star C^{abcd}/\K$.
+For a dimensionless cubic analogue $L_3$ see \eqref{eq:weyldef}.
+For either ratio set
+\begin{equation}\label{eq:xi}
+ \Xi_j=\dd L_j-
+ \frac{\Gr{\dd L_j}{\dd\ell}}{\Gr{\dd\ell}{\dd\ell}}\dd\ell,\qquad
+ \mathcal D_j=\frac{\Gr{\Xi_j}{\Xi_j}}{-\Gr{\dd\ell}{\dd\ell}}.
+\end{equation}
+The pairings are Lorentzian and the clock gradient must be timelike.
+The measurements are used near the two cuts only.
+Let $\A_j$ be the complex amplitude of the variation of $L_j$ at fixed
+$\K$ as defined in \eqref{eq:A}. A contrast across half a wavelength
+and a local spatial gradient give different information.
+
+\begin{theorem}[Curvature tests]\label{th:weyl}
+Take $m=3/2$ and $\kappa=\tfrac12 e^{-L}$. Use the transverse mode of
+Section~\ref{sec:curvature} initialized at $-L$.
+\begin{enumerate}
+\item On the symmetric cuts $-L,L$ the signed limiting ratios
+$\A_{j,\out}/\A_{j,\inc}$ have absolute values strictly less than one for
+$j=2$ and strictly greater than eight for $j=3$. Their approximate values
+are $-0.718585$ and $-8.512828$. More generally the two measurements
+separate the leading transmitted and free terms in \eqref{eq:two}.
+\item On replacing the second cut by
+$t=\tfrac1{10}\log(1/\kappa)$, the peak norm of the first variation
+of $\Xi_2$ in units of $|\dd\ell|=\sqrt{-\Gr{\dd\ell}{\dd\ell}}$
+has order $\kappa^{-1/4}$, compared with order one at entry.
+On suitable pieces of the corresponding curvature levels there are exact
+local vacuum families $g_\varpi$ for which
+\[
+  \sup_{\inc}\mathcal D_2(g_\varpi)\asymp \varpi^2,\qquad
+  \sup_{\out}\mathcal D_2(g_\varpi)\asymp \varpi^2\kappa^{-1/2}
+\]
+for all sufficiently small nonzero $\varpi$ on each window. The
+comparison constants are uniform. The permitted size of $\varpi$ may
+shrink with the window.
+\end{enumerate}
+\end{theorem}
+
+Theorems~\ref{th:gain} and \ref{th:weyl} prescribe different experiments.
+The first compares a transition with a free continuation from the same
+data. The second gives purely spacetime tests, without a residual coordinate
+choice in the measured scalar. At the two distant cuts the local gradient
+includes a wavelength factor absent from the contrast. In particular the
+symmetric-cut contrast ratio alone gives no lower bound for gradient growth.
+
+\begin{corollary}[Quantifiers]\label{cor:visits}
+Subject to the individual homogeneous limit-set theorem of \cite{attractor},
+for almost every expanding datum in the ratio chart, each prescribed
+$m>0$ admits a sequence of visits with $L\to\infty$ to which
+Theorem~\ref{th:main} applies. For $m=3/2$ each of the two experiments can
+be performed along such a sequence on the same homogeneous spacetime.
+\end{corollary}
+
+We import only the stated return property, with no speed or frequency of
+recurrence. The estimates themselves are local theorems with explicit
+initial hypotheses. In particular the examples exclude a uniform linear
+bound in terms of the incident cut norm over these starting slices
+and waves. They give no growth
+theorem from a fixed Cauchy surface, no construction following one wave
+through infinitely many transitions and no claim about generic nonlinear
+inhomogeneous data or strong cosmic censorship.
+
+\subsection{Relation to earlier work}
+The exceptional homogeneous equations and the role of the extra shear are
+described in \cite{hhw,lu}. The local areal equations come from
+\cite{bcim,iw}. The four first-order variables used below also occur,
+up to notation, in \cite[Sec.~2]{liTidal}. The twisting of the spatial
+bundle in twisted Gowdy symmetry and the twist constants of a Killing pair
+are different notions \cite[Sec.~2]{rendall}. The latter are nonzero as a
+pair on our interior solutions.
+
+Exact waves on type II backgrounds have a long history \cite{bf1,bf2}.
+The inversion and Gowdy--Ernst transformations in \cite{rw,lim} already
+give the reference profile from a Kasner solution. Kasner perturbations
+along a principal direction admit Bessel polarizations
+\cite[Sec.~IV]{kup}. Rendall \cite[Sec.~5]{rendall} considers the very
+linearization used at zero twist. We retain both couplings, as follows
+directly by varying the nonlinear equations. In particular
+$\delta(Q_R^2-Q_\theta^2)=-2m\,\partial_\theta\delta Q$
+at $Q=m\theta$. This term is absent from the displayed equation (52)
+of the arXiv version cited there. Our argument uses the nonlinear system
+and verifies the mode transformation in both directions.
+
+Three recent preprints require a particularly close comparison. Li
+\cite[Secs.~2, 4]{liTidal} treats tidal returns and uses curvature ratios.
+Zhao \cite[Sec.~6.3 and p.~53]{zhao} uses differential rank and a
+normalized Gram determinant on inhomogeneous type II passages. To compare normalizations, put
+$q_\ell=\Gr{\dd\ell}{\dd\ell}$ and $B_0=\K^2(1+L_2^2)$.
+Here $\mathcal D_2=-\det\operatorname{Gram}(\dd\ell,\dd L_2)/q_\ell^2$.
+Using $\dd B_0\wedge\dd L_2=2B_0\,\dd\ell\wedge\dd L_2$ shows
+that the functional on p.~53 of \cite{zhao}, applied to $L_2$, is
+$4q_\ell^2\mathcal D_2/\sqrt{B_0}$. Its application there uses
+components of the speciality index. In \cite[Secs.~280, 326, 351]{liBKL} one finds a Bessel
+projection on a Kasner flight, a transmitted logarithmic difference and a
+second spatial derivative in a product law across a passage. Thus a quadratic
+frequency correction by itself would be insufficient to distinguish our
+conclusions. These manuscripts are comparison sources. We use none of
+their recent nonlinear existence or stability claims as input.
+
+The contributions pursued here are the uniform transfer on actual
+exceptional backgrounds, the dependence of uniformity on which constrained
+quantities are measured, and the explicit signed response of two Weyl
+ratios for the same incident family. Gauge invariance by linearizing a
+vanishing tensor is classical \cite{sw,dotti}. Curvature invariants of the
+unperturbed Taub solution are also well studied \cite{bini}. Our tests use
+the frequency-dependent first variations on matched curvature levels.
+The accompanying prior-work record gives the precise ranges inspected.

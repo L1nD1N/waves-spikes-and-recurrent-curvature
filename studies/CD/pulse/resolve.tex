@@ -1,0 +1,1717 @@
+\section{Resolution near the second pulse}\label{sec:resolution}
+
+Here we consider a separate parameter range. The incoming auxiliary
+speed is just below one. This puts a second pulse within a small
+fraction of the incoming damping time after the twist pulse. The
+curvature contrast then occurs on the scale of a curvature radius.
+We follow the subsequent expansion of the core until there is a
+common outgoing Kasner branch on a fixed spatial interval.
+
+The order of states is that of the joint transition of
+\cite{hul,lim,limnum}. The exact transformations and the use of
+velocity profiles to construct spikes have precedents in
+\cite{rw,hul,lim}. We give the data, the choices of phase and the
+error estimates for this parameter range. No reflection condition
+will enter the estimates.
+
+\subsection{Data and result}\label{res:data}
+
+We use \eqref{eq:metric} and \eqref{eq:reduced}, writing $t=s$,
+$D=\partial_t$, $E=c\partial_\theta$, $C=e^t c$. Tildes mark the
+physical fields. Untilded fields belong to an auxiliary solution
+obtained by inversion. Both solutions have the same $c,\beta$ and
+twist term $N$. With a fixed nonzero twist constant $K$, let
+\[
+ v=1-\delta,\qquad a_*=1-v^2/4,\qquad
+ b=\beta+\log|K|+a_*L,\qquad N=e^{2(b+t-a_*L)} .
+\]
+Equivalently one can take $|K|=e^{-a_*L}$ and $b=\beta$.
+Thus the large parameter $L$ sets the size of the initial twist
+term. In the fixed-$K$ convention the initial $\beta$ is translated.
+All dimensionless conclusions hold in both conventions.
+
+On $[-4,4]$ at $t=0$ use the physical data
+\[
+ (C,\widetilde P,\widetilde Q,\widetilde X,\widetilde Y)\in
+ H^m\times H^{m+1}\times H^{m+1}\times H^m\times H^m,
+ \qquad b(0,0)\in\R .
+\]
+Here $\widetilde X=D\widetilde P-1$ and
+$\widetilde Y=e^{\widetilde P}D\widetilde Q$.
+The spatial states $\widetilde Z=E\widetilde P$,
+$\widetilde W=e^{\widetilde P}E\widetilde Q$ are prescribed by these
+functions. The momentum equation
+$2Eb=-\widetilde X\widetilde Z-\widetilde Y\widetilde W$
+determines the rest of $b$. Locally choose the two temporal-gauge connection anchors to vanish
+on the initial slice by a choice of fiber origins. Put
+\[
+ A(z)=\frac{z^2-1}{1+z^2},\qquad B(z)=\frac{2z}{1+z^2}.
+\]
+Our open set is a ball in the displayed product space, including
+the scalar anchor, about
+\begin{equation}\label{res:initial}
+ \left(\epsilon,-\log(1+\theta^2),-v\theta^2/\epsilon,
+                  -v A(\theta),\epsilon A(\theta),0\right).
+\end{equation}
+The radius will be independent of $L$. Smooth data may be used
+throughout by taking the intersection with this ball.
+
+For the inversion chart integrate
+$\partial_\theta\widetilde\omega=e^{\widetilde P-t}\widetilde Y/c$
+on the initial interval with $\widetilde\omega(0,0)=0$.
+Use Proposition~\ref{prop:inversion} with
+\[
+ \omega+\ii\Lambda=-1/(\widetilde\omega+\ii e^{\widetilde P-t}),
+ \qquad H=\log\Lambda=P-t .
+\]
+In this chart write $U=(X,Y,Z,W)$ with
+$X=DH$, $Z=EH$, $D\omega=\Lambda W$, $E\omega=\Lambda Y$.
+The data \eqref{res:initial} give exactly
+\begin{equation}\label{res:seed}
+ H=0,\quad\omega=\theta,\quad X=-v,\quad Y=\epsilon,\quad
+ Z=W=0,\quad C=\epsilon,\quad b=0 .
+\end{equation}
+Inverting back uses $z=\omega/\Lambda$ and
+\begin{equation}\label{res:rotation}
+ \begin{split}
+ (\widetilde X,\widetilde W)&=(A(z)X-B(z)W,\ B(z)X+A(z)W),\\
+ (\widetilde Z,\widetilde Y)&=(A(z)Z-B(z)Y,\ B(z)Z+A(z)Y).
+ \end{split}
+\end{equation}
+The anchor fixes the chart for each physical datum. It imposes no
+restriction on those data.
+
+For a curvature measurement let $\mathcal K=R_{abcd}R^{abcd}$,
+$\mathcal P=\epsilon^{abef}R_{abcd}R_{ef}{}^{cd}/2$, where
+$\epsilon^{abef}$ is the volume tensor in a chosen orientation.
+On $\mathcal K>0$ put $\Pi=\mathcal P/\mathcal K$. Where
+$\dd\mathcal K$ is timelike, set
+\begin{equation}\label{res:signal}
+ \mathcal D=\mathcal K^{-1/4}
+       \big|\nabla_{\{\mathcal K=\mathrm{const}\}}\Pi\big| .
+\end{equation}
+The derivative is intrinsic to the spacelike level through the event.
+A change of orientation leaves $\mathcal D$ unchanged. Lengths on
+these levels will be measured horizontally, orthogonally to the
+symmetry planes. At rank two the common kernel of the two curvature
+differentials specifies those planes intrinsically.
+
+For parameters $0<\delta<\kappa$ define
+\begin{equation}\label{res:times}
+ \begin{split}
+ t_0&=(1-\delta)L,\qquad t_2=(1+\delta)L,\\
+ t_3&=(3/2-\kappa)L,\qquad t_4=(3/2+\kappa)L,\\
+ J_{\mathrm{out}}&=[(3/2+\kappa/2)L,t_4].
+ \end{split}
+\end{equation}
+We use $\mathcal E$ for an error bounded by $D_0 e^{-\eta L}$
+for some $D_0,\eta>0$. These constants are uniform on the ball,
+with all small parameters and the regularity fixed. They may change
+at each occurrence. A norm subscript denotes the same bound in that
+norm. On a bounded range of rescaled variables the constants may
+also depend on that range. Polynomial factors in $L$ can be absorbed
+by decreasing $\eta$.
+
+\begin{theorem}\label{thm:resolution}
+Choose $\kappa>0$ sufficiently small, $m$ sufficiently large depending
+on $\kappa$, then $\delta>0$ sufficiently small depending on both,
+and $\epsilon>0$ sufficiently small depending on these choices.
+There exist a ball about \eqref{res:initial} of positive radius,
+an interval $I=[-r_I,r_I]$ with $r_I>0$ and $L_0<\infty$ such
+that for $L\ge L_0$ all these data have a vacuum development on
+$I$ through $t_4$. There are a label $x_\infty\in[-r_I/2,r_I/2]$
+and a function $n$ on $I$, continuous in the normalized data and
+independent of $L$ for fixed data, with
+\[
+  |n-v|\le\delta^3,\qquad \|n\|_{C^1(I)}\le D_0 .
+\]
+In the central formulas below write $n=n(x_\infty)$, $r_+=4/n$,
+$d=r_+-1$. There are phases
+\begin{equation}\label{res:leading}
+ T_N=\frac{a_* L}{1-n^2/4}+O(1),\qquad
+ T_Y=\frac{4a_* L}{4-n}+O(1),
+\end{equation}
+specified to exponential accuracy by \eqref{res:phases} below.
+The following conclusions hold.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item
+For $t_0\le t\le t_2$ let a subscript $c$ mean evaluation at
+$x_\infty$, and put $\ell=\Lambda_c/\omega_{\theta,c}=c_c/Y_c$.
+This is positive. In $\theta=x_\infty+\ell(t)u$, uniformly on
+bounded $u$-intervals,
+\begin{equation}\label{res:profile}
+ (\widetilde X,\widetilde W,\widetilde Z,\widetilde Y)
+   =(A(u)X_c,B(u)X_c,-B(u)Y_c,A(u)Y_c)+\mathcal E_{C^1_u}.
+\end{equation}
+Let $r$ increase from $n$ to $r_+$ with
+$2r'=r(r-n)(r_+-r)$ and $r(0)=(n+r_+)/2$.
+Writing $r_t=r(t-T_N)$, one has
+\begin{equation}\label{res:pulses}
+ \begin{split}
+ X_c&=-r_t+d(1+\tanh(d(t-T_Y)))+\mathcal E,\\
+ Y_c&=d/\cosh(d(t-T_Y))+\mathcal E,\qquad
+ N_c=(r_t-n)(r_+-r_t)+\mathcal E,\\
+ (\log\ell)'&=X_c+\mathcal E .
+ \end{split}
+\end{equation}
+In particular the twist term reaches $(r_+-n)^2/4+\mathcal E$.
+The minimum width is comparable to $e^{-T_Y}$, with prefactor
+given by \eqref{res:widthmin}. The ratio $\ell/c_c$ is exponentially
+large at both ends of this window and $1/d+\mathcal E$ at $T_Y$.
+At times with $|X_c|$ bounded below by a fixed positive number,
+$\widetilde W$ has a unique simple zero near $u=0$ at $u=\mathcal E$.
+No zero is held fixed by a symmetry condition.
+
+\item
+At the events on $x_\infty$ with times
+$t_b=t_0,(T_N+T_Y)/2,T_Y$, the curvature pair
+$(\mathcal K,\mathcal P)$ has rank two, $\mathcal K>0$ and
+$\dd\mathcal K$ is timelike. At the first two events
+$\mathcal D$ is comparable to $Y_c(t_b)$, exponentially small.
+At the third event
+\begin{equation}\label{res:rankresult}
+ \mathcal D=\frac{186}{11\,1584^{1/4}}+O(\delta)+\mathcal E ,
+\end{equation}
+where the coefficient in $O(\delta)$ is absolute. For each
+sufficiently small fixed $\lambda_0>0$ there is, through each event
+on its curvature level, a local transverse arc with ends at
+$\Pi=\pm\lambda_0$. Its length in units of $\mathcal K^{-1/4}$
+is comparable to $1/Y_c(t_b)$ in the first two cases and to one
+in the third. The comparison constants may depend on $\lambda_0$.
+The rescaled metric at the second pulse is given in
+\eqref{res:metriclimit}.
+
+\item
+On $J_{\mathrm{out}}\times I$, put $p(\theta)=4/n(\theta)-2$. Then
+\begin{equation}\label{res:outclaim}
+ (\widetilde X,\widetilde W,\widetilde Z,\widetilde Y,N)
+                =(-p(\theta),0,0,0,0)+\mathcal E .
+\end{equation}
+Here $\mathcal K>0$, $\dd\mathcal K$ is timelike and
+$|\Pi|+\mathcal D=\mathcal E$. One curvature level in this slab
+spans all of $I$ as a $C^1$ graph. Thus the contrast just described
+disappears on a fixed arc.
+\end{enumerate}
+\end{theorem}
+
+The ball and $I$ are fixed before choosing the observation windows
+or thresholds. For each fixed bounded rescaled window, fixed positive
+lower bound on $|X_c|$, or choice of $\lambda_0$ in the stated range,
+we allow a larger $L_0$ uniform over the ball. In particular we take
+$|\Pi(t_b,x_\infty)|<\lambda_0/2$ at the three indicated events.
+
+All conclusions are for increasing lifetimes in a family. The
+open radius can depend on $\kappa,m,\delta,\epsilon$. The result
+concerns one choice of ordering of the pulses. It does not assert
+that the pulses recur in one spacetime or that unscaled derivatives
+of every metric component are bounded on the outgoing arc.
+
+We prove the theorem in stages. The first stage provides the
+data-dependent limits and an estimate on the center accurate on
+the scale of the narrowest core. The two pulses are then compared
+with an integrable system separately at each spatial label. Their
+phases can vary by unbounded amounts between different labels.
+Two cancellations will be used to pass from the outgoing state of
+this comparison to \eqref{res:outclaim}.
+
+
+\subsection{Local construction and energy bounds}\label{res:energy}
+
+For use in the estimates, the auxiliary equations in our variables are
+\begin{equation}\label{res:system}
+\begin{aligned}
+ DX&=EZ+NX/2+Y^2-W^2,&
+ DY&=EW+(N/2-1-X)Y+ZW,\\
+ DZ&=EX+(N/2-1)Z,&
+ DW&=EY+(N/2+X)W-ZY,\\
+ DC&=NC/2,&
+ Db&=(N-|U|^2)/4,\qquad DN=2(1+Db)N .
+\end{aligned}
+\end{equation}
+The momentum constraint is $2Eb=-XZ-YW$.
+The inversion chart is continuous from the ball of physical data
+to the initial $H^m$ states $U,C,b$ and $H^{m+1}$ primitives
+$H,\omega$. Indeed $c$ is bounded below initially, integration of
+the spatial derivative of $\widetilde\omega$ gains one derivative,
+and the inversion is smooth on the compact initial range in the
+upper half-plane. Inverting the solution back reconstructs the
+given datum by choosing the initial additive constant of
+$\widetilde Q$ at the origin.
+
+For the estimates extend the $H^m$ perturbations of $U,C,b$ about
+\eqref{res:seed} to a circle of length 16 by a fixed bounded
+linear extension. Evolve \eqref{res:system} there. The extension
+need not satisfy momentum outside the original interval. On the
+original interval the momentum defect is multiplied under $D$
+by $N-1$. Integrating $DH=X$ and $D\omega=\Lambda W$ there
+preserves
+\begin{equation}\label{res:primitive}
+ H_\theta=Z/c,\qquad \omega_\theta=\Lambda Y/c,
+\end{equation}
+by the third and second equations of \eqref{res:system}.
+All constraints thus hold on the patch. The estimates below give
+$\sup C\le C_{\rm abs}\epsilon$ through $t_4$ for large $L$, with
+an absolute constant. In particular
+$\int_0^{t_4}\sup c\,\dd t\le C_{\rm abs}\epsilon$.
+The domain of dependence of the central interval stays within the
+patch since the only nonzero characteristic speeds are $\pm c$.
+We may use $[-3,3]$ for the primitive estimates.
+
+For clarity, these data can also be imposed on a patch of periodic
+physical data. Continue the reference functions smoothly and evenly
+on a sufficiently long circle, keeping $C>0$. The integral of the
+momentum source for $b_\theta$ is then zero by oddness. The condition
+on the restriction to the patch defines a relatively open set of
+constrained periodic data. One can realize general sufficiently small
+patch perturbations by a bounded extension followed by a correction
+of the momentum integral. Arrange $\widetilde P_\theta\ne0$ on a
+small interval outside the patch in the reference continuation.
+A variation of $\widetilde X$ supported there with
+$\int\delta\widetilde X\,\widetilde P_\theta\ne0$ adjusts that one
+integral, since the source depends affinely on $\widetilde X$.
+All the conclusions here are local to the specified domain of
+dependence.
+
+We use the local existence, uniqueness, finite propagation and
+continuation theorem for symmetric hyperbolic systems in one space
+dimension. The principal part on $U$ is $e^{-t}CJ\partial_\theta U$
+for the constant symmetric permutation $J(X,Y,Z,W)=(Z,W,X,Y)$.
+The other rows have zero speed, and the reaction on $(U,N,C)$ is
+polynomial. Positivity of $C,N$ holds at all finite times with
+bounded states by their scalar equations. Bounds in $H^j$, $j\ge3$,
+suffice for continuation on any finite interval.
+
+Here and below $\|\cdot\|_j$ denotes the $H^j$ norm, with squared
+norm given by the sum of the squared $L^2$ norms through order $j$.
+For any constant state $U_*$ the contribution of the principal part
+to the upper differential inequality for $\|U-U_*\|_j$ is at most
+\begin{equation}\label{res:comm}
+ K_j e^{-t}\big(\|C_\theta\|_\infty\|U-U_*\|_j+
+                             \|C\|_j\|U_\theta\|_\infty\big).
+\end{equation}
+Indeed, for each $\partial_\theta^i$ the top term integrates by
+parts against $\partial_\theta^i(U-U_*)$ with coefficient
+$-e^{-t}C_\theta J/2$. In the commutator the terms have the form
+$\partial_\theta^a C\,\partial_\theta^{i+1-a}U$,
+$1\le a\le i$, and the displayed bound follows from the
+one-dimensional product estimate on $C_\theta,U_\theta$ of total
+order $i-1$. We also use
+$\|fg\|_j\le K_j(\|f\|_\infty\|g\|_j+\|g\|_\infty\|f\|_j)$.
+In estimates $K_j$ can increase from one occurrence to the next.
+Constants in exponents denoted by $K_j$ depend only on $j$ and
+upper bounds for the undifferentiated states on fixed compact
+sets. Additive or multiplicative constants outside exponentials
+may also depend on all fixed small parameters. We use
+$\lesssim$ with this latter convention.
+
+We specify the hierarchy behind the energy estimates. Choose
+$\kappa<10^{-3}$ so small that $2\kappa$ times the sum of the
+order-three energy and pointwise Lipschitz constants for the
+reaction on $|U|+|N|+|C|\le 30$, including the bound in
+\eqref{res:comm} when
+$e^{-t}(\|C_\theta\|_\infty+\|U_\theta\|_\infty)\le1$, is less
+than $1/50$. We may take $m>10^5/\kappa$. All requirements of the
+form $K_m\delta<\kappa^2/100$ below involve only a finite number
+of constants independent of $\delta,\epsilon$. Conditions on
+$\delta$ from fixed low-order estimates may be imposed at the
+same time. Finally $\epsilon$ and the data radius may be made as
+small as necessary. This order of choice will also be used when
+a compact bootstrap region has to be decreased.
+
+\subsection{Incoming damping and the selected label}\label{res:incoming}
+
+Write $V=(X+v,Y,Z,W)$ and $V_d=(Y,Z,W)$.
+Choose $B_0>0$ with $K_m B_0\le \delta^3/100$ for the constants
+in this subsection, and choose $\epsilon$ sufficiently small
+compared with $B_0$. By shrinking the ball take the extended
+perturbation of \eqref{res:seed} in $H^m$ smaller than
+$\epsilon/100$, with any further fixed Sobolev constants absorbed
+in this choice. We first prove
+\begin{align}
+ \|V(t)\|_m^2+\delta\int_0^t\|V_d\|_m^2\,\dd t'
+     &\lesssim_m \epsilon^2+e^{-\delta L/3},\label{res:energyin}\\
+ \|C(t)-C(0)\|_m&\le \mathcal E_{\rm abs},\qquad
+ \|N(t)\|_m\lesssim D_L(t),\label{res:din}
+\end{align}
+for $0\le t\le t_0$, where
+\[
+ D_L(t)=\exp\{-2a_*L+(2a_*+\delta^3)t\}.
+\]
+Here and below $\mathcal E_{\rm abs}$ denotes a nonnegative
+quantity bounded by a constant times $e^{-\eta L}$.
+
+Bootstrap $\|V\|_m\le B_0$, $\|C\|_m\le 2\|\epsilon\|_m$ and
+$\|N\|_m\le e^{-\delta L/2}$. The $b$ equation gives
+\[
+ \|b+v^2t/4\|_m\le K_m(\|b(0)\|_m+B_0 t+L e^{-\delta L/2}).
+\]
+Differentiating $N=e^{2(b+t-a_*L)}$ costs at most a fixed
+polynomial in $1+t$ times its supremum, since the derivatives of
+$b$ of order less than $m$ have the corresponding sup bounds
+and at most one top derivative occurs. The exponent in the
+supremum is at most
+$-2a_*L+(2a_*+\delta^3/2)t+O(1)$. Absorb the polynomial by the
+remaining $\delta^3 t/2$ with a fixed factor. This proves the
+$D_L$ bound, improving the $N$ bootstrap since
+$D_L(t_0)\le e^{-\delta L}$ for small $\delta$. Integration of
+the $C$ equation improves the $C$ bootstrap and proves
+\eqref{res:din}.
+
+In the $V$ energy the linear terms free of $N$ have rates
+$0,-\delta,-1,-v$. Every other term free of $N$, after pairing
+in $H^m$, is bounded by $K_m B_0\|V_d\|_m^2$. For the first row
+this uses the two damped factors in $Y^2-W^2$. The remaining rows
+have one damped factor and are paired with another damped field.
+The principal part costs at most
+$K_m\epsilon e^{-t}\|V\|_m^2$ by \eqref{res:comm}. Thus
+\[
+ \frac{\dd}{\dd t}\|V\|_m^2+\delta\|V_d\|_m^2
+       \le K_m\epsilon e^{-t}\|V\|_m^2+K_m\|N\|_m .
+\]
+This gives \eqref{res:energyin} by integration and closes the
+bootstrap first by small $\epsilon$, then by large $L$.
+
+The $Z,W$ equations now imply
+\begin{equation}\label{res:zw}
+ \|Z\|_{m-1}\lesssim_m\epsilon(1+t)e^{-t},\qquad
+ \|W\|_{m-1}\lesssim_{m,\delta}\epsilon e^{-(1-2\delta)t}.
+\end{equation}
+In fact the scalar propagator for $Z$ is
+$e^{-(t-t')}C(t)/C(t')$ and the source is $e^{-t}CX_\theta$.
+For $W$ the coefficient differs from $-v$ in $H^{m-1}$ by
+$O_m(B_0)$ and the source $EY-ZY$ is bounded in that norm by
+$O_m(\epsilon^2(1+t)e^{-t})$ by \eqref{res:energyin}.
+The same bounds hold for $N\equiv0$ without the upper time
+restriction. On the entire extension the scalar $Y$ equation gives
+\begin{equation}\label{res:yearly}
+ Y(t)=\exp\!\left(\int_0^t(N/2-1-X)\,\dd t'\right)
+                  \left(Y(0)+O_{m,\delta}(\epsilon^2)\right).
+\end{equation}
+The source $EW+ZW$ is absolutely integrable after multiplication
+by the inverse exponential by \eqref{res:zw}. Take $Y(0)\ge
+3\epsilon/4$ and $\epsilon$ small enough to make the bracket
+positive. On the patch, $H=H(0)-vt+O(\delta^3 t)$ and
+$\|H\|_{H^m}\lesssim 1+t$. Consequently $\Lambda W$ is
+integrable in $C^4$ with integral $O_{m,\delta}(\epsilon)$.
+Using \eqref{res:seed} and decreasing the input radius, we have
+$1/2\le\omega_\theta\le 2$ and $\omega$ bounded in $C^4$.
+
+\begin{lemma}\label{res:label}
+For the same initial $U,C,H,\omega,b$ let the superscript $o$ denote
+the solution with $N=0$ identically. There are limits
+$n,h_\infty,b_\infty,\omega_\infty$ on $[-3,3]$, bounded in $C^2$
+and continuous in the data in $C^1$, with $|n-v|\le\delta^3$,
+$1/2\le\omega_\infty'\le2$. For some $\sigma>0$,
+\begin{align}
+ X^o&=-n+O_{C^2}(e^{-\sigma t}),&
+ H^o&=h_\infty-nt+O_{C^2}(e^{-\sigma t}),\notag\\
+ b^o&=b_\infty-n^2t/4+O_{C^2}(e^{-\sigma t}),&
+ \omega^o&=\omega_\infty+O_{C^2}(e^{-(2-4\delta)t}).
+ \label{res:OT}
+\end{align}
+At $t_0$ these first three approximations also hold for the
+actual auxiliary fields with errors $\mathcal E_{C^1}$, and
+\begin{equation}\label{res:omegaaccuracy}
+       \|\omega(t_0)-\omega_\infty\|_{C^1}\lesssim e^{-2a_*L}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For the zero-twist comparison the preceding estimates hold on
+the entire positive half-line. The relation
+$Y^o=c^o\omega^o_\theta/\Lambda^o$ gives decay in $C^2$ at rate
+at least $\delta/2$, using the polynomial bounds on derivatives
+of $H^o$ and the positive lower bound on $1-v-O(\delta^3)$.
+Then $DX^o$ is exponentially integrable by
+\eqref{res:system} and \eqref{res:zw}. Integrating gives
+\eqref{res:OT}, including the stated rate for $\omega^o$ by
+$D\omega^o=\Lambda^o W^o$. Uniform tails and finite-time continuous
+dependence give the continuity assertion.
+
+Write $\Delta f=f-f^o$. Integration gives
+$\|\Delta C\|_{m-1}\lesssim D_L(t)$. In the difference energy
+of order $m-1$ the only additional principal source is
+$e^{-t}\Delta C JU^o_\theta$, with norm $O(D_L(t))$.
+The constant linear part has nonpositive rates. Nonlinear difference
+terms free of $N$ cost at most $K_m B_0\|\Delta U\|_{m-1}$, and
+the commutator costs $K_m\epsilon e^{-t}\|\Delta U\|_{m-1}$.
+Hence
+\[
+ \begin{aligned}
+ \frac{\dd}{\dd t}\|\Delta U\|_{m-1}
+ &\le \tfrac12\|\Delta U\|_{m-1}+O(D_L(t)),\\
+ \|\Delta U\|_{m-1}+\|\Delta H\|_{m-1}+\|\Delta b\|_{m-1}
+       &\lesssim D_L(t)
+ \end{aligned}
+\]
+by $2a_*+\delta^3>1/2$ and integration from zero difference.
+For the spatial primitives all norms are on the patch.
+
+At order $m-2$ the forcing difference in the $Z$ equation,
+including $NZ^o/2$, is $O((1+t)e^{-t}D_L)$. Integrating first
+this equation, then the $W$ equation with \eqref{res:zw}, gives
+\[
+ \|\Delta Z\|_{m-2}\lesssim(1+t)e^{-t}D_L,\qquad
+ \|\Delta W\|_{m-2}\lesssim e^{-(1-2\delta)t}D_L .
+\]
+Indeed the source for $\Delta W$ consists of
+$e^{-t}(C\Delta Y_\theta+\Delta C Y^o_\theta)$,
+$-\Delta Z\,Y-Z^o\Delta Y$ and
+$(\Delta X+N/2)W^o$. It has the stated bound and the homogeneous
+coefficient is $-v+O_{H^{m-2}}(B_0)$.
+It follows that
+\[
+ \|\Delta(\Lambda W)\|_{C^1}
+ \lesssim e^{-(2-5\delta)t}D_L(t).
+\]
+Here differentiating $\Lambda$ costs a polynomial in $1+t$,
+absorbed in the indicated exponent. Since
+$2-5\delta>2a_*+\delta^3$ and
+$(2-4\delta)(1-\delta)>2a_*$, integration and the last tail
+in \eqref{res:OT} prove \eqref{res:omegaaccuracy}.
+\end{proof}
+
+After fixing any sufficiently small $r_I>0$ we can decrease only
+the radius of the initial ball to make
+$|\omega_\infty(0)|<r_I/8$. Indeed at the reference
+\eqref{res:seed} the auxiliary solution has $Z=W=0$ identically,
+so that $\omega_\infty(\theta)=\theta$. The lower derivative
+bound gives a unique zero $x_\infty\in[-r_I/2,r_I/2]$, continuous
+in the data. The choice of $r_I$ will be made using estimates
+independent of this last shrinking of the ball.
+
+
+\subsection{The pulse phases and the pointwise comparison}
+\label{res:pulseproof}
+
+We give all phases at a general label in the patch. In particular
+the central values are evaluated at $x_\infty$. Use the functions
+from Lemma~\ref{res:label} and set
+\[
+ q=2-n^2/2,\qquad r_+=4/n,\qquad d=r_+-1,\qquad
+ C_i=C(0,\theta),\qquad B_i=C_i\omega_\infty'e^{-h_\infty}.
+\]
+Thus $C_i,B_i$ are positive and comparable to $\epsilon$.
+For the centered orbit $r$ in Theorem~\ref{thm:resolution}
+let $N_r=(r-n)(r_+-r)$ and put
+\[
+ A_n=\lim_{s\to-\infty}e^{-q s}N_r(s),\qquad
+ J_n=\int_{-\infty}^0(r-n)\,\dd s+\int_0^\infty(r-r_+)\,\dd s .
+\]
+These functions are continuous and $A_n>0$. Indeed separating
+variables in $2r'=rN_r$ gives a logarithmic singularity with
+coefficient $1/q$ at $r=n$ and one with coefficient
+$-2/(r_+(r_+-n))$ at $r=r_+$. The remainders after the two
+logarithms are smooth on the closed interval, uniformly for $n$
+near one. In particular both tails are exponential, including the
+relative remainder of $N_r(s)/(A_n e^{qs})$ as $s\to-\infty$.
+Define
+\begin{equation}\label{res:phases}
+ \begin{split}
+ T_N&=\frac{2a_*L+\log A_n-2b_\infty}{q},\\
+ T_Y&=T_N+\frac{(1-n)T_N+\log(2d/(B_i r_+/n))-J_n}{d}.
+ \end{split}
+\end{equation}
+Since $1+(1-n)/d=(4-n^2)/(4-n)$ this gives
+\eqref{res:leading}. In particular
+\begin{equation}\label{res:phasegaps}
+ T_N=L+O(\delta^3 L)+O(1),\qquad
+ T_Y=L+\delta L/3+O(\delta^2 L)+O(1).
+\end{equation}
+The coefficients of the powers of $\delta$ multiplying $L$ are
+absolute. Here the additive constants can depend on the fixed small
+parameters. All three gaps between successive times
+$t_0,T_N,T_Y,t_2$ are bounded below by $\delta L/5$ for large $L$.
+
+Use subscripts $0,2,3,4$ for the times $t_0,t_2,t_3,t_4$.
+At $t_0$ the data for $X,Y,N,C,H$ satisfy
+\begin{equation}\label{res:logs}
+ \begin{split}
+ X_0&=-n+\mathcal E,\qquad C_0=C_i+\mathcal E,\qquad
+ H_0=h_\infty-nt_0+\mathcal E,\\
+ \log N_0&=-2a_*L+q t_0+2b_\infty+\mathcal E,\\
+ \log Y_0&=\log B_i-(1-n)t_0+\mathcal E.
+ \end{split}
+\end{equation}
+The last estimate follows from $Y=C e^{-t-H}\omega_\theta$
+and Lemma~\ref{res:label}. On the rest of the periodic extension
+we need only bounds. There we can also use \eqref{res:logs}
+omitting $H_0$, by taking $n=-X_0,\ C_i=C_0$ and defining
+$b_\infty,\log B_i$ from the logarithm equalities at $t_0$
+without error. These two placeholders outside the patch are at
+most $O(\delta^3 L)+O(1)$ in absolute value by the bootstrap
+for $b$ and \eqref{res:yearly}. The coefficients multiplying
+$\delta^3L$ are absolute by the choice of $B_0$.
+Consequently \eqref{res:phasegaps} and the gap bounds still hold.
+We do not use any spatial derivatives of these placeholders.
+
+\begin{lemma}\label{res:ode}
+Consider at each label the system
+\begin{equation}\label{res:trunc}
+ \begin{aligned}
+ X'&=NX/2+Y^2,& Y'&=(N/2-1-X)Y,\\
+ N'&=(2-(X^2+Y^2)/2+N/2)N,& C'&=NC/2
+ \end{aligned}
+\end{equation}
+with the exact data at $t_0$ and prime denoting time derivative.
+Throughout $[t_0,t_2]$ these solutions stay in a compact state
+region independent of $\delta,\epsilon$ and large $L$.
+They obey \eqref{res:pulses} for $X,Y,N$ pointwise in the label,
+with phases \eqref{res:phases}, and
+\begin{equation}\label{res:Cformula}
+ C=C_i\,r(t-T_N)/n+\mathcal E .
+\end{equation}
+The crossings of $-X=(n+r_+)/2$ during the first pulse and
+$X=-1$ during the second occur at $T_N+\mathcal E$ and
+$T_Y+\mathcal E$ respectively.
+\end{lemma}
+
+\begin{proof}
+Put $t_h=(T_N+T_Y)/2$, $r_t=r(t-T_N)$ and
+\[
+ Y_{\mathrm{in}}(t)=B_i e^{-(1-n)t}\frac{r_t}{n}
+       \exp\left(\int_{-\infty}^{t-T_N}(r(s)-n)\,\dd s\right).
+\]
+Its logarithmic derivative is $N_r(t-T_N)/2-1+r_t$.
+For $t_0\le t\le T_N$ the integral is bounded and
+$(1-n)t_0\ge \delta L/2$. For $T_N\le t\le t_h$ the logarithm
+has the upper bound
+\[
+ \log B_i+\log(r_+/n)-(1-n)T_N+d(t-T_N)+O(1)
+      =\log(2d)+d(t-T_Y)+O(1)
+\]
+by \eqref{res:phases}. Thus $Y_{\mathrm{in}}$ is exponentially
+small up to $t_h$, including on the extension by the bounds after
+\eqref{res:logs}. At $t_h$ the actual exponential tails of $r$
+give the more precise relation
+\begin{equation}\label{res:yin}
+ \begin{split}
+ \log Y_{\mathrm{in}}(t_h)
+   &=\log B_i+\log(r_+/n)-(1-n)T_N+d(t_h-T_N)+J_n+\mathcal E\\
+   &=\log(2d)+d(t_h-T_Y)+\mathcal E .
+ \end{split}
+\end{equation}
+
+On $[t_0,t_h]$ bootstrap
+$|\log(Y/Y_{\mathrm{in}})|\le 1$. The initial error is
+$\mathcal E$ by \eqref{res:logs} and the negative tail of $r$.
+While $x=-X$ lies in $[1/2,6]$ and $N\le 6$, use the identity
+\begin{equation}\label{res:invfirst}
+ \left(\frac{x^2+N+4}{x}\right)'
+       =\left(\frac{N+4}{x^2}-1-\frac{N}{2x}\right)Y^2 .
+\end{equation}
+The initial value is $n+4/n+\mathcal E$. It stays this close
+because the interval has length $O(L)$ and the bootstrap makes
+$Y^2$ exponentially small.
+
+Fix a small cut $\rho=10^{-3}$. Up to the rising $N=\rho$ cut,
+\eqref{res:invfirst} implies $x$ is within $\mathcal E$ of the
+small root of $N=(x-n)(r_+-x)$ at the actual $N$. The roots are
+uniformly separated for $0\le N\le 2\rho$ and the initial state
+is on the small branch. Thus $N'/N\ge1$ there. For $0<N\le
+2\rho$ write $s_-(N)$ for the time at $N$ on the rising reference
+orbit. Its derivative in $\log N$ is
+$(2-r^2/2+N/2)^{-1}$ on that branch, bounded uniformly.
+The initial logarithm of $N$ agrees with that of $N_r(t_0-T_N)$
+to $\mathcal E$ by the choice of $A_n,T_N$. It follows that
+\[
+ s_-(N_0)=t_0-T_N+\mathcal E,\qquad
+ \frac{\dd}{\dd t}s_-(N(t))=1+\mathcal E.
+\]
+We obtain $s_-(N(t))=t-T_N+\mathcal E$ up to the rising cut.
+The cut occurs at $T_N+s_-(\rho)+\mathcal E$ since this time
+is separated from $t_h$ by a growing gap. In particular $N$ and
+$x$ agree with $N_r(t-T_N)$ and $r_t$ to $\mathcal E$ throughout
+this part.
+
+With $Y=0$ the solution between the two $N=\rho$ cuts follows
+exactly $2r'=rN_r$. The transit has bounded duration, and both
+cuts and the midpoint of the $r$ range are transversal uniformly
+for the allowed $n$. Continuous dependence on this fixed time
+range, by the Lipschitz bound in a compact neighborhood of the
+orbit, gives the same state and time errors at the falling cut.
+From there to $t_h$ use the large root in \eqref{res:invfirst}.
+Now $N'/N\le-2$. The inverse time $s_+(N)$ on the falling
+branch has bounded derivative in $\log N$ by the same formula.
+Starting at the falling cut gives
+$s_+(N(t))=t-T_N+\mathcal E$ to $t_h$.
+All these estimates hold up to any earlier bootstrap endpoint.
+They improve the compact bounds, and integration of
+\[
+ (\log(Y/Y_{\mathrm{in}}))'
+   =(N-N_r(t-T_N))/2+x-r_t
+\]
+improves the logarithmic bootstrap to $\mathcal E$.
+This proves continuation up to $t_h$ and matching there, without
+amplifying a small absolute error in $Y$ by its later growth rate.
+
+At $t_h$, $N=\mathcal E$ and
+$X=-r_++\mathcal E$. By \eqref{res:yin} the logarithm of $Y$
+agrees to $\mathcal E$ with the logarithm of
+$Y_{\mathrm{ref}}=d/\cosh(d(t-T_Y))$. Use the second identity
+\begin{equation}\label{res:invsecond}
+ \big((X+1)^2+Y^2\big)'=N\big(X(X+1)+Y^2\big).
+\end{equation}
+Until the rising $Y=\rho$ cut the radius squared stays
+$d^2+\mathcal E$ with $X+1<0$. Indeed as long as that radius
+squared is within $1/4$ of $d^2$, $N$ is small and $Y\le\rho$,
+one has $N'/N\le-2$ and $Y'/Y\ge2$ on the negative branch.
+Integration of \eqref{res:invsecond} closes these bounds.
+Use inverse time on the rising reference orbit $d/\cosh(ds)$.
+Its derivative in $\log Y$ is $(d^2-Y^2)^{-1/2}$. Since
+$Y'/Y=N/2+\sqrt{d^2-Y^2+\mathcal E}$ there, the time error
+remains $\mathcal E$ up to the rising cut. This proves matching
+at that cut. The ensuing reference solution is
+\[
+ X=-1+d\tanh(d(t-T_Y)),\qquad Y=Y_{\mathrm{ref}},\qquad N=0 .
+\]
+It crosses $X=-1$ and the descending $Y=\rho$ cut in bounded
+time, transversally. Bounded-time comparison thus gives state and
+crossing errors $\mathcal E$.
+
+The inequality $X>2$ is needed for subsequent twist damping.
+Continue the bounded-time comparison for a further time depending
+only on the fixed $\delta$, until the reference $X>2+3\delta$.
+This is possible since $r_+-2>2+3\delta$ uniformly.
+There $X>2+2\delta$ and $N=\mathcal E$. Henceforth $X$ is
+increasing, $N'/N\le-2\delta$ and $Y'/Y\le-2$ as long as the
+states remain bounded. Equation \eqref{res:invsecond} keeps the
+radius squared $d^2+\mathcal E$, closing the bounds. On the
+descending branch use the inverse-time derivative
+$-(d^2-Y^2)^{-1/2}$ to propagate the same phase accuracy to $t_2$.
+The crossing times have the claimed precision.
+
+On each of the two half intervals the omitted profile from the
+other pulse has an exponentially small tail. This gives
+\eqref{res:pulses} for the first three states on the whole
+interval, where the approximation of $Y$ is absolute.
+Integration of $C'/C=N/2$ and
+$(\log r_t)'=N_r(t-T_N)/2$ proves \eqref{res:Cformula}.
+All intervals stay in $|U|+|N|+|C|<15$ with $Z=W=0$ and
+sufficiently small $\epsilon,\delta$.
+\end{proof}
+
+
+\subsection{Comparison on the two-pulse window}\label{res:pde}
+
+On $[t_0,t_2]$ bootstrap $|U|+|N|+|C|\le 20$ and
+$e^{-t}(\|C_\theta\|_\infty+\|U_\theta\|_\infty)\le1$.
+By \eqref{res:comm} and the polynomial reactions, the $H^m$ norm
+of $(U,N,C)$ grows at most by $e^{K_m(t-t_0)}$ from a bounded
+initial norm. Thus
+\begin{equation}\label{res:smallspace}
+             \|c J U_\theta\|_\infty\lesssim e^{-L+K_m\delta L}.
+\end{equation}
+At each label compare to Lemma~\ref{res:ode}, with zero $W,Z$ in
+the comparison. The initial difference is bounded by
+\eqref{res:zw}. The right side in \eqref{res:smallspace} is the
+only additional source. The Lipschitz bound on the compact state
+region and $t_2-t_0=2\delta L$ give
+\begin{equation}\label{res:comp}
+ \sup_{[t_0,t_2]}\big\|(U,N,C)-(U,N,C)_{\rm ode}\big\|_\infty
+                  \lesssim e^{-L+K_m\delta L}.
+\end{equation}
+Here and in \eqref{res:smallspace} we have increased $K_m$ by
+fixed amounts. This and the $H^m$ bound improve both bootstrap
+conditions. The sharper error in \eqref{res:comp}, in particular
+for $W,Z$, will matter after the two pulses.
+
+The resulting approximations hold on the entire patch. In addition
+to \eqref{res:Cformula} and the state formulas of \eqref{res:pulses},
+integration of $DH=X$ gives
+\begin{equation}\label{res:Hprofile}
+ \begin{split}
+ H(t)={}&h_\infty-nt-\int_{-\infty}^{t-T_N}(r(s)-n)\,\dd s\\
+        &+\log(1+e^{2d(t-T_Y)})+\mathcal E .
+ \end{split}
+\end{equation}
+Indeed the lower tails omitted at $t_0$ are exponentially small
+and the derivative of the logarithm is $d(1+\tanh(d(t-T_Y)))$.
+In particular $H=-L+O(\delta L)+O(1)$ on this window with an
+absolute coefficient of $\delta L$.
+All derivatives of $U,C,N,H$ in $\theta$ through order six
+are bounded by $O(e^{K_m\delta L})$, increasing $K_m$ if necessary.
+For $H$ this follows by integrating the state bound from $t_0$.
+Mixed derivatives to any total order through five satisfy the
+same bound by \eqref{res:system}. Integrating $D\omega=\Lambda W$
+and using \eqref{res:comp} for the undifferentiated $W$ gives
+\begin{align}
+ \|\omega(t)-\omega(t_0)\|_\infty&\lesssim e^{-2L+K_m\delta L},
+       \notag\\
+ \|\omega(t)-\omega(t_0)\|_{C^4}&\lesssim e^{-L+K_m\delta L}.
+ \label{res:drift}
+\end{align}
+In particular $\omega_\theta\ge 1/3$. The actual zero $x(t)$ of
+$\omega$ near the center satisfies
+\[
+ |x(t)-x_\infty|\lesssim e^{-2a_*L}+e^{-2L+K_m\delta L},\qquad
+ x'(t)=-\frac{\Lambda W}{\omega_\theta}(t,x(t)).
+\]
+The bound on the displacement follows from
+\eqref{res:omegaaccuracy} and the lower derivative bound.
+It is exponentially small relative to the width, since
+$\log\ell=-L+O(\delta L)+O(1)$ and $2a_*>1$ with a fixed margin.
+
+At the fixed label $x_\infty$ the exact identity
+\begin{equation}\label{res:widthrate}
+ (\log\ell)'=X_c-\frac{(\Lambda W)_{\theta,c}}{\omega_{\theta,c}}
+\end{equation}
+proves the width estimate. The second term is $\mathcal E$ even
+after one time derivative, by the mixed derivative bounds and
+$\Lambda=e^{-L+O(\delta L)+O(1)}$. In the rescaled spatial variable
+$\theta=x_\infty+\ell u$,
+\[
+ \begin{aligned}
+ \frac{\omega(t,\theta)}{\Lambda(t,\theta)}
+ &=e^{H(t,x_\infty)-H(t,\theta)}
+   \left(\frac{\omega(t,x_\infty)}{\Lambda_c}
+       +u\int_0^1\frac{\omega_\theta(t,x_\infty+s\ell u)}
+                         {\omega_{\theta,c}}\,\dd s\right)\\
+ &=u+\mathcal E_{C^3_u}.
+ \end{aligned}
+\]
+Each spatial derivative applied to a field in this coordinate
+brings a factor $\ell$ against at worst $e^{K_m\delta L}$.
+Thus $U(t,\theta)=U(t,x_\infty)+\mathcal E_{C^3_u}$ there.
+The rotation \eqref{res:rotation} and \eqref{res:comp} prove
+\eqref{res:profile} and the simple zero assertion, since
+$B'(0)=2$. The scalar orbit readout
+\[
+ \mathcal V=(1+\widetilde X)^2+\widetilde Y^2
+       =\tfrac12\operatorname{tr}
+           [(\widehat G^{-1}D\widehat G)^2],\qquad
+ \widehat G=G_{\rm orbit}/\sqrt{\det G_{\rm orbit}},
+\]
+for the orbit Gram matrix in \eqref{eq:metric} therefore changes
+from $4+d^2+\mathcal E$ at $u=0$ to $1+\mathcal E$ at $u=1$
+at $T_Y$. The trace identity follows by differentiation of the
+two-by-two orbit metric. The distance between these labels with
+length divided pointwise by the local areal lapse is
+$\int\dd\theta/c=1/d+\mathcal E$.
+
+There is a single minimum of $\ell$ in this window. Indeed up to
+$t_h$ the approximating $X_c$ is strictly negative with a fixed
+margin. From $t_h$ it differs by $\mathcal E$ from
+$-1+d\tanh(d(t-T_Y))$. Near its crossing, \eqref{res:system},
+\eqref{res:smallspace} and \eqref{res:comp} give the corresponding
+derivative $d^2/\cosh^2(d(t-T_Y))+\mathcal E$. The derivative
+there is bounded below. Together with \eqref{res:widthrate} this
+locates the minimum at $T_Y+s_m+\mathcal E$ and gives
+\begin{equation}\label{res:widthmin}
+ s_m=\frac{\operatorname{arctanh}(1/d)}{d},\qquad
+ \ell_{\min}=\frac{C_i r_+}{nd}e^{-T_Y-s_m}
+                    \cosh(d s_m)(1+\mathcal E)
+\end{equation}
+using $\ell=c_c/Y_c$. At both $t_0,t_2$, positivity of $Y_c$
+follows from \eqref{res:primitive} and $\omega_\theta\ge1/3$,
+and its exponential smallness follows from \eqref{res:pulses}.
+This proves part~\textup{(i)}.
+
+
+\subsection{The positive branch and its growing mode}\label{res:growth}
+
+The estimate \eqref{res:pulses} at $t_2$ yields
+\[
+ X_2=p+\mathcal E,\qquad p=4/n-2\in[2+3\delta,2+6\delta],
+ \qquad Y_2,N_2=\mathcal E .
+\]
+The bounds on the extension have the same form with its own $n$.
+One must follow a potentially growing $W$ on this branch.
+We first control the approach to its growth scale.
+
+\begin{lemma}\label{res:grow}
+For $t_2\le t\le t_3$ let $u=t-t_2$ and set
+\[
+ A_j(u)=\exp\{-L+K_m\delta L+(j+\kappa^2)u\},\qquad j=1,2 .
+\]
+For a constant $K_m$ independent of the small parameters,
+\begin{align}
+ |Z|&\lesssim A_1,\qquad |W|\lesssim A_2,\qquad
+ |Y|\lesssim |Y_2|e^{-2u}+A_1,\label{res:bounds}\\
+ X&=p+\mathcal E,\qquad N\le N_2e^{-\delta u},\qquad
+ C=C_2+\mathcal E,\qquad
+ H=-L+2u+O(\delta L)+O(1) .\label{res:plateau}
+\end{align}
+The $H$ estimate is on the patch. In particular
+$|W|\le e^{-3\kappa L/2}$ and $|Y_3|+|Z_3|\le e^{-0.4L}$.
+\end{lemma}
+
+\begin{proof}
+At $(X,Y,Z,W,N,C)=(2,0,0,0,0,0)$ the reaction linearization
+maps $(x,y,z,w,\nu,h)$ to $(\nu,-3y,-z,2w,0,0)$.
+The largest eigenvalue of its symmetric part is 2. At order $m$
+the nonlinear remainder costs at most $K_m$ times the pointwise
+size of the deviation times its $H^m$ norm by the tame product
+estimate. Choose a fixed neighborhood after fixing $m$ in which
+this coefficient is at most $\kappa^2/4$ and $X+N/2\le
+2+\kappa^2$. Bootstrap that neighborhood, the bound $\kappa^2/4$
+on the coefficient in \eqref{res:comm}, and $X\ge2+\delta$,
+$N\le\delta$. All hold initially by the choices of $\delta,\epsilon$
+and the previous estimates. Then
+\begin{equation}\label{res:lateenergy}
+ \|(X-2,Y,Z,W,N,C)\|_m
+   \lesssim e^{K_m\delta L+(2+\kappa^2)u},\qquad
+ \|c U_\theta\|_\infty\lesssim A_1(u) .
+\end{equation}
+The first bound also controls
+$e^{-t}(\|C_\theta\|_\infty+\|U_\theta\|_\infty)$ by $O(A_1)$,
+improving the commutator condition. Indeed
+$u\le(1/2-\kappa-\delta)L$ and $K_m\delta\le\kappa^2/100$.
+
+The $N$ rate is at most $-\delta$. Integrate the $Z$ equation
+first, using the bound on $EX$ and \eqref{res:comp} for $Z_2$.
+It gives $|Z|\lesssim A_1$. The source $EY-ZY$ for $W$ is then
+$O(A_1)$, with rate one less than the exponent in $A_2$.
+The coefficient of $W$ is at most $2+\kappa^2$ and the initial
+value obeys \eqref{res:comp}, giving $|W|\lesssim A_2$.
+The $Y$ rate is at most $-2$, with source $EW+ZW=O(A_1)$.
+This proves \eqref{res:bounds}. At the upper endpoint
+\[
+ \frac{\log A_2}{L}=-2\kappa+\frac{\kappa^2}{2}
+        +(K_m-2-\kappa^2)\delta-\kappa^3<-\frac{3\kappa}{2}
+\]
+with a fixed margin. Also $A_1$ is at most $e^{-0.49L}$.
+These bounds give the last assertions and show that the
+integrals of $|EZ|,W^2,Y^2,N$ on this interval are exponentially
+small. Integrating the $X,C$ equations improves the remaining
+bootstrap conditions and proves the first three estimates in
+\eqref{res:plateau}. The last follows by integration of $DH=X$
+and has an absolute coefficient multiplying $\delta L$.
+\end{proof}
+
+We record explicitly the derivative costs used below.
+On $[t_0,t_3]$ the $H^m$ norms of $U,C,N,H$ are bounded by
+$e^{2L}$, using \eqref{res:lateenergy} and integration for $H$.
+On a fixed interval or circle we have
+\begin{equation}\label{res:interp}
+ \|f\|_{C^j}\lesssim_m \|f\|_\infty+
+ \|f\|_\infty^{1-(j+1)/m}\|f\|_m^{(j+1)/m},\qquad 0\le j\le 5,
+\end{equation}
+by interpolation to $H^{j+1}$ and Sobolev embedding.
+Consequently these states have $C^5$ norm at most $e^{20L/m}$
+for large $L$, including the bound $O(1+L)$ on $|H|$.
+By \eqref{res:comp}, Lemma~\ref{res:grow} and \eqref{res:interp},
+\[
+  \|W\|_{C^3}+\|Z\|_{C^3}+\|\Lambda\|_{C^3}\le e^{-\kappa L}
+               \qquad(t_0\le t\le t_3).
+\]
+For $\Lambda$ use the chain rule with
+$H\le(-2\kappa+O(\delta))L+O(1)$.
+No factor with exponent of order $1/m$ will be absorbed against
+the small decay rate of $N$ on the positive branch.
+In particular $\omega_\theta$ changes by only $\mathcal E_{C^2}$
+from $t_0$ up to $t_3$ and is bounded below by $1/3$.
+
+\subsection{Two cancellations on the positive branch}\label{res:cancel}
+
+The estimate on $W$ in Lemma~\ref{res:grow} does not yet bound
+$W/\Lambda$. Individual estimates for numerator and denominator
+have different exponential errors in their rates. We use two
+differential identities.
+
+\begin{lemma}\label{res:angular}
+On the patch there is a uniform bound
+\[
+                    \left|\frac{W_3}{C_3\Lambda_3}\right|\le K_0
+\]
+independent of the final choice of the central interval.
+\end{lemma}
+
+\begin{proof}
+Put $S=X^2+Y^2$, $P_1=S+2X$ and
+\[
+ I_1=\frac{P_1+N+4}{C},\qquad I_2=\frac{P_1^2+SN}{C^3}.
+\]
+In \eqref{res:trunc}, $S'=NS-2Y^2$ and $P_1'=N(S+X)$.
+These give $I_1'=I_2'=0$. In \eqref{res:system} the remaining
+terms in $DI_j$ are the partial derivatives of $I_j$ in $X,Y,N$
+applied to
+\[
+      EZ-W^2,\qquad EW+ZW,\qquad -(Z^2+W^2)N/2 .
+\]
+These terms have uniformly integrable $C^1$ norm through $t_3$.
+Indeed $C$ is comparable to $\epsilon$ by \eqref{res:din},
+\eqref{res:Cformula}, \eqref{res:comp} and \eqref{res:plateau}.
+Up to $t_0$ use \eqref{res:zw}, the bounded states in $H^m$ and
+the factor $e^{-t}$ in $E$. Thereafter each differentiated product
+has at least one small factor $e^{-t}$ or $O(e^{-\kappa L})$
+and fewer than twenty factors of size at most $O(e^{20L/m})$
+including derivatives of powers of $C^{-1}$. These losses are
+absorbed by the choice of $m$. Thus $I_1,I_2$ are bounded in
+$C^1$.
+
+At $t_3$ use the algebraic identity
+\begin{equation}\label{res:root}
+ I_2-I_1(X/C)^2-2(X/C)^3
+     =\frac{Y^2(X^2+4X+Y^2+N)}{C^3}.
+\end{equation}
+Its right side is exponentially small in $C^1$, since
+$|Y_3|\le e^{-0.4L}$ and the derivative losses are as above.
+The coefficient $-2I_1 X/C-6(X/C)^2$ of the derivative of
+$X/C$ on the left has modulus bounded below on this positive
+branch. Thus $(X/C)_3$ is bounded in $C^1$, without a separate
+uniform bound on $(N_3)_\theta$.
+
+Now put $\pi=W/(C\Lambda)$. The exact equations give
+\begin{align}
+ D\pi&=e^{-t}\partial_\theta(Y/\Lambda)
+           =\partial_\theta\big(Y^2/(C\omega_\theta)\big),\notag\\
+ D\left(\pi-\partial_\theta\frac{X}{C\omega_\theta}\right)
+   &=\partial_\theta\left(
+       \frac{W^2-EZ}{C\omega_\theta}
+       +\frac{X(\Lambda W)_\theta}{C\omega_\theta^2}\right).
+ \label{res:angid}
+\end{align}
+For the second identity differentiate $X/(C\omega_\theta)$ and
+use \eqref{res:primitive}. Its $Y^2$ term cancels the first line.
+The right side of \eqref{res:angid} is uniformly integrable in
+$L^\infty$ by the same estimates, with the lower bound on
+$\omega_\theta$ and its bounded $C^2$ norm. On the initial
+interval spatial derivatives of $\Lambda$ bring only polynomial
+factors against the exponential decay. At $t_3$ the subtracted
+derivative is uniformly bounded by \eqref{res:root}. Its initial
+value and $\pi(0)$ are bounded too. Integration proves the lemma.
+\end{proof}
+
+
+\subsection{Inverting the late geodesic motion}\label{res:late}
+
+For $t_3\le t\le t_4$ use a new pointwise comparison. At $t_3$
+retain the exact $X,W,N,C,H,\omega$ and set $Z=Y=0$.
+In the comparison discard $E$ derivatives, keeping $N$ in
+\eqref{res:system}. This last choice matters since $N_3$ can be
+much larger than the permissible initial comparison error. With
+$R_0=(X^2+W^2)^{1/2}$ in this comparison we have
+\[
+ R_0'=NR_0/2,\qquad
+ N'=(2-R_0^2/2+N/2)N,\qquad C'=NC/2 .
+\]
+Since $R_0(t_3)=p+\mathcal E>2+2\delta$, $N$ decreases at least
+as fast as $N_3 e^{-\delta(t-t_3)}$. Thus $R_0,C$ differ from
+their values at $t_3$ by $O_\delta(N_3)$, and the states stay in
+a fixed compact region even when $X$ changes sign.
+
+On the patch set $R_i=R_0(t_3)$ and put
+\[
+ a=\frac{W_3}{2R_i\Lambda_3},\qquad
+ b_0=\omega_3-\frac{\Lambda_3 W_3}{R_i+X_3},\qquad
+ l(t_3)=\frac{2R_i\Lambda_3}{R_i+X_3},\quad l'=R_0l .
+\]
+Lemma~\ref{res:angular} gives $|a|\le C_3K_0/(2R_i)$. We can
+now fix $r_I>0$ independently of $L$, then decrease the initial
+radius so that $|\omega_\infty(0)|<r_I/8$ as above. In fact
+$|\omega_3-\omega_\infty|=\mathcal E_{\rm abs}$, so $|b_0|\le 3r_I+\mathcal E$
+on $I$. We choose $r_I$ so small that
+\begin{equation}\label{res:den}
+                    |a b_0|\le 1/2\qquad\text{on } I.
+\end{equation}
+All estimates preceding this choice held on a fixed patch and
+a ball independent of $r_I$.
+
+The pointwise comparison in the upper half-plane is explicitly
+\[
+ \omega+\ii\Lambda=b_0+\frac{\ii l}{1+\ii a l},\qquad
+ (X,W)=\frac{R_0}{1+a^2l^2}(1-a^2l^2,2al).
+\]
+Differentiation gives $X'=NX/2-W^2$ and $W'=(N/2+X)W$ and
+substitution gives the prescribed initial values. Inverting gives
+\begin{equation}\label{res:inverted}
+ \begin{split}
+ \widetilde\Lambda&=\frac{l}{b_0^2+(1+a b_0)^2l^2},\\
+ (\widetilde X,\widetilde W)
+  &=\frac{R_0}{b_0^2+(1+a b_0)^2l^2}
+       \big(b_0^2-(1+a b_0)^2l^2,\ 2b_0(1+a b_0)l\big).
+ \end{split}
+\end{equation}
+From \eqref{res:plateau} and the uniform $R_0$ estimate,
+\[
+ \log l(t_3)=-2\kappa L+O(\delta L)+O(1),\qquad
+ \log l(t)=2(t-3L/2)+O(\delta L)+O(1)
+\]
+with absolute coefficients on $\delta L$.
+Throughout $J_{\mathrm{out}}$ we therefore have
+$l\ge e^{\kappa L/2}$. By \eqref{res:den} the inverted states
+satisfy $\widetilde X=-p+\mathcal E$ and
+$\widetilde W=\mathcal E$ uniformly, including labels where
+the comparison geodesic is vertical.
+
+To transfer this conclusion, use order three on the entire
+extension. By \eqref{res:interp} the initial $H^3$ state norm
+at $t_3$ is at most $e^{0.01L}$. Bootstrap the state region
+$|U|+|N|+|C|\le30$ and
+$e^{-t}(\|C_\theta\|_\infty+\|U_\theta\|_\infty)\le1$.
+By the choice of $\kappa$ the $H^3$ estimate gives a bound
+$e^{0.04L}$ for large $L$, improving the derivative bootstrap
+and yielding $|cJU_\theta|\le e^{-1.2L}$.
+Pointwise Gronwall with initial differences
+$|Y_3|+|Z_3|\le e^{-0.4L}$ now bounds the state error by
+$e^{-0.3L}$. This improves compactness and proves continuation.
+The $H^m$ norm remains finite on each such finite interval by
+\eqref{res:comm} with the controlled first derivatives. No
+uniform high-order estimate on this final interval is needed.
+
+Integrating $DH=X$ and $D\omega=\Lambda W$ gives errors at most
+$e^{-0.2L}$ in $H,\omega$ for large $L$, using
+$|H|\le 20\kappa L+O(1)$ in both evolutions from their bounded
+rates and \eqref{res:plateau}. The derivatives of
+$(A,B)(\omega/\Lambda)$ and $\log\widetilde\Lambda=
+-H-\log(1+(\omega/\Lambda)^2)$ in $(H,\omega)$ cost at most
+a constant times $1+e^{20\kappa L}$. Thus the approximations
+in \eqref{res:inverted} for the state and the logarithm hold to
+$\mathcal E$ for the actual solution. The rotation preserves the
+norm of $(Z,Y)$, proving \eqref{res:outclaim}. This also proves
+the bound $\sup C\lesssim\epsilon$ used for finite propagation,
+with an absolute factor by the ratios in \eqref{res:Cformula}
+and the exponentially small errors for fixed $\epsilon$.
+
+\begin{remark}\label{res:causal}
+There is a finite causal interpretation of the pulse scale. At
+the central $T_Y$, denote $c(T_Y,x_\infty)$ by $c_*$. Each
+one-sided radial null characteristic issued from that event has
+absolute displacement $c_*(1+\mathcal E)$ in $\theta$ by $t_4$.
+Indeed $T_Y-\sup_\theta T_N(\theta)\ge\delta L/5$ for large
+$L$ by \eqref{res:phasegaps}, so $N=\mathcal E$ everywhere on
+the patch from the central $T_Y$ through $t_4$. The characteristic
+stays within $O(\epsilon e^{-T_Y})$ in label. On this interval
+$C(T_Y,\theta)/C(T_Y,x_\infty)=1+\mathcal E$ by the derivative
+bound after \eqref{res:comp}, and $DC=NC/2$ preserves this
+accuracy. Integration of $|\theta'|=e^{-t}C$ proves the assertion.
+Thus $\ell(T_Y)$ is a fraction $1/d+\mathcal E$ of this finite
+displacement. The argument does not require the location of a
+singular boundary.
+\end{remark}
+
+
+\subsection{The metric and curvature at the second pulse}
+\label{res:metricproof}
+
+Let $\mathcal N=e^{\beta-(\widetilde P+t)/2}$ be the physical
+areal lapse from \eqref{eq:metric}. Use a star for evaluation at
+$(t_*,x_\infty)$ where $t_*=T_Y$ and set
+\[
+ \tau=t-t_*,\qquad u=(\theta-x_\infty)/\ell_*,\qquad
+ \ell_*=\ell(t_*),\qquad \bar g=\mathcal N_*^{-2}g .
+\]
+Choose the two fiber offsets so that the temporal-gauge connection
+vanishes on $\tau=0$. On a local cover of the orbit use
+\[
+ \begin{split}
+ \dd y&=\mathcal N_*^{-1}e^{(\widetilde P_*-t_*)/2}
+             (\dd y_{\rm old}+\widetilde Q_*\,\dd v_{\rm old}),\\
+ \dd v&=\mathcal N_*^{-1}e^{-(\widetilde P_*+t_*)/2}\dd v_{\rm old}.
+ \end{split}
+\]
+In this subsection the coordinate $v$ is the second fiber
+coordinate. Define
+\begin{equation}\label{res:metricfunctions}
+ \begin{split}
+ h&=e^{-\tau}\cosh(d\tau),\qquad
+ F=e^{-(d^2+3)\tau/2}(u^2+h^2),\qquad A_0=\frac{h}{u^2+h^2},\\
+ Q_0&=u^2\big(\tanh(d\tau)-1/d\big)+\tfrac d2(e^{-2\tau}-1).
+ \end{split}
+\end{equation}
+
+\begin{proposition}\label{res:metricprop}
+On every fixed compact set of $(\tau,u)$ the physical metric
+in these coordinates obeys
+\begin{equation}\label{res:metriclimit}
+ \bar g=
+ F\big(-\dd\tau^2+e^{2\tau}\dd u^2/d^2\big)
+       +A_0(\dd y+Q_0\,\dd v)^2
+       +\frac{e^{-2\tau}}{A_0}\dd v^2+\mathcal E_{C^3}.
+\end{equation}
+The parameter $d$ is the one selected by the actual data.
+\end{proposition}
+
+\begin{proof}
+At $\tau=0$ the spatial Taylor estimates following
+\eqref{res:widthrate} give
+$\Lambda/\Lambda_*=1+\mathcal E_{C^3_u}$,
+$\omega/\Lambda_*=u+\mathcal E_{C^3_u}$.
+For bounded $\tau$,
+\begin{equation}\label{res:scales}
+ \frac{\Lambda}{\Lambda_*}=h+\mathcal E_{C^3},\qquad
+ \frac{\omega}{\Lambda_*}=u+\mathcal E_{C^3},\qquad
+ \frac{c}{c_*}=e^{-\tau}+\mathcal E_{C^3}.
+\end{equation}
+We justify the differentiated estimates. The auxiliary states
+on this compact set, to zeroth order, are
+\[
+ X=-1+d\tanh(d\tau)+\mathcal E,\quad
+ Y=d/\cosh(d\tau)+\mathcal E,\quad W,Z,N=\mathcal E
+\]
+by \eqref{res:pulses}, \eqref{res:comp}, and the spatial bounds
+on $\ell_*\partial_\theta$. Every pure spatial derivative of
+these states through order five is $\mathcal E$ on this scale,
+since each costs at least one factor $\ell_*$ against
+$e^{K_m\delta L}$. The same bounds hold for positive spatial
+derivatives of $c/c_*$. Its initial value and $D\log c=N/2-1$
+give the zeroth order assertion. In these coordinates
+$E=(c/\ell_*)\partial_u$ has bounded coefficient since
+$c_*/\ell_*=d+\mathcal E$. Applying \eqref{res:system} successively
+to replace time derivatives by spatial derivatives proves matching
+for mixed derivatives through order three. For $\sqrt N$ use
+$D\log\sqrt N=1+Db$ and $E\log\sqrt N=Eb=-(XZ+YW)/2$ before
+multiplying by $\sqrt N$. No division by a small twist term
+is needed. Finally integrate
+$D\log(\Lambda/\Lambda_*)=X$ and
+$D(\omega/\Lambda_*)=(\Lambda/\Lambda_*)W$ to get
+\eqref{res:scales} with all indicated derivatives.
+
+Set $\bar P=\widetilde P-\widetilde P_*$ and
+$\bar Q=e^{\widetilde P_*}(\widetilde Q-\widetilde Q_*)$.
+By inversion and \eqref{res:scales},
+\[
+ \bar P=\tau+\log A_0+\mathcal E_{C^3},\qquad
+ b-b_*=-\frac{1+d^2}{4}\tau+
+                \frac12\log\cosh(d\tau)+\mathcal E_{C^3}.
+\]
+The second formula follows by integrating the $b$ equation, with
+initial spatial variation controlled by $2Eb=-XZ-YW$. Direct
+substitution in the reconstruction equations
+$\bar Q_\tau=e^{-\bar P}\widetilde Y$ and
+$\bar Q_u=(\ell_*/c)e^{-\bar P}\widetilde W$ gives
+\[
+ \bar Q_\tau=d\big(u^2/\cosh^2(d\tau)-e^{-2\tau}\big)
+       +\mathcal E_{C^2},\qquad
+ \bar Q_u=2u\big(\tanh(d\tau)-1/d\big)+\mathcal E_{C^2}.
+\]
+These integrate to $Q_0+\mathcal E_{C^3}$ with the chosen anchor.
+In the new fiber one-forms $\dd y+G'\dd u,\dd v+H'\dd u$,
+the quadratures in \eqref{eq:metric} read
+\[
+ \partial_\tau H'=-\operatorname{sgn}(K)
+       (\ell_*/c)e^{b-b_*}\sqrt N,\qquad
+ \partial_\tau G'=-\bar Q\,\partial_\tau H'.
+\]
+Thus $G',H'$ are $\mathcal E_{C^3}$ since they vanish at
+$\tau=0$ and the spatial derivatives of the sources through
+order three obey the same bounds. The quotient lapse squared in
+$\bar g$ is $e^{2(b-b_*)-\bar P-\tau}=F+\mathcal E_{C^3}$.
+This proves \eqref{res:metriclimit}.
+\end{proof}
+
+For example, the length on $\tau=0$ from $u=0$ to $1$ in units
+of the \emph{central} lapse is
+$d^{-1}\int_0^1\sqrt{1+u^2}\,\dd u+\mathcal E$. For the absolute
+scale, integration of $Db$ using \eqref{res:OT},
+\eqref{res:logs}, \eqref{res:pulses} gives
+\[
+ b_*=-\tfrac14 n^2 T_N-\tfrac14 r_+^2(T_Y-T_N)+O(1).
+\]
+Indeed each pulse changes the integral from the corresponding
+piecewise constant approximation by a bounded amount because its
+two tails are exponentially integrable. Also
+$\widetilde P_*=2T_Y+O(1)$ by $\ell_*=c_*/Y_c(t_*)$,
+$\Lambda_*=\ell_*\omega_{\theta,*}$ and inversion.
+Consequently
+\begin{equation}\label{res:lapse}
+ \log\mathcal N_*=
+ -a_*L-\log|K|-\left(\tfrac12+\tfrac n4+\tfrac1n\right)T_Y+O(1)
+\end{equation}
+by the relation of the two phases in \eqref{res:phases}.
+
+We give algebraic details for a spacetime curvature test. In the
+right-hand metric of \eqref{res:metriclimit}, define
+\begin{equation}\label{res:polys}
+ \begin{split}
+ k(d)&=(d^6+61d^4+67d^2+63)/4,\\
+ k_t(d)&=(d^8+56d^6+326d^4+328d^2+441)/4,\\
+ p_u(d)&=-(d^6+88d^4+109d^2+90).
+ \end{split}
+\end{equation}
+At $(\tau,u)=(0,0)$ the two curvature scalars of this model satisfy
+\begin{equation}\label{res:rank}
+ (\mathcal K,\mathcal P)=(k(d),0),\qquad
+ \frac{\partial(\mathcal K,\mathcal P)}{\partial(\tau,u)}
+          =\begin{pmatrix} k_t(d)&0\\0&p_u(d)\end{pmatrix}.
+\end{equation}
+For reproducibility use coordinates $0,1,2,3=\tau,u,y,v$,
+$\epsilon^{0123}=1/\sqrt{-\det g}$ and ordered pairs
+$01,02,03,12,13,23$. Put
+\[
+ \mathsf R_{ab,ce}=R_{abce},\quad
+ \mathsf M_{ab,ce}=g^{ac}g^{be}-g^{ae}g^{bc},\quad
+ \mathsf D_{ab,ce}=\epsilon^{abce}.
+\]
+Then $\mathcal K=4\operatorname{tr}(\mathsf R\mathsf M
+\mathsf R\mathsf M)$ and $\mathcal P=4\operatorname{tr}
+(\mathsf R\mathsf M\mathsf R\mathsf D)$. With
+$\Gamma_{a,bc}=(g_{ab,c}+g_{ac,b}-g_{bc,a})/2$ use
+\[
+ R_{abce}=(g_{ae,bc}+g_{bc,ae}-g_{be,ac}-g_{ac,be})/2
+       +g^{ij}(\Gamma_{i,bc}\Gamma_{j,ae}-\Gamma_{i,be}\Gamma_{j,ac}).
+\]
+For brevity put $z=d^2$ in this calculation. At the origin
+$g=\operatorname{diag}(-1,1/z,1,1)$, $g_u=0$ and
+$g_\tau$ has diagonal
+$((z+7)/2,-(z+3)/(2z),1,-3)$ and entries $(23),(32)$ equal
+to $-d$. Substitute \eqref{res:metricfunctions} in the last
+curvature formula. In the pair blocks of sizes $1,2,2,1$ both
+$\mathsf R,\partial_\tau\mathsf R$ are block diagonal. Their
+blocks, with $(a,b,c)_{\rm sym}$ denoting the symmetric
+two-by-two matrix with diagonal $a,c$ and off-diagonal $b$, are
+\begin{align*}
+ 8\mathsf R:\quad&
+  \frac{2(z+3)}z,\quad
+ (5z-9,d(z+11),3-7z)_{\rm sym},\\
+ &\frac1z(7z-3,d(z+11),9-5z)_{\rm sym},\quad -2(z+3),\\
+ 8\partial_\tau\mathsf R:\quad&
+ -\frac{z^2+14z+9}z,\quad
+ (z^2+20z-9,-2d(9z+1),-3z^2-8z-9)_{\rm sym},\\
+ &\frac1z(z^2+28z-9,-2d(9z-7),-3z^2-32z-9)_{\rm sym},\quad
+              -(z^2-2z+9).
+\end{align*}
+The only nonzero blocks of $4\partial_u\mathsf R$ are the
+following and their transposes, counting blocks from one,
+\[
+  (1,4)\ :\ \frac{4(z+2)}{d},\qquad
+  (2,3)\ :\
+   \begin{pmatrix}z+17&-(7z-13)/d\\-(11z-5)/d&-(z+17)\end{pmatrix}.
+\]
+In the two traces differentiate also the inverse metric by
+$\partial g^{-1}=-g^{-1}(\partial g)g^{-1}$ and the volume
+tensor by $\partial\mathsf D=-\mathsf D
+\operatorname{tr}(g^{-1}\partial g)/2$. This gives
+\eqref{res:rank}. At $d=3$ the three nonzero numbers in
+\eqref{res:polys} are $1584,19296,-8928$.
+
+Under the constant scaling in \eqref{res:metriclimit} both
+curvature scalars acquire the factor $\mathcal N_*^4$ and
+$\mathcal D$ is unchanged. The $C^3$ estimate gives $C^1$ errors
+$\mathcal E$ for the scaled scalars. At the origin of the model
+$\Pi_u=p_u(d)/k(d)$, the curvature-level tangent is spatial,
+and the inverse spatial metric on the quotient is $d^2$.
+Thus for the actual solution
+\begin{equation}\label{res:sharpgradient}
+ \mathcal D(t_*,x_\infty)
+       =d\,|p_u(d)|\,k(d)^{-5/4}+\mathcal E .
+\end{equation}
+This proves \eqref{res:rankresult} since $d=3+O(\delta)$.
+Both rank and the timelike character of $\dd\mathcal K$
+persist on a uniform neighborhood by compactness in $d$.
+There the local curvature level is a graph $\tau=\tau(u)$
+through zero. Its slope is small on a sufficiently small fixed
+neighborhood, by \eqref{res:rank} and $C^1$ convergence of the
+scaled curvature pair. The derivative of $\Pi$ on the graph
+is bounded away from zero with fixed sign. At the central event
+$\Pi=\mathcal E$. Thus the two prescribed small values
+$\pm\lambda_0$ occur on this graph and the intervening length
+in the scaled metric is bounded above and below by positive
+constants for fixed $\lambda_0$. Multiplying by the fourth root
+of the scaled central $\mathcal K$ proves the assertion in
+curvature units. By \eqref{res:lapse} this length in physical
+units tends to zero.
+
+
+\subsection{The same curvature observable on the other intervals}
+\label{res:othercurv}
+
+We give details on which derivative estimates are needed for
+curvature away from the second pulse. Take the orthonormal
+coframe $\sigma^0=\mathcal N\dd t$, $\sigma^1=\mathcal N\dd\theta/c$
+and $\sigma^2,\sigma^3$ obtained from the two fiber squares in
+\eqref{eq:metric} in their displayed order. Write
+$\sigma^{ij}=\sigma^i\wedge\sigma^j$.
+The exterior derivatives in the physical solution satisfy
+\begin{equation}\label{res:cartan}
+\begin{aligned}
+ \mathcal N\dd\sigma^0&=-E\log\mathcal N\,\sigma^{01},\\
+ \mathcal N\dd\sigma^1&=D\log(\mathcal N/c)\,\sigma^{01},\\
+ \mathcal N\dd\sigma^2&=
+  (\widetilde X\sigma^{02}+\widetilde Z\sigma^{12})/2
+       +\widetilde Y\sigma^{03}+\widetilde W\sigma^{13},\\
+ \mathcal N\dd\sigma^3&=
+  -((\widetilde X+2)\sigma^{03}+\widetilde Z\sigma^{13})/2
+            -\operatorname{sgn}(K)\sqrt N\,\sigma^{01}.
+\end{aligned}
+\end{equation}
+For instance the equation for $G_c$ cancels the connection source
+in the third line. The lapse derivatives are
+\begin{equation}\label{res:lapserates}
+ \begin{split}
+ D\log\mathcal N&=(N-|U|^2)/4-(\widetilde X+2)/2,\\
+ E\log\mathcal N&=-(XZ+YW+\widetilde Z)/2,\qquad
+ D\log(\mathcal N/c)=-(|U|^2+N+2\widetilde X)/4 .
+ \end{split}
+\end{equation}
+In particular $\mathcal N^2 R_{abcd}$ in this frame uses only
+the states, the signed $\sqrt N$ and their first $D,E$ derivatives.
+Indeed the frame connection coefficients are linear combinations
+of the exterior coefficients. The frame derivatives of functions
+of $t,\theta$ are $\mathcal N^{-1}(D,E,0,0)$ and differentiating
+the scale uses \eqref{res:lapserates}. A further $D,E$ derivative
+therefore uses at most two state derivatives. This argument also
+applies to the dimensionless scalars
+$F_{\mathcal K}=\mathcal N^4\mathcal K$ and
+$F_{\mathcal P}=\mathcal N^4\mathcal P$.
+
+For later use evaluate these formulas at a homogeneous curvature
+state of the form
+\[
+  \widetilde X=a-1,\qquad \widetilde W=H_{\rm II},\qquad
+  \widetilde Y=\widetilde Z=\sqrt N=0,\qquad E\widetilde U=0 .
+\]
+Time derivatives are given by \eqref{res:system} on the physical
+fields. Put
+\[
+ j=(1-a^2-H_{\rm II}^2)/4,\qquad b_1=(a-1)/2,\quad b_2=-(a+1)/2 .
+\]
+The dimensionless electric and magnetic tensors are diagonal with
+entries
+\begin{equation}\label{res:eb}
+ \begin{split}
+ \mathsf E={}&\big(-j-H_{\rm II}^2/2,\
+      b_1(j+b_2)+H_{\rm II}^2/2,\
+      b_2(j+b_1)-H_{\rm II}^2/2\big),\\
+ \mathsf B={}&\tfrac12 H_{\rm II}
+       (b_1-b_2,\ j-2b_1+b_2,\ b_1-j)
+ \end{split}
+\end{equation}
+up to an overall choice of sign for the magnetic tensor.
+Indeed with second fundamental form
+$k=\tfrac12\mathcal L_{e_0}g_{\rm space}$, the entries of
+$\mathcal N k$ are $(j,b_1,b_2)$. The only nonzero spatial bracket
+up to antisymmetry is $\mathcal N[e_1,e_3]=-H_{\rm II}e_2$.
+The Koszul formula gives scaled spatial Ricci entries
+$(-1,1,-1)H_{\rm II}^2/2$. Adding
+$\mathcal N^2((\operatorname{tr}k)k-k^2)$ gives the electric
+entries, while $\mathcal N^2\epsilon_i{}^{kl}\nabla_k k_{lj}$
+with the same bracket gives the magnetic entries.
+The contractions are
+\[
+ F_{\mathcal K}=8(|\mathsf E|^2-|\mathsf B|^2),\qquad
+ F_{\mathcal P}=\pm16\,\mathsf E\cdot\mathsf B .
+\]
+In particular at $H_{\rm II}=0$ put
+\begin{equation}\label{res:kasnercurv}
+ F_{\rm K}(a)=\frac{(a^2-1)^2(a^2+3)}4=F_{\mathcal K}.
+\end{equation}
+
+\paragraph{The incoming and intermediate plateaux.}
+Let $t_b=t_0$ or $(T_N+T_Y)/2$, and write $s_b=n$ or $4/n$
+respectively, always at $x_\infty$. Use the fixed spatial
+coordinate $u=(\theta-x_\infty)/\ell(t_b)$ also for a bounded
+time interval about $t_b$. By the pulse and width formulas,
+$Y_c(t_b)=\mathcal E$ and $N_c(t_b)=\mathcal E$. On the bounded
+time interval, at bounded $u$, the auxiliary states have
+\[
+ X=-s_b+\mathcal E,\quad Y,Z,W,\sqrt N=\mathcal E,\quad
+ \omega/\Lambda=u e^{s_b(t-t_b)}+\mathcal E .
+\]
+These estimates hold with two derivatives in $u,t$ and with
+three pure spatial derivatives. For the ratio use its value at
+$t_b$ and $D(\omega/\Lambda)=W-X\omega/\Lambda$. The other
+estimates follow by the rescaled spatial bounds and
+\eqref{res:system}, as in the proof of
+Proposition~\ref{res:metricprop}. For the portion just before
+$t_0$ one uses \eqref{res:zw}, \eqref{res:yearly},
+\eqref{res:OT} and the comparison in Lemma~\ref{res:label}.
+All rates have the same bounds on that fixed backward interval.
+In these coordinates the coefficient of $\partial_u$ in $E$
+is $c/\ell(t_b)=O(Y_c(t_b))$, including its first two
+derivatives. This follows from $c(t_b,x_\infty)/\ell(t_b)=Y_c(t_b)$
+and the estimates on $C$. To differentiate the small twist term
+use $\log\sqrt N=b+t-a_*L$. Integration of $Db$ with the incoming
+and pulse estimates bounds its first three positive spatial derivatives
+on this patch by $O((1+L)e^{K_m\delta L})$, after increasing $K_m$.
+Each $\partial_u$ contributes $\ell(t_b)=e^{-L+O(\delta L)+O(1)}$.
+Mixed derivatives use $Db$ and the state equations. Thus the
+bounds for $\sqrt N$ involve no division by a small $Y_c(t_b)$.
+
+It follows from \eqref{res:cartan} that
+$F_{\mathcal K},F_{\mathcal P}$ are given to $\mathcal E_{C^1}$
+by \eqref{res:eb} at the state obtained from
+\eqref{res:rotation} with $X=-s_b$, $Y=Z=W=0$ and the displayed
+ratio. Indeed spatial derivatives $E$ of the states are small
+even after one $u,t$ derivative, and the time derivatives satisfy
+the homogeneous equations to the same accuracy. In particular at
+$t_b$ the leading values are $a=1-s_b A(u)$,
+$H_{\rm II}=-s_b B(u)$. At $u=0$ this state is Kasner and
+constant in the leading time evolution. From \eqref{res:eb},
+the absolute value of the $H_{\rm II}$ derivative of $\Pi$ at
+$H_{\rm II}=0$, $a=1+s_b$, is
+$2a(a+3)/((a-1)(a^2+3))$. Multiplication by $2s_b$ gives
+\begin{align}
+ |\partial_u\Pi|&=\frac{4(s_b+1)(s_b+4)}{s_b^2+2s_b+4}+
+       \mathcal E,\qquad
+ \Pi,D\Pi=\mathcal E,\notag\\
+ D\log\mathcal K&=(1+s_b)^2+3+\mathcal E
+ \qquad\text{at }(t_b,x_\infty).
+ \label{res:plateauslope}
+\end{align}
+The leading slope is unchanged under $s_b\mapsto 4/s_b$.
+
+To compare on a curvature level we also need
+$\partial_u\log\mathcal K=O(1)$ in a uniform neighborhood.
+The physical lapse satisfies
+$\partial_u\log\mathcal N=\partial_u b-\partial_u\widetilde P/2$.
+The first derivative on the right is bounded by the auxiliary
+spatial estimates and the second by inversion, since
+$\widetilde P=t-H-\log(1+(\omega/\Lambda)^2)$.
+For $b$ one can integrate $Db$ using the initial $H^m$ bound
+and the derivative bounds after \eqref{res:comp}, gaining the
+factor $\ell(t_b)$ in $\partial_u$. Together with the $C^1$
+estimates on $F_{\mathcal K}$ and its positive central lower
+bound, this proves the required bound. The same formulas for
+$D\log\mathcal N$ give a uniform positive lower bound for
+$D\log\mathcal K$ on a sufficiently small neighborhood.
+Consequently the level is a graph $t=t(u)$ with bounded slope.
+It is spacelike since $c/\ell(t_b)=O(Y_c(t_b))$.
+The slope of $\Pi$ along it has the same leading value in
+absolute value as \eqref{res:plateauslope} at the center.
+It stays bounded away from zero with fixed sign on a uniform
+interval, since the model $D\Pi$ vanishes at the center and
+the normalized profiles converge with one derivative. This
+also proves rank two on that interval.
+
+The horizontal line element is
+\[
+ \mathcal N\left[(\ell(t_b)/c)^2-(\dd t/\dd u)^2\right]^{1/2}
+                  \dd u .
+\]
+At the central event, therefore,
+\begin{equation}\label{res:plateauD}
+ \mathcal D=
+ \frac{4(s_b+1)(s_b+4)}
+ {(s_b^2+2s_b+4)\,F_{\rm K}(1+s_b)^{1/4}}\,
+         Y_c(t_b)(1+\mathcal E).
+\end{equation}
+In particular the error in this formula is relative. On the above
+graph $c$ varies by bounded factors and
+$\mathcal N\,\mathcal K^{1/4}=F_{\mathcal K}^{1/4}$ is bounded
+above and below by positive constants. The interval between the
+two local crossings of $\Pi=\pm\lambda_0$ has $u$-length comparable
+to $\lambda_0$. This proves the claimed length in curvature units
+and completes part~\textup{(ii)}.
+
+\paragraph{Outgoing comparison on a common level.}
+Throughout $J_{\mathrm{out}}$ the first two spatial derivatives
+$E^j(U,C,N)$, $j=1,2$, are $\mathcal E$ by the final $H^3$
+bound and the factor $e^{-t}$ in $E$. The rotated states obey
+the same bounds. Indeed for $z=\omega/\Lambda$,
+\[
+ Ez=Y-zZ,\qquad E\arg(A(z)+\ii B(z))=-2(Y-zZ)/(1+z^2)
+\]
+locally in the angle. The coefficients of $Y,Z$ and their
+derivatives in the angle are bounded for every $z$.
+This proves the claim by one further application of $E$.
+The signed twist and its derivatives are controlled by
+\eqref{res:system} and momentum. Using $[D,E]=(N/2-1)E$
+and replacing $D$ derivatives by \eqref{res:system}, all state
+derivatives needed in \eqref{res:cartan} agree to $\mathcal E$
+with those of a Kasner state with $a=1-p(\theta)$ at that event.
+In particular $F_{\mathcal K}$ agrees with $F_{\rm K}(a)$,
+$F_{\mathcal P}=\mathcal E$, and both their first $D,E$
+derivatives are $\mathcal E$. This is a pointwise comparison
+with the homogeneous state at the local value of $p$.
+Since $p\ge 2+3\delta$ there is a positive lower bound for
+$F_{\rm K}(a)$ at fixed $\delta$. Hence
+\begin{align}
+ \log\mathcal K&=-4\log\mathcal N+\log F_{\rm K}(1-p)+\mathcal E,
+      \qquad D\log\mathcal K=(1-p)^2+3+\mathcal E,\notag\\
+ E\log\mathcal K,\ \Pi,\ D\Pi,\ E\Pi&=\mathcal E .
+ \label{res:latejets}
+\end{align}
+The level gradient is timelike, and the unit horizontal tangent
+to a level is proportional to $E-\xi D$ with
+$\xi=E\log\mathcal K/D\log\mathcal K=\mathcal E$.
+It follows that
+$\mathcal D=F_{\mathcal K}^{-1/4}|E\Pi-\xi D\Pi|/
+\sqrt{1-\xi^2}=\mathcal E$.
+
+Finally at $t_{\rm mid}=(3/2+3\kappa/4)L$ the oscillation of
+$\log\mathcal N$ across $I$ is $O(\delta L)+O(1)$ with an
+absolute coefficient on $\delta L$. For $b$ up to $t_0$ this
+follows from $X=-v+O(\delta^3)$, \eqref{res:energyin} and
+\eqref{res:din}. From $t_0$ to $t_2$ bounded reactions cost
+$O(\delta L)$. From $t_2$ to $t_{\rm mid}$ we have
+$X^2+W^2=p^2+\mathcal E$, $Y,Z,N=\mathcal E$ by
+Lemma~\ref{res:grow} and the final comparison. This yields the
+same oscillation bound for $b$ there since $p=2+O(\delta)$.
+For $\widetilde P=t+\log\widetilde\Lambda$ use
+\eqref{res:inverted} with the proved logarithmic error.
+At $t_{\rm mid}$,
+\[
+ \log\widetilde\Lambda=-\log l-2\log|1+ab_0|+\mathcal E,\quad
+ \log l=2(t_{\rm mid}-3L/2)+O(\delta L)+O(1).
+\]
+The bound follows by \eqref{res:den}. By \eqref{res:latejets}
+the oscillation of $\log\mathcal K$ has the same bound, with a
+possible additional constant depending on $\delta$. The two time
+margins in the outgoing slab are both $\kappa L/4$.
+Since $\delta$ is sufficiently small compared with $\kappa$,
+the positive lower bound on $D\log\mathcal K$ shows that
+the value $\mathcal K(t_{\rm mid},x_\infty)$ is attained
+strictly between the slab boundaries at every label in $I$.
+This gives a unique $C^1$ graph in the slab. We have used
+monotonicity only there. This finishes part~\textup{(iii)}
+and the proof of Theorem~\ref{thm:resolution}.
+
+
+\subsection{A freely falling choice of rest frame}\label{res:observer}
+
+The curvature level selects a rest space separately at each event.
+It is also possible to compare the spatial derivatives in the
+rest spaces along one selected geodesic in each development.
+
+\begin{corollary}\label{res:geodesic}
+In Theorem~\ref{thm:resolution} take the horizontal timelike
+geodesic normal to the areal slice at $(T_Y,x_\infty)$, with
+unit tangent $V$ directed towards increasing $t$. It continues
+from $t_0$ through $t_4$. At events where $\mathcal K>0$ define
+\[
+  \mathcal J_V=\mathcal K^{-1/4}
+   \big(g^{-1}(\dd\Pi,\dd\Pi)+(V\Pi)^2\big)^{1/2}.
+\]
+Along this same geodesic $\mathcal J_V=\mathcal E_{\rm abs}$
+at $t_0$ and $(T_N+T_Y)/2$, and
+$\mathcal J_V=d|p_u(d)|\,k(d)^{-5/4}+\mathcal E$ at $T_Y$.
+It crosses the common outgoing level, with
+$\mathcal J_V=\mathcal E_{\rm abs}$ there.
+\end{corollary}
+
+\begin{proof}
+Both Killing momenta vanish initially and are conserved.
+The geodesic projects to a geodesic of the quotient metric
+$\mathcal N^2(-\dd t^2+c^{-2}\dd\theta^2)$, as follows also by
+setting the conserved fiber momenta to zero in the metric
+Lagrangian. On base functions write
+$V=\mathcal N^{-1}(\cosh w\,D+\sinh w\,E)$.
+Let a prime denote differentiation along the curve with parameter
+$t$ and let $z=\omega/\Lambda$ along it. Then
+\begin{equation}\label{res:observerode}
+ \begin{split}
+ \theta'&=c\tanh w,\qquad z'=W-Xz+(Y-Zz)\tanh w,\\
+ w'&=-E\log\mathcal N-D\log(\mathcal N/c)\tanh w\\
+   &=\tfrac12(\widetilde Z+XZ+YW)+
+        \tfrac14(|U|^2+N+2\widetilde X)\tanh w .
+ \end{split}
+\end{equation}
+The rapidity equation follows from the first two equations of
+\eqref{res:cartan} on the quotient and \eqref{res:lapserates}.
+The absolute displacement in label is $O(\epsilon e^{-t_0})$
+by the speed bound. Thus the geodesic stays in $I$. Bounded
+states bound the right side for $w$, giving continuation on
+this finite slab with horizontal lift. We need a stronger
+rapidity estimate to obtain the asymptotic statements.
+
+At $T_Y$ we have $w=0$ and $|z|\le e^{-0.4L}$ by
+\eqref{res:omegaaccuracy}, \eqref{res:drift} and
+$\log\Lambda_*=-L+O(\delta L)+O(1)$.
+On $[t_0,t_2]$ the sum of the absolute values of the last two
+rates in \eqref{res:observerode} is bounded by an absolute
+constant times $|w|+|z|+|W|+|Z|$, using $|B(z)|\le2|z|$.
+By \eqref{res:comp}, Gronwall in both directions gives
+$|w|+|z|\le e^{-0.35L}$ for sufficiently small $\delta$ in the
+initial hierarchy.
+
+On $[t_2,t_3]$ solve $z_0'=-X z_0+W$ with $z_0(t_2)=0$
+along the curve. Then $|z_0|\lesssim A_2(t-t_2)$ by
+Lemma~\ref{res:grow}. Set $e=z-z_0$. Bootstrap $|z|+|w|\le
+\delta$. In $e'=-Xe+(Y-Zz)\tanh w$ the coefficient of $e$
+is negative. In the $w$ equation the coefficient of $\tanh w$
+is $O(\delta)$ with an absolute constant, since
+$X=2+O(\delta)$ and
+$\widetilde X=-X+O(z^2+|zW|)$. Its other source is bounded by
+\[
+ C_{\rm abs}|Y|\,|e|+O(A_1+|Y|A_2)
+           \le C_{\rm abs}\delta |e|+O(A_1).
+\]
+Here \eqref{res:bounds} gives $|Y|\le\delta$ for large $L$
+and $|Y|A_2\lesssim A_1$, using $e^{-2u}A_2(u)\le A_1(u)$
+and bounded $A_2$. With $u=t-t_2$, integration gives
+\[
+ |e|+|w|\lesssim e^{-0.35L+C_{\rm abs}\delta u}+A_1(u).
+\]
+This improves the bootstrap and gives $|w(t_3)|\le e^{-0.3L}$
+by taking $\delta$ small. The bound is valid even when $A_2$
+decays much more slowly in $L$.
+
+Finally on $[t_3,t_4]$ the actual $|Y|+|Z|$ is $O(e^{-0.3L})$
+by the comparison in Section~\ref{res:late}. Independently of
+$z$, the equation for $w$ gives
+$|w'|\le C_{\rm abs}|w|+O(e^{-0.3L})$.
+Choose $\kappa$ at the outset also with
+$2\kappa C_{\rm abs}<0.04$. Then $|w|\le e^{-0.2L}$ through
+$t_4$. By the strict endpoint margins and the timelike gradient
+in \eqref{res:latejets} the geodesic crosses the outgoing level.
+
+It remains to evaluate the measured derivative. The transverse
+unit vector in the rest frame acts on base functions by
+$\mathcal N^{-1}(\sinh w\,D+\cosh w\,E)$. Thus
+\[
+ \mathcal J_V=F_{\mathcal K}^{-1/4}
+                    |\sinh w\,D\Pi+\cosh w\,E\Pi| .
+\]
+On each incoming plateau the bound on $z$, $\omega_\theta\ge1/3$
+and the uniform bounds $\log\Lambda=-L+O(\delta L)+O(1)$
+put the observer within $\mathcal E_{\rm abs}\ell(t_b)$ of
+$x_\infty$, using the displacement of the actual zero of $\omega$.
+Hence $E\Pi=O(Y_c(t_b))$, $D\Pi=O(1)$ and $F_{\mathcal K}$
+is bounded below there. At $T_Y$ one has $w=0$ exactly and
+$E=(d+\mathcal E)\partial_u$ at the event, so
+\eqref{res:rank} gives the claimed value. The outgoing assertion
+follows from \eqref{res:latejets}.
+\end{proof}
+
+This is a spatial derivative in a freely falling rest frame.
+Measuring it requires a local comparison in addition to the value
+of a scalar along the worldline. The choice of geodesic is made
+separately for each solution.
+
+\subsection{An earlier incoming segment}\label{res:preamble}
+
+For comparison with the full ordered list of Kasner states one
+can prepend a finite segment. Put $d_0=\sqrt{\delta^2+\epsilon^2}$
+and choose $t_a<0$ by $\tanh(-d_0 t_a)=\delta/d_0$.
+In the comparison with $N=0$ the reference \eqref{res:seed}
+has the exact solution on the line
+\[
+ \begin{split}
+ X&=-1+d_0\tanh(d_0(t-t_a)),\qquad
+ Y=d_0/\cosh(d_0(t-t_a)),\qquad W=Z=0,\\
+ C&=\epsilon,\qquad
+ \Lambda=e^{-t}\cosh(d_0(t-t_a))/\cosh(d_0t_a),\qquad
+ \omega=\theta .
+ \end{split}
+\]
+Thus $n=1-d_0$ for the reference data. At $t=-S$ with $S$ large,
+$\Lambda$ is large and $|\theta|/\Lambda(-S)$ is small even
+on the buffer of radius $4+2\epsilon e^S$. There
+$1+\widetilde X$ is uniformly close to $2+d_0$ and the remaining
+three physical states are small by \eqref{res:rotation}.
+
+Given a fixed preparation accuracy, first choose such a finite
+$S$. On the earlier slice take the inverted reference functions,
+with $b$ obtained by evolving $Db=-|U|^2/4$ from $b(0)=0$ for
+this comparison. Use the same functions and anchor in the
+normalized nonzero-twist equations with
+$N=e^{2(b+t-a_*L)}$. The momentum constraint is unchanged.
+On this fixed time interval the twist term and its initial
+Sobolev derivatives are exponentially small. Continuous dependence
+for \eqref{res:system} and reconstruction therefore put a
+sufficiently small open ball of these earlier data inside the
+ball of Theorem~\ref{thm:resolution} at time zero for all large
+$L$. The reference speed is $\epsilon e^{-t}$, so the chosen
+buffer contains the domain of dependence of $[-4,4]$ with a
+strict margin preserved by the same finite-time comparison.
+Spatial derivatives of the primitives are recovered from the
+states, giving the required extra spatial derivative in the
+initial-data norm. The earlier radius may depend on $S$.
+
+With the preparation accuracy for the first entry and the
+large-$L$ accuracy for the last three, the reference signed
+velocities $1+\widetilde X$ at the center are
+\[
+ 2+d_0,\qquad 2-d_0,\qquad
+ \frac{5-d_0}{1-d_0},\qquad \frac{3d_0+1}{d_0-1}.
+\]
+This is the first alternative of \cite[Eq.~(55)]{lim} with
+$|w|=d_0$. The signed convention is fixed by the two logarithmic
+rates $\widetilde P_t-1$ and $-\widetilde P_t-1$ of the squared
+orbit lengths in a diagonal Kasner frame. For perturbed data
+the later plateaux use the actual $n(x_\infty)$ in
+Theorem~\ref{thm:resolution}. The restriction to incoming speeds
+near one in this proof enters in the small fraction $2\delta L$
+available for the comparison \eqref{res:comp}.

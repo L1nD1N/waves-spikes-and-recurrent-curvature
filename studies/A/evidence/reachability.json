@@ -1,0 +1,62 @@
+{
+  "Transition.Areal.area_vacuum_of_initial_constraints": {
+    "project_nodes": 261,
+    "audit_roots": 75
+  },
+  "Transition.Uniform.exists_transfer_center": {
+    "project_nodes": 286,
+    "audit_roots": 103
+  },
+  "Transition.Passage.one_transition": {
+    "project_nodes": 1384,
+    "audit_roots": 478
+  },
+  "Transition.Passage.along_returns": {
+    "project_nodes": 1252,
+    "audit_roots": 426
+  },
+  "Transition.Passage.Window.common_lift": {
+    "project_nodes": 492,
+    "audit_roots": 126
+  },
+  "Transition.Passage.leading_interior": {
+    "project_nodes": 1509,
+    "audit_roots": 529
+  },
+  "Transition.Passage.interior_counterexample": {
+    "project_nodes": 1413,
+    "audit_roots": 491
+  },
+  "Transition.Interior.one_transition": {
+    "project_nodes": 874,
+    "audit_roots": 288
+  },
+  "Transition.Interior.along_returns": {
+    "project_nodes": 842,
+    "audit_roots": 278
+  },
+  "Transition.Curved.gauss_codazzi": {
+    "project_nodes": 58,
+    "audit_roots": 12
+  },
+  "Transition.Curved.forms_complex": {
+    "project_nodes": 21,
+    "audit_roots": 4
+  },
+  "Transition.Curved.geometric_variation": {
+    "project_nodes": 143,
+    "audit_roots": 26
+  },
+  "Transition.Curved.one_transition": {
+    "project_nodes": 1858,
+    "audit_roots": 642
+  },
+  "Transition.Curved.along_returns": {
+    "project_nodes": 1799,
+    "audit_roots": 630
+  },
+  "Transition.Passage.experiment_lift": {
+    "project_nodes": 631,
+    "audit_roots": 130
+  }
+}

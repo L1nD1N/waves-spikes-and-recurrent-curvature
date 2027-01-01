@@ -1,0 +1,20 @@
+[
+  {
+    "repository": "https://github.com/L1nD1N/bianchi-vi-essential-attractor",
+    "commit": "e18d56274ec981f2adede12c464d4758ab053489",
+    "prefix": "Proof/Bianchi",
+    "git_blob_matches": 240
+  },
+  {
+    "repository": "https://github.com/L1nD1N/exceptional-vi-wave-transfer",
+    "commit": "df698c0712cad6b4a2e530e73ed7015ba63cb735",
+    "prefix": "Proof/Transition/",
+    "git_blob_matches": 130
+  },
+  {
+    "archive": "exceptional-vi-recurrent-waves.zip",
+    "sha256": "ebda4282b3fd2f04f98fdf1fb15281d2a92090fd701f0a5b38a3186fe7787cdf",
+    "prefix": "Proof/Repeated/",
+    "archived_matches": 19
+  }
+]

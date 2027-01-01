@@ -1,0 +1,504 @@
+\section{Independent trace perturbations on one past cone}\label{sec:trace}
+
+Section~\ref{sec:transfer} uses a fractional linear action to follow
+the seed on whole spatial bands. Here we use a different freedom.
+We prescribe a small change of the solution on a timelike line at
+infinitely many distinct returns and recover data on one spacelike
+section. This gives independent parameters for a fixed seed. The price
+is a narrowing domain with only one limiting spatial label.
+
+We use the equations and frames of Section~\ref{sec:system}
+\cite{wave}. Fix an interior seed for which $\int_0^\infty a\,\dd\tau$
+is finite and there are crossings of $x=-1$ with $x'>0$ tending to
+one of the states $q_\pm$ of Section~\ref{sec:tails} as $\tau\to\infty$.
+These hypotheses hold for almost every seed in the ratio chart by
+\cite[Propositions~6 and~7]{recurrent}, using the individual limit
+set in \cite[Theorem~1]{essential}. Define the conformal clock
+\begin{equation}\label{tr:clock}
+ t(\tau)=-\int_\tau^\infty a(\lambda)\,\dd\lambda,\qquad
+ g_{\rm base}=e^{2A}(-\dd t^2+\dd\xi^2).
+\end{equation}
+Increasing $t$ points towards the singular end. Superscript $0$ denotes
+the seed in this chart. By \eqref{eq:group},
+$e^{A^0}=(a\HH)^{-1}$, $s_t^0=d/a$, $s_\xi^0=1$, and $U^0,\mu^0,A^0$
+are independent of $\xi$.
+
+\begin{theorem}[Perturbations on a past cone]\label{thm:trace}
+For this seed and the same $K\ne0$, one can choose crossing times
+$t_0=-b<t_1<\cdots\uparrow0$ and a family of smooth vacuum constraint
+data on $[-b,b]$ at $t=-b$, extending to a common open collar.
+The interval is in the quotient, with the full Killing fibers retained.
+The parameters are real sequences $(z_j)_{j\ge0}$ with
+$\sup_j|z_j|\le\delta$ for sufficiently small $\delta>0$.
+Zero gives the seed. The map is injective in the specified gauge and
+the differences of the data are $O_k(\delta)$ in each fixed $C^k$ norm.
+The following hold on a single development for each sequence.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item The solution covers $-b\le t<0$, $|\xi|<-t$, with smooth
+one-sided limits on both lateral edges away from the missing tip.
+In a common gauge the differences from the seed of $s,P,Q,\mu,U$,
+the fields $r_\pm$ defined below and the metric components, with up
+to $k$ derivatives in $t,\xi$, are $O_{k,l}(\delta |t|^l)$ for every
+pair of integers $k,l\ge0$.
+\item The horizontal lift of $\xi=0$ is a timelike geodesic with
+the seed's proper time, finite up to $t=0$. There are disjoint windows
+$[t_j^-,t_j^+]$ about $t_j$ for $j\ge1$, with $t_1^->-b$, such that
+\[
+  \sup_{|\xi|\le -t_j}\mathcal K(t_j,\xi)\longrightarrow-\infty,
+  \qquad
+  \min_{\pm}\ \inf_{|\xi|\le -t_j^\pm}
+               \mathcal K(t_j^\pm,\xi)\longrightarrow+\infty .
+\]
+Thus the same sequence of signs is seen on the horizontal lift of
+each path $\xi=z(-t)$ with fixed $|z|<1$.
+\item At every $(t_j,0)$ with $z_j\ne0$, including $j=0$,
+$\dd\mathcal K\wedge\dd\mathcal P\ne0$. All the coefficients can be
+chosen nonzero simultaneously.
+\end{enumerate}
+\end{theorem}
+
+The times in the statement refer to the seed clock. The rank test
+excludes local spatial homogeneity of the development at those events.
+There is no uniform lower bound asserted for the size of the rank
+test, or any assertion of openness in the space of constraint data.
+
+\subsection{Two characteristic speeds}
+
+Write $\partial_\pm=\partial_t\pm\partial_\xi$,
+$s_\pm=\partial_\pm s>0$, $r_\pm=\log s_\pm$ and
+$\Sigma=s_+s_-=s_t^2-s_\xi^2$. The frame and lapse are given by
+\[
+ D=\frac{s_t\partial_t-s_\xi\partial_\xi}{\Sigma},\qquad
+ E=\frac{s_t\partial_\xi-s_\xi\partial_t}{\Sigma},\qquad
+ \chi=\log\Sigma-2A=P+3s-2\mu+2\log|K|.
+\]
+Thus $D\pm E=s_\pm^{-1}\partial_\pm$. Put
+\[
+ V_\pm=(X\pm Z,Y\pm W),\quad
+ F_\pm=(F_1\pm F_3,F_2\pm F_4),\quad
+ H_\pm=1+\tfrac14(N-|V_\pm|^2)=M\mp\tfrac14 U\cdot JU .
+\]
+Consider the semilinear equations for $r_\pm,V_\pm,\mu$
+\begin{equation}\label{tr:system}
+ \partial_\mp r_\pm=-\lambda s_\mp,\qquad
+ \partial_\mp V_\pm=s_\mp F_\pm,\qquad
+ \partial_+\mu=s_+H_+ .
+\end{equation}
+The first pair gives $\partial_-s_+=\partial_+s_-=-\lambda\Sigma$,
+so $s$ exists up to a constant and $[D,E]=\lambda E$. Conversely
+the bracket gives the first pair for such a frame. The middle pair
+is the projection of \eqref{eq:reduced}. In particular the seed
+solves \eqref{tr:system}.
+
+For $C=\partial_-\mu-s_-H_-$ we have
+\[
+ \partial_+C=\tfrac N2s_+C+
+ \Sigma\big[(\lambda/2+N/4)U\cdot JU-U\cdot JF\big]=\tfrac N2s_+C .
+\]
+Indeed the derivatives of $s_\pm$, $N/4$ and $-|V_\pm|^2/4$ give
+the three terms inside the brackets after the term in $C$ is removed.
+The cancellation uses the identity following \eqref{eq:momentum}.
+Consequently it suffices to impose on the axis
+\begin{equation}\label{tr:axis}
+ \mu_t=\tfrac12(s_+H_++s_-H_-)=s_tM-s_\xi\,U\cdot JU/4 .
+\end{equation}
+Both equations for $\mu$ then hold along every characteristic meeting
+the axis. This gives $D\mu=M$ and \eqref{eq:momentum}.
+
+\subsection{Solving from the timelike line}
+
+Set $T_0=2b$ and choose $b$ small enough that the seed is defined on
+$[-T_0,0)$. We work on the diamond
+\[
+ \alpha_*=t-|\xi|\ge -T_0,\qquad \beta_*=t+|\xi|<0 .
+\]
+The lower half provides room for the entire initial section. Write
+\eqref{tr:system} in the form
+\[
+  (\partial_t+\varepsilon_i\partial_\xi)w_i=G_i(w),
+  \qquad \varepsilon_i\in\{-1,1\}
+\]
+with smooth autonomous $G$ on Euclidean space and with spatially
+constant solution $w^0(t)$. Use the maximum norm and its induced
+operator norm. Let $L(t)\ge1$ be a continuous nondecreasing majorant
+of $\sup_{|v|\le1}\|DG(w^0(t)+v)\|$. Define
+\[
+ A_0(t)=\int_{-T_0}^t L(s)\,\dd s,\qquad
+ H(t,v)=G(w^0(t)+v)-G(w^0(t)).
+\]
+Choose a smooth increasing $B_0$ on $[-T_0,0)$ with
+\begin{equation}\label{tr:weight}
+ B_0(y)\ge1+A_0(y/2),\quad B_0'(y)\ge L(y/2),\quad
+ B_0(y)\ge(1+|\log(|y|/T_0)|)^2 .
+\end{equation}
+For each fixed $k$ and $\nu>0$ require all partial derivatives
+through order $k$ of $H$ on $|v|\le1$, $-T_0\le t\le y/2$, to be
+bounded by $C_{k,\nu}e^{\nu B_0(y)}$. Include the same bounds on
+$|\xi|\le T_0$ for the seed fields, the metric and its inverse, the
+connections, $s_\pm^{\pm1}$, $\Sigma^{-1}$, $\N^{\pm1}$ and exponentials
+of both signs of the metric potentials, with all fixed derivatives.
+Use the seed connection gauge specified below.
+
+These are countably many functions on compact truncations. On each
+interval $[y_n,y_{n+1}]$, $y_n=-T_0 2^{-n}$, require $B_0\ge\log^2(2+M_n)$,
+where $M_n$ is the largest of the first $n$ suprema taken up to
+$y_{n+1}/2$ (zero for $n=0$). Smooth nondecreasing ramps completed
+by $y_n$ suffice, with a constant at the first endpoint. The sum is
+locally finite. Add a constant, an integral of a smooth majorant of
+$L(y/2)$ and the logarithmic term in \eqref{tr:weight}. This gives
+the stated bounds for each $\nu>0$.
+
+\begin{lemma}\label{lem:trweight}
+Suppose $w(t,0)=w^0(t)+g(t)$ with $g$ smooth and
+\begin{equation}\label{tr:small}
+ |g^{(k)}(t)|\le C_k\delta e^{-20 B_0(t)},\qquad
+ C_0=1,\quad 0<\delta<1/4 .
+\end{equation}
+There is a smooth solution on the diamond. For $v=w-w^0$,
+\begin{equation}\label{tr:flat}
+ |\partial_{t,\xi}^{\,k}v(t,\xi)|\le C'_k\delta e^{-5 B_0(\alpha_*)}
+\end{equation}
+for each derivative of order $k$. The solution has smooth one-sided
+limits at $\beta_*=0$ away from the tip, including the two corners
+of the initial section.
+\end{lemma}
+
+\begin{proof}
+For $10\le p\le20$ let $h_p=\exp(-pB_0(\alpha_*)+4A_0(t))$.
+Since $t\le\alpha_*/2$, we have $h_p\le e^{-(p-4)B_0(\alpha_*)}$.
+The characteristic through $(t,\xi)$ meets the axis at
+$s_i=t-\varepsilon_i\xi$. Set $\xi_s=\xi+\varepsilon_i(s-t)$.
+The segment lies in the diamond. If $s_i=\alpha_*$, the lower
+coordinate stays constant and $\dd\log h_p(s,\xi_s)/\dd s=4L(s)$.
+If $s_i=\beta_*$, the lower coordinate is $2s-\beta_*$, and
+\[
+ \frac{\dd}{\dd s}\log h_p(s,\xi_s)
+ =-2pB_0'(2s-\beta_*)+4L(s)\le-(2p-4)L(s)
+\]
+because $s\le(2s-\beta_*)/2$. Integrating with the appropriate
+orientation gives in both cases
+\begin{equation}\label{tr:absorb}
+ h_p(s_i,0)\le h_p(t,\xi),\qquad
+ \left|\int_{s_i}^t L(s)h_p(s,\xi_s)\,\dd s\right|\le h_p(t,\xi)/4 .
+\end{equation}
+Use the complete space of continuous functions with finite norm
+$\|v\|_p=\sup |v|/h_p$. In the ball $\|v\|_{20}\le2\delta$ we have
+$|v|\le1$. The map
+\[
+  (\mathcal Tv)_i(t,\xi)=g_i(s_i)+
+                \int_{s_i}^t H_i(s,v(s,\xi_s))\,\dd s
+\]
+takes this ball into the ball of radius $\delta+2\delta/4$ and has
+Lipschitz constant at most $1/4$.
+
+For regularity first restrict to $\beta_*\le-\epsilon$. The segments
+stay in this truncation. Here the equations in the space direction
+are $\partial_\xi w_i+\varepsilon_i\partial_t w_i=\varepsilon_iG_i(w)$.
+Cut off the source smoothly outside the known bounded range on the
+truncation. On either side of the axis the usual short-step
+characteristic iteration for this globally Lipschitz system gives
+the same continuous solution by uniqueness. Smoothness follows by
+differentiating along the initial time variable on each step. The
+highest derivative solves a linear integral equation with bounded
+coefficient, while lower derivatives are already bounded inductively.
+Equivalently the corresponding difference quotients converge by that
+same linear estimate. Space derivatives follow from the equations,
+so the two solutions agree to all orders at the axis.
+
+For uniform bounds put $p_k=10+10/(k+1)$ and apply induction to
+$v_k=\partial_t^k v$ in the $p_k$ norm, starting with the fixed point
+bound. For $k\ge1$ differentiate the transport equation before
+integrating. Its source is $H_v(t,v)v_k+R_k$ and its trace is
+$g^{(k)}$. Each term in $R_k$ contains a lower derivative of $v$ or
+a factor $v$. For the pure time partial use $\partial_t^kH(t,0)=0$
+and one further derivative in $v$. Since $h_p\le1$, we obtain
+\[
+ |R_k|\le C_{k,\nu}\delta e^{\nu B_0(\alpha_*)}h_{p_{k-1}}
+      \le C_k''\delta h_{p_k}
+\]
+by choosing $\nu<p_{k-1}-p_k$. Equation~\eqref{tr:absorb} and $L\ge1$
+absorb the highest derivative and bound $\|v_k\|_{p_k}$ independently
+of $\epsilon$. In replacing space derivatives by the equations, each
+difference again contains at least one perturbation factor. Finitely
+many coefficient factors at a fixed order cost at most
+$C_k e^{B_0(\alpha_*)}$ by choosing their individual exponents small.
+Since $p_k-4>6$, this proves \eqref{tr:flat}. On portions bounded away
+from $t=0$ the next derivative bounds imply uniform continuity by
+integration along straight segments. This gives all the asserted
+one-sided limits.
+\end{proof}
+
+\subsection{Axis data and a single geodesic}
+
+Take crossings of the fixed sign in the hypothesis, starting
+sufficiently late. Write $H_*=\pm3/2$ for the limit of $W^0$ there
+and $m=3/2$. We specify the spacing required of the subsequence below.
+Choose disjoint compact collars of $t_j$ in $(-T_0,0)$, locally finite
+there. On the axis keep $s_\pm,\mu$ equal to their seed values. Put
+$Y=Y^0+f(t)$ on the collars and determine $X,Z,W$ there by
+\begin{equation}\label{tr:implicit}
+ \begin{aligned}
+ X+\sigma Z&=X^0+\sigma Z^0,\\
+ M-\sigma(XZ+YW)/2&=M^0-\sigma(X^0Z^0+Y^0W^0)/2,\\
+ (1+X)Z+YW+\sigma(4+X-2M)&=0 .
+ \end{aligned}
+\end{equation}
+Here $\sigma=a/d=s_\xi^0/s_t^0$. Keep the seed trace elsewhere.
+The first row fixes $P_t=s_t(1+X)+s_\xi Z$, the second enforces
+\eqref{tr:axis}, and the last fixes $\chi_\xi=0$ since
+\[
+  \partial_\xi=s_t E+s_\xi D,\qquad
+  E\chi=(1+X)Z+YW,\qquad D\chi=4+X-2M .
+\]
+All three hold on the seed. At the limiting center
+$X=Y=Z=N=\sigma=0$, $W=H_*$, the Jacobian in $(X,Z,W)$ has rows
+$(1,0,0)$, $(0,0,-H_*/2)$, $(0,1,0)$. Thus the implicit solution
+exists on a uniform neighborhood of all sufficiently late centers.
+Shorten the collars to stay there. If $v_j$ is the derivative of
+the ordered solution $U$ in the free increment at zero at $t_j$, then
+\begin{equation}\label{tr:direction}
+ v_j\longrightarrow (0,1,-H_*,0).
+\end{equation}
+
+Fix smooth bumps $\psi_j$ supported inside the respective collars,
+equal to $(t-t_j)^2/2$ near the centers. For $f=\eta\psi_j$ on one
+collar let $\mathcal G_j(t,\eta)$ be the resulting change in $w$ on
+the axis. Choose $0<d_j\le1$ so that $|\eta|\le d_j$ stays inside
+the implicit domain on that collar. Set
+\[
+ C(j)=1+\max e^{20B_0(t)}
+             |\partial_\eta\partial_t^q\mathcal G_j(t,\eta)|,\qquad
+ b_j=\min\{d_j,1/C(j)\},
+\]
+where the maximum is on this compact product and $0\le q\le j+1$.
+Use
+\begin{equation}\label{tr:bumps}
+ f(t)=\sum_{j\ge0}\eta_j\psi_j(t),\qquad \eta_j=z_jb_j .
+\end{equation}
+The supports are disjoint. Since $\mathcal G_j(t,0)=0$, the mean
+value theorem gives \eqref{tr:small} with constant one for $q\le j+1$.
+Only finitely many collars are exceptional at any fixed $q$ and
+each contributes a finite constant. Thus Lemma~\ref{lem:trweight}
+applies with constants common to all the sequences. More general
+smooth profiles may be used if the resulting change of trace obeys
+\eqref{tr:small} with common constants. For the rank calculation require
+$f(t_j)=f'(t_j)=0$ and $f''(t_j)=\eta_j$, $0<|\eta_j|\le1$ at every
+tested event. We use the fixed bumps for injectivity.
+
+\subsection{Reconstruction and the initial section}
+
+Each interior characteristic for the missing constraint meets the axis
+at negative time, so \eqref{tr:axis} supplies both equations for $\mu$.
+Continuity suffices on the edges. Integrate $\dd s$ from $s_\pm$ and
+recover $P,Q$ by
+\[
+ DP=1+X,\quad EP=Z,\qquad DQ=e^{-P}Y,\quad EQ=e^{-P}W .
+\]
+The two closure identities are $DZ-EX-\lambda Z=0$ and
+$DW-EY-(1+X+\lambda)W+ZY=0$, the last two components of
+\eqref{eq:reduced}. The diamond is simply connected. Set
+$A=(\log\Sigma-\chi)/2$. Locally take $\theta$ constant along $D$
+with $E=c\partial_\theta$. The bracket gives $D\log c=\lambda$ and
+the base metric is $\N^2(-\dd s^2+c^{-2}\dd\theta^2)$.
+Write the two connection forms of \eqref{eq:metric} in the new gauge
+as $\mathcal A^1,\mathcal A^2$. Since
+$\dd s\wedge(\dd\theta/c)=\Sigma\,\dd t\wedge\dd\xi$, their equations are
+\[
+ \dd\mathcal A^2=-K e^{2\beta+s}\Sigma\,\dd t\wedge\dd\xi,\qquad
+ \dd\mathcal A^1=-Q\,\dd\mathcal A^2,\qquad
+ \beta=\mu-s-\log|K|.
+\]
+Set $\mathcal A^i_\xi=0$, $\mathcal A^i_t(t,0)=0$ and integrate in
+$\xi$ for both the seed and the perturbation. These local areal
+equations and global primitives reconstruct a vacuum metric.
+
+Fix the constants in $s,P$ by equality with the seed on the axis,
+possible by \eqref{tr:implicit}. There $\chi=\chi^0$ and
+$\chi_\xi=0$. Also
+$(r_+)_\xi=(r_+)_t+\lambda s_-$ and
+$(r_-)_\xi=-(r_-)_t-\lambda s_+$ agree with the seed along the axis.
+Thus $A=A^0$ and $A_\xi=0$ there. Since the base Christoffel symbol
+$\Gamma^\xi_{tt}$ equals $A_\xi$, the axis is a geodesic after proper
+time parametrization. The two conserved Killing momenta vanish for
+the horizontal lift. The fiber squares and their first variations then
+vanish in the base variational equation, proving the geodesic claim
+for the lift. The remaining proper time is
+\[
+ \int_t^0 e^{A^0(w)}\,\dd w
+   =\int_{\tau(t)}^\infty \HH^{-1}\,\dd\tau\le\HH(\tau(t))^{-1}
+\]
+by $(\log\HH)'\ge1$.
+
+For the estimate on the metric choose the remaining constant by
+\[
+ (Q-Q^0)(t,0)=-\int_t^0
+ \big[e^{-P}(s_tY+s_\xi W)-e^{-P^0}(s_t^0Y^0+s_\xi^0W^0)\big](w,0)
+ \,\dd w .
+\]
+The integrand is absolutely integrable by \eqref{tr:flat} and the
+coefficient bounds. The choice cancels the constant tail. Integrate
+the spatial derivatives of $s,P,Q$ from the axis. At fixed $t$ each
+intermediate point has lower coordinate at least $\alpha_*$, and
+$B_0(w)\ge B_0(t)$ on the axis tail. For the exponentials, factor
+out the seed value and apply the mean value theorem to the remaining
+bounded increment. In particular reciprocal factors in $\Sigma$ are
+handled by $e^{-r_+-r_-}$. Each difference in the reconstruction,
+including the connection integrations, contains one small factor.
+At any fixed derivative order the finitely many products of seed
+coefficients can be bounded with arbitrarily small loss in the exponent
+of \eqref{tr:flat}. The same holds for the inverse metric and the
+curvature contractions \eqref{eq:weyl}. A bound
+$C_k\delta e^{-B_0(\alpha_*)}$ therefore suffices for all these
+differences. On the cone $2t\le\alpha_*\le t$, so \eqref{tr:weight}
+gives decay faster than every power of $|t|$.
+
+At $t_0=-b$ we have smooth data up to $\xi=\pm b$.
+Extend the differences of $r_\pm,U$ to a fixed collar. To see the
+uniform bounds, write $d_n$ for an outward endpoint jet with
+$|d_n|\le C_n\delta$. In the outward coordinate $y\ge0$ use
+$\sum_n d_n y^n\psi(\lambda_n y)/n!$ with a smooth compactly supported
+$\psi$ equal to one near zero. Choose $\lambda_n$ large enough that
+all derivatives through order $n-1$ of $y^n\psi(\lambda_n y)/n!$
+are bounded by $2^{-n}/(1+C_n)$. Their norms scale as
+$\lambda_n^{q-n}$ at order $q<n$. The sum matches every jet and is
+$O_k(\delta)$ in each fixed norm. Integrate
+\[
+ \mu_\xi=s_\xi M-s_t(XZ+YW)/2
+\]
+from the prescribed anchor, then the spatial equations for the
+primitives. These are regular equations on the compact collar for
+small data. The constraint holds there since
+$C=s_+H_+-s_-H_- -2\mu_\xi$. Equation~\eqref{tr:system} supplies
+the time derivatives. This yields the smooth constrained initial
+pair on a common enlarged interval.
+
+Cauchy uniqueness on compact characteristic diamonds gives the
+constructed solution throughout the open cone independently of the
+extension. Indeed the base cone from a strict interior point towards decreasing
+$t$ lies over the initial interval down to $t_0$. Causal curves
+satisfy $|\dd\xi/\dd t|\le1$, and the positive fiber metric and bounded
+connection on that compact diamond bound the fiber speeds as well.
+No data at the tip are used. In the fixed marking the initial orbit
+Gram matrix recovers $s,P,Q$ and the quotient length gives $e^A$.
+The orbit block of the second form supplies the normal derivatives
+of that matrix. The shift acts by fiber translation, hence gives
+no derivative of the orbit block. We thus recover $s_t,P_t,Q_t$,
+then $r_\pm,U,\mu$ using $\chi=\log\Sigma-2A$. Uniqueness recovers
+the axis values for $t>t_0$, and the equations give the time jets
+at $t_0$. Consequently the values of $(Y-Y^0)_{tt}(t_j,0)/b_j$
+recover all the parameters in \eqref{tr:bumps}.
+
+\subsection{Curvature at the selected events}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:trace}]
+Write brackets for the exact difference from the seed at $(t_j,0)$.
+There $f=f'=0$, so $w$ and its first time derivative agree with the
+seed. Equations~\eqref{tr:system} give equality of all first jets.
+In particular
+\[
+ U_\xi=JU_t-(s_tJ-s_\xi I)F .
+\]
+Differentiating this identity and using \eqref{tr:direction} gives
+\[
+ [U_{tt}]=v_j\eta_j,\qquad [U_{t\xi}]=Jv_j\eta_j,\qquad
+ [U_{\xi\xi}]=v_j\eta_j .
+\]
+The coefficients of $E$ and their first derivatives agree as well.
+Hence at the crossing
+\begin{equation}\label{tr:slot}
+ \begin{aligned}
+ [\partial_\xi(EU)]&=\frac{a}{\Delta}(dI-aJ)v_j\eta_j,\\
+ [\partial_t(EU)]&=\frac{a}{\Delta}(dJ-aI)v_j\eta_j .
+ \end{aligned}
+\end{equation}
+By \eqref{eq:tidal}--\eqref{eq:weyl}, $F_c,G_c^{\rm W}$ depend
+smoothly on $U,\vartheta,EU$. All three values and the first jets
+of $U,\vartheta,\N$ coincide. Thus the differences of the two scalar
+gradients use only the ordinary differential in the $EU$ slot at
+the common point applied to \eqref{tr:slot}. This statement is exact
+for finite $\eta_j$.
+
+For the calculation set
+\[
+ \mathbf F=(F_c,G_c^{\rm W})/8
+   =(|\mathsf E|^2-|\mathsf B|^2,2\mathsf E\cdot\mathsf B),
+ \qquad
+ \mathbf K=(\mathcal K,\mathcal P)/8=\N^{-4}\mathbf F .
+\]
+In the diagonal limit \eqref{eq:diag} the changes in the diagonal
+entries of the matrices under a change $R_1$ of $EU$ are
+\[
+ -\tfrac12(R_1)_Z(0,1,-1),\qquad -\tfrac12(R_1)_Y(0,1,-1),
+\]
+respectively. These follow from the derivative terms of
+\eqref{eq:tidal}. The other entries do not contribute to the two
+contractions at a diagonal pair. With
+$\kappa_*=\mathsf E_{33}-\mathsf E_{22}$,
+$\ell_*=\mathsf B_{33}-\mathsf B_{22}$, the differential is
+\[
+ (R_1)_Z(\kappa_*,\ell_*)+(R_1)_Y(-\ell_*,\kappa_*).
+\]
+For $e=\operatorname{sgn}H_*$, evaluation at $X=0$, $W=H_*$
+gives $(\kappa_*,\ell_*)=(-27/16,e\,51/32)$.
+
+On spatially constant seed fields $(a/d)\partial_t=(1-\sigma^2)\partial_u$.
+By \eqref{eq:background}, $\dot X\to-H_*^2$, $\dot W,\dot Y,\dot Z\to0$
+and $EU=-\sigma B$ tends to zero together with its $u$ derivative.
+Indeed $B=(I+\sigma J)^{-1}F$ has bounded derivative near the limiting
+state. Also $\dot\vartheta=M\vartheta\to0$ and
+$-4\partial_u\log\N\to4+H_*^2$. Therefore, using
+\eqref{eq:diag}, the seed time column $(a/d)\N^4\partial_t\mathbf K$ tends to
+\[
+ \left.(-H_*^2\partial_X+4+H_*^2)\mathbf F\right|_{X=0,\,W=H_*}
+   =\left(\frac{134775}{8192},-e\,\frac{10071}{512}\right).
+\]
+The perturbation of this column is $O(a^2|\eta_j|)$ by
+\eqref{tr:slot}, since $d\to48/25$ and $\Delta\to(48/25)^2$.
+The seed spatial derivative is zero. For $\eta_j\ne0$, the other
+column satisfies
+\[
+ \frac da\frac{\N^4}{\eta_j}\partial_\xi\mathbf K
+ \longrightarrow -H_*(\kappa_*,\ell_*)+(-\ell_*,\kappa_*)
+  =\left(e\,\frac{15}{16},-\frac{261}{64}\right)
+\]
+by \eqref{tr:direction} and \eqref{tr:slot}. The determinant is
+$-25508115/524288$ in this one-eighth normalization. Restoring
+\eqref{eq:weyl} gives
+\begin{equation}\label{tr:wedge}
+ \frac{\N^8}{\eta_j}
+ (\dd\mathcal K\wedge\dd\mathcal P)(\partial_t,\partial_\xi)
+ \longrightarrow -\frac{25508115}{8192}.
+\end{equation}
+All errors after the division are uniform for $0<|\eta_j|\le1$,
+since the spatial change is exactly linear in the second jet.
+We can therefore start sufficiently late for the rank test to hold
+even at $t_0$.
+
+Finally consider a fixed window of the seed clock $u$ centered at
+each crossing. On the limiting orbit with only the $n$ transition,
+$d'=2n^2d$ and $(x+4)'=2n^2(x+4)$. Thus $d/(x+4)$ is constant
+and positive, and $|x|\le2$ keeps $d$ bounded away from zero. We have
+$\dd u/\dd\tau=d$ there. Each fixed finite centered window is
+covered on a bounded Hubble-time interval, and smooth ODE dependence
+gives convergence there, including the clock change. In centered
+time $w$ the limiting solution of \eqref{eq:background} is
+\[
+ X=-m\tanh(mw),\qquad W=H_*\operatorname{sech}(mw),\qquad
+ Y=Z=N=\sigma=0 .
+\]
+At the center $F_c=-441/256$ by \eqref{eq:signs}. At either end
+$1+X\to1\pm m$, $W\to0$, so \eqref{eq:diag} gives a strictly
+positive limit of $F_c$. Choose two fixed finite offsets, one on
+each side, with a strictly positive margin. Thin the crossings so
+that the corresponding windows for $j\ge1$ are disjoint and lie
+strictly above $t_0$. Their endpoint times in \eqref{tr:clock} are
+$t_j^\pm$. These choices use only the seed and precede the choice
+of the collars.
+
+At all three sample times $\Delta$ stays bounded below and the seed
+factor $(\N^0)^{-4}=\HH^4\Delta^2$ diverges. The uniform estimates for
+the reconstructed scalars give the claimed signs and divergence on
+the full cone sections. The paths in the theorem have timelike
+horizontal lifts by \eqref{tr:clock}. Only the central lift was
+required to be geodesic. This proves the theorem.
+\end{proof}

@@ -1,0 +1,52 @@
+{
+  "Common.common_returns": {
+    "project_nodes": 5567,
+    "root_count": 836,
+    "required_dependencies": [
+      "Common.interchange_fails",
+      "Common.finite_time",
+      "Common.passages_of_returns",
+      "Common.center_of_returns",
+      "Common.readings_of_returns",
+      "Transition.Passage.one_transition",
+      "Repeated.Returns.augmented",
+      "Repeated.Returns.at_events",
+      "Nonlinear.physical_alternative",
+      "Nonlinear.sharp_dense",
+      "Nonlinear.physical_captured",
+      "Nonlinear.Gate.density_of_capture",
+      "Bianchi51.typical_attractor"
+    ]
+  },
+  "Common.exact_layer": {
+    "project_nodes": 361,
+    "root_count": 94,
+    "required_dependencies": [
+      "Common.layer_of_solution",
+      "Nonlinear.Layer.Jet",
+      "Nonlinear.Joint.rates",
+      "Nonlinear.exact_solution",
+      "Nonlinear.Ehlers.SolutionAt"
+    ]
+  },
+  "Nonlinear.Layer.modulation_integral": {
+    "project_nodes": 106,
+    "root_count": 33,
+    "required_dependencies": [
+      "Nonlinear.Layer.Jet"
+    ]
+  },
+  "Nonlinear.Joint.cancellation": {
+    "project_nodes": 112,
+    "root_count": 20,
+    "required_dependencies": []
+  },
+  "Nonlinear.dense_null": {
+    "project_nodes": 3352,
+    "root_count": 54,
+    "required_dependencies": [
+      "Nonlinear.sharp_dense",
+      "Nonlinear.Gate.null_basin"
+    ]
+  }
+}

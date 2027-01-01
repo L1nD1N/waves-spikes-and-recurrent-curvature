@@ -1,0 +1,168 @@
+\subsection{Comparison of the metric measurements}
+Here is why evaluating two derivatives of the metric and moving to a
+curvature level is legitimate on the interior. Let
+$\vartheta=K e^{\beta+s}$ and set $A_D=M-2-X/2$,
+$A_E=-U\cdot JU/4-Z/2$, the $D,E$ derivatives of $\log\N$.
+Take the coframe $\omega^0=\N\dd s$, $\omega^1=(\N/c)\dd\theta$,
+and $\omega^2,\omega^3$ from the last two squares of \eqref{eq:metric},
+including their length factors. With $\omega^{ij}=\omega^i\wedge\omega^j$
+direct differentiation gives
+\begin{equation}\label{eq:cartan}
+ \begin{split}
+ \N\dd\omega^0&=-A_E\omega^{01},\qquad
+ \N\dd\omega^1=(A_D-\lambda)\omega^{01},\\
+ \N\dd\omega^2&=\tfrac12(X\omega^{02}+Z\omega^{12})
+                     +Y\omega^{03}+W\omega^{13},\\
+ \N\dd\omega^3&=-(1+X/2)\omega^{03}-\tfrac12 Z\omega^{13}
+                                      -\vartheta\omega^{01}.
+ \end{split}
+\end{equation}
+The Koszul formula gives $\N$ times the connection coefficients as
+linear combinations of the entries on the right. Consequently
+$\N^2\mathrm{Riem}$ in this frame is polynomial in
+$(U,\vartheta,DU,EU)$, since $D\vartheta=M\vartheta$,
+$E\vartheta=-(U\cdot JU)\vartheta/4$.
+Simultaneous reversal of the two plane legs preserves orientation,
+changes the sign of $\vartheta$ and fixes the other structure variables.
+Therefore all three scaled scalar contractions are even polynomials in
+$\vartheta$. Their arguments can be taken as $(U,N,DU,EU)$.
+
+For an independent way to evaluate the matrices, let $c_{ijk}$ be
+$\N$ times the spatial brackets with the output index last. Up to
+antisymmetry the only entries are
+$c_{122}=-Z/2$, $c_{132}=-W$, $c_{133}=Z/2$.
+The scaled spatial connection and positive-sign second form are
+\[
+  \Gamma_{ijk}=\tfrac12(c_{ijk}-c_{jki}+c_{kij}),\quad
+  k=\begin{pmatrix}
+  -(|U|^2+N)/4-X/2&0&-\vartheta/2\\
+   0&X/2&Y/2\\ -\vartheta/2&Y/2&-1-X/2
+  \end{pmatrix}.
+\]
+In fact $k_{11}=A_D-\lambda$, and the off-diagonal entries are the
+symmetric part of the time coefficients in \eqref{eq:cartan}. For
+a scaled coefficient $f$ of either array put
+$\partial_i^* f=\delta_{i1}(Ef-A_E f)$. The subtraction differentiates
+the inverse lapse. With repeated indices summed, Gauss and Codazzi give
+\begin{equation}\label{eq:gauss}
+ \begin{split}
+ \mathsf E_{jk}={}&\partial_i^*\Gamma_{jki}
+   -\partial_j^*\Gamma_{iki}
+   +\Gamma_{jkl}\Gamma_{ili}-\Gamma_{ikl}\Gamma_{jli}
+   -c_{ijl}\Gamma_{lki}+(\tr k)k_{jk}-(k^2)_{jk},\\
+ \mathsf B_{ij}={}&\epsilon_i{}^{ab}
+   \big(\partial_a^*k_{bj}-\Gamma_{abl} k_{lj}-\Gamma_{ajl} k_{bl}\big).
+ \end{split}
+\end{equation}
+This version needs only $(U,\vartheta,EU)$ and the momentum constraint.
+On the background $EU=-\sigma B$ and
+$(EU)_u=-\sigma(\lambda B+B_u)$, where differentiating
+$(I_4+\sigma J)B=F$ gives
+$(I_4+\sigma J)B_u=F_U B+NMU-\sigma\lambda JB$.
+
+At an observation event use one fixed gauge change making $l=0$ on
+that cut. The required variations are
+\begin{equation}\label{eq:jet}
+ \begin{split}
+ \delta U&=f,\quad \delta N=2Nb,\quad\delta\log\N=b-p/2,\\
+ \delta(DU)&=(I_4+\sigma J)^{-1}
+            \big[(\omega cJ+F_U)f+NU b\big],\\
+ \delta(EU)&=\omega c f-\sigma\,\delta(DU).
+ \end{split}
+\end{equation}
+In particular the middle line uses the full lift. Differentiating the
+moving representative instead would introduce a spurious term.
+The phase conversion is made after evaluating these derivatives.
+
+For the rest of the metric comparison take $m$ in a compact subinterval
+of $(1,2)$. Consider any two distant cuts $-L_i,L_o$ inside $[-L,L]$.
+Initialize the interior solution by \eqref{eq:cutinv} with the same
+four incoming coordinates as the reference transverse mode. For
+$0<\kappa\le1$ the input has norm at most $C\gamma e^{CL}$ by the
+scaled Bessel estimates. Equations \eqref{eq:energy} and
+\eqref{eq:cutinv} give an error $\gamma\mathcal E_L$ throughout.
+All reference and actual background jets in \eqref{eq:cartan} entering
+the scaled contractions differ by $\mathcal E_L$ after replacing
+$\vartheta^2$ by $N$ in the contractions. The same holds for
+$F_c$, $(L_j)_u$ and $\ell_u$ near the two cuts by differentiation
+of \eqref{eq:bg}. The denominators $F_c,\ell_u$ are bounded below there
+by \eqref{eq:tail}. The entries of \eqref{eq:jet} differ by
+$\gamma\mathcal E_L$ using $\kappa c\le Ce^L$.
+Hence
+\begin{equation}\label{eq:metriccomp}
+ \frac{|\A_{j,\bullet}^{\act}-\A_{j,\bullet}^*|}
+        {H_\bullet\gamma}\le C\delta e^{CL},\qquad \bullet=i,o ,
+\end{equation}
+where $H_\bullet=mS(t_\bullet)$ is the reference value. The division
+costs at most $Ce^{mL}$. This proves persistence of \eqref{eq:outlaw}
+and \eqref{eq:two} with an additional additive error $\mathcal E_L$.
+
+\subsection{Two explicit experiments}
+\begin{proof}[Proof of Theorem~\ref{th:weyl}]
+Put $m=3/2$, $z_i=z_0=1/2$. Then $\psi(z)=\cos z+z\sin z$ and
+$z\psi_z=z^2\cos z$. At entry $T\to-1$ and
+$(1+T)/S^2=1/(1-T)\to1/2$. Thus $\dot p/\gamma,p/\gamma\to0$.
+Equations \eqref{eq:tail} and \eqref{eq:psi} give
+\begin{equation}\label{eq:inputI}
+ \begin{split}
+ \frac{\A_{j,i}}{g_j(5/2)H_i\gamma}&\longrightarrow I_j(z_0),\\
+ I_j(z_0)&=(1-z_0^2/3)\cos z_0+z_0\sin z_0
+       -\tfrac13 d_j(5/2)z_0^2(\cos z_0+z_0\sin z_0).
+ \end{split}
+\end{equation}
+For $d_2(5/2)=16/77$, $d_3(5/2)=8/33$, substitution of
+$7/8\le\cos(1/2)\le337/384$ and
+$23/48\le\sin(1/2)\le1/2$ gives $1<I_j(1/2)<17/16$.
+At symmetric cuts $H_i=H_o$ and $z_o/S_o\to0$. Therefore the two
+ratios tend to
+\begin{equation}\label{eq:ratios}
+ -\frac{(37/13)^2}{11 I_2(1/2)},\qquad
+ -\frac{7(37/13)^{5/2}}{11 I_3(1/2)} .
+\end{equation}
+In fact the general factor before division by $I_j$ is
+$-b_i g_j(a_o)/(b_o g_j(a_i))$, and \eqref{eq:slopes} gives the
+values above. The asserted strict inequalities follow, including on the
+interior by \eqref{eq:metriccomp}. The sign refers to the aligned
+phase, or equivalently to the real part of the limiting complex ratio.
+
+Keep the entry and move the output to
+$t_o=\tfrac1{10}\log(1/\kappa)$. Now $H_i\gamma$ tends to the positive
+constant $2m z_0^{-m}$. By \eqref{eq:grad} and \eqref{eq:inputI} the
+incoming peak of $|\delta\Xi_2|/d_\K$ is comparable to one.
+At exit $z_o=\kappa^{11/10}$, $H_o\sim3\kappa^{3/20}$ and
+$z_o/S_o\to0$. Hence
+\begin{equation}\label{eq:gradient}
+ \kappa^{1/4}\frac{z_o\A_{2,o}}{\partial_t\ell(t_o)}
+    \longrightarrow -\frac{3b_i g_2(-1/2)}{b_o^2}
+                   =-\frac{2960}{2197}.
+\end{equation}
+The absolute value of this coefficient uses the peak across a wave.
+It is attained at a zero crossing of the contrast, where its spatial derivative has maximal absolute value.
+The symmetric cuts instead have the additional factor $e^{-2L}$ in
+the ratio of local gradients, explaining why their contrast ratios
+do not establish local growth.
+
+Finally use the exact families constructed from \eqref{eq:graph} with
+the fixed incoming mode and the same two twists. Take compact pieces of each cut containing a full phase cycle with
+margin, allowing for $\Phi$. Include short open time collars on both
+sides of both cuts. Enlarge the initial interval in $\theta$ by the
+integrals of a strict speed majorant in each direction and evolve also
+backward from the initial graph across its collar. The graph ODE and Cauchy construction apply for
+small enough $|\varpi|$ depending on this compact domain. Near each cut
+the corresponding value of $\K$ defines a nearby regular level by the
+implicit function theorem. Its displacement is $O_L(|\varpi|)$.
+The identity $\Xi_{2,0}=0$ gives on each displaced level
+\begin{equation}\label{eq:family}
+  \mathcal D_2(g_\varpi)
+   =\varpi^2\,\frac{|\delta\Xi_2|^2}{d_\K^2}+O_L(|\varpi|^3),
+\end{equation}
+where the coefficient is evaluated on the original slice. The
+first-order displacement makes no contribution to that coefficient.
+Here the implicit constant can depend on the return as well as the
+chosen pieces. The expansion holds uniformly on each compact piece by smooth dependence
+through four metric derivatives. For each window decrease the amplitude
+bound so the remainder on each piece is at most half the corresponding
+leading peak. Taking suprema yields both comparisons with constants
+independent of the window, as claimed.
+\end{proof}
+

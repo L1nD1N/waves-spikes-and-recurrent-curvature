@@ -1,0 +1,14 @@
+{
+  "python": "3.10.0",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "reportlab": "4.5.1"
+  },
+  "transport": {
+    "seconds": 3.375,
+    "exit": 0,
+    "source_sha256": "661b2d3c5136715c9953d23b3e765f782aa10234b2df50da5c84221bb9a1c750",
+    "log_sha256": "61a270db581aa4632537b5991c2b1d47d246c3e2674091f57195f178da25b87e"
+  }
+}

@@ -1,0 +1,113 @@
+\subsection{Separation on the outgoing tail}
+For this calculation take $m$ in a compact subinterval of $(1,2)$.
+This avoids the flat outgoing limit at $m=2$ and the vanishing slopes at
+$m=1$. Put
+\[
+ a_i=1+m,\quad a_o=1-m,\quad b_i=3+a_i^2,\quad b_o=3+a_o^2,\quad
+ F_0(a)=\tfrac14(a-1)^2(a+1)^2(a^2+3).
+\]
+At either end denote the limiting speed by $a_*$ and put $b_*=3+a_*^2$.
+The two pairs of magnetic coefficients are
+\begin{equation}\label{eq:slopes}
+ \begin{aligned}
+ g_2(a)&=\frac{2a(a+3)}{(a-1)(a^2+3)},&
+ d_2(a)&=\frac{4}{(a+1)(a+3)},\\
+ g_3(a)&=\frac{-3a(a-1)^3(a+1)^2(a+3)}{64F_0(a)^{3/2}},&
+ d_3(a)&=\frac{2}{(a-1)(a+3)}.
+ \end{aligned}
+\end{equation}
+
+To check them, $F_0=F_c(a,0)$ and
+\[
+ E^0=E_c(a,0)=
+ \big((a^2-1)/4,-(a-1)(a+1)^2/8,(a-1)^2(a+1)/8\big).
+\]
+Let $B^h=\partial_H B_c(a,0)$ and $B^x=-v_0/2$.
+The two entries $(g_j,g_jd_j)$ are obtained by evaluating on
+$(B^h,B^x)$ the linear functionals
+$16 E^0\cdot(\,\cdot\,)/F_0$ and
+$3(E^0)^2\cdot(\,\cdot\,)/F_0^{3/2}$ respectively, with componentwise
+square. Multiplication gives \eqref{eq:slopes}.
+Parity in $H$ and $a-a_*=O(S^2)$ imply
+\begin{align}
+ F_c&=F_0(a_*)+O(S^2),\qquad \dot\ell=b_*+O(S^2),\qquad
+ \dot L_j/H=-mT g_j(a_*)+O(S^2),\notag\\
+ \delta L_j&=g_j(a_*)\big(H_1+d_j(a_*)z\rho\big)
+       +O\big(S^2(|H_1|+|z\rho|)+H(|\dot p|+z^2|p|)\big),\label{eq:tail}\\
+ \delta F_c&=O\big(H(|H_1|+|z\rho|)+|\dot p|+z^2|p|\big).\notag
+\end{align}
+For example, the magnetic derivative of the cubic trace is even in $H$,
+while the electric derivative is odd. Also
+$\dot\ell=3+a^2+H^2+\dot F_c/F_c$. Hence both clock conditions hold on
+the distant tails.
+
+Write $\gamma=\kappa^{-m}$, $r=z/S$ at the outgoing cut and
+\[
+ c_2=\frac{m+2}{(m-1)(2-m)(4-m)},\qquad
+ d_m=\left(\frac{2-m}{m}\right)^2,\qquad c_3=d_m c_2 .
+\]
+Here $c_2,c_3$ are constants unrelated to the areal speed $c$.
+We claim that as the output time goes to infinity and $\kappa\to0$,
+\begin{equation}\label{eq:outlaw}
+  \frac{\A_{j,o}^*}{g_j(a_o)H_o\gamma}
+  =-\frac{b_i}{b_o}+c_j r^2+O_I(S_o^2+\kappa^{2m}),\qquad j=2,3 .
+\end{equation}
+The error is additive even for unbounded $r$.
+Indeed write $V=z^{-m}\psi(z)=\gamma e^{mt}\psi(z)$. The defining
+series for $J_{\pm m}$ and
+$Y_m=(\cos(\pi m)J_m-J_{-m})/\sin(\pi m)$ give, uniformly on this
+compact range,
+\[
+ \psi=1+\frac{z^2}{4(m-1)}+O_I(z^{2m}),\qquad
+ z\psi_z=\frac{z^2}{2(m-1)}+O_I(z^{2m}).
+\]
+Using $S e^{mt}=1+T$ gives the exact identities
+\begin{equation}\label{eq:psi}
+ \begin{split}
+ \frac p\gamma&=-(1+T)\psi,\qquad
+ \frac{\dot p}\gamma=-m S^2\psi+(1+T)z\psi_z,\\
+ \frac{H_1}{H\gamma}
+  &=T\left(-\psi+\frac{(1+T)z\psi_z}{mS^2}\right),\qquad
+ \frac{z\rho}{H\gamma}=\frac{T(1+T)z^2\psi}{mS^2}.
+ \end{split}
+\end{equation}
+At exit, $z^{2m}/S^2\le\kappa^{2m}$, $z^4/S^2\le\kappa^4$ and
+$2z^2\le S^2+z^4/S^2$. Thus the second line gives
+$-1+r^2/[m(m-1)]$ and $2r^2/m$ respectively, with additive errors
+$O_I(S^2+\kappa^{2m})$. We also have
+$\delta F_c/\gamma=O_I(S^2+z^2)$ and $\delta\ell/\gamma=-4+O_I(S^2+z^2)$.
+The clock correction in \eqref{eq:A}, divided by $H\gamma g_j(a_o)$,
+therefore contributes $-4m/b_o$ to the constant. Combining it with
+$-1$ gives $-b_i/b_o$. The coefficient of $r^2$ is
+$1/[m(m-1)]+2d_j(a_o)/m=c_j$. This proves \eqref{eq:outlaw}.
+
+There is a direct free comparison for the quadratic-in-$r$ term. Use
+only the outgoing free transverse column with the same seed $V$ in
+\eqref{eq:free}. Then $zw^{\fr}=mV-\dot V$,
+$\rho^{\fr}=zV$. Equations \eqref{eq:pure} and \eqref{eq:psi} give
+\[
+ \frac{H_1-zw^{\fr}}{H\gamma}=-T\psi-\frac{z\psi_z}{m},\qquad
+ \frac{z(\rho-\rho^{\fr})}{H\gamma}=-\frac{z^2\psi}{m}.
+\]
+The free metric has $L_j=0$ and its first response equals
+$g_j(a_o)(zw^{\fr}+d_j(a_o)z\rho^{\fr})$.
+Thus it supplies precisely the term $c_j r^2$ to the stated order.
+This comparison specifies the free column, independently of any
+interpretation of an unscaled coefficient norm.
+
+In particular put $D_j=\A_{j,o}^*/g_j(a_o)$. Two measurements on the
+same level give
+\begin{equation}\label{eq:two}
+ \begin{split}
+ \frac{D_3-d_mD_2}{(1-d_m)H_o\gamma}
+    &=-b_i/b_o+O_I(S_o^2+\kappa^{2m}),\\
+ \frac{D_2-D_3}{(1-d_m)H_o\gamma}
+    &=c_2 r^2+O_I(S_o^2+\kappa^{2m}).
+ \end{split}
+\end{equation}
+The determinant stays away from zero. The normalized response $D_2/(H_o\gamma)$ changes
+leading sign at $r^2=b_i/(b_o c_2)$. There $D_3/(H_o\gamma)$
+has limit $-(1-d_m)b_i/b_o\ne0$. Taking $t_o\to\infty$ and
+$\kappa=r e^{t_o}S_o$ realizes each prescribed $r>0$.
+This is a cancellation of a leading projection. It does not assert an
+exact zero of a complex amplitude for a finite interior return.

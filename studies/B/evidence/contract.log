@@ -1,0 +1,136 @@
+structure Repeated.Returns (x : Data) (T : ℕ → ℝ) (q : State) : Prop
+number of parameters: 3
+fields:
+  Repeated.Returns.positive : x ∈ positiveData
+  Repeated.Returns.ordered : StrictMono T
+  Repeated.Returns.late : Tendsto T atTop atTop
+  Repeated.Returns.cut : ∀ (j : ℕ), orbit x (T j) 0 = -1
+  Repeated.Returns.transverse : ∀ (j : ℕ), 0 < field (orbit x (T j)) 0
+  Repeated.Returns.index : ∀ (j : ℕ), ↑j ≤ Bianchi32.Sclock x (T j)
+  Repeated.Returns.growth : ∃ c, 0 < c ∧ ∀ (j : ℕ), c * T j ≤ Real.exp (Bianchi32.Sclock x (T j))
+  Repeated.Returns.center : q = visitCenter ∨ q = Bianchi51.flip visitCenter
+  Repeated.Returns.approach : Tendsto (fun j => orbit x (T j)) atTop (nhds q)
+constructor:
+  Repeated.Returns.mk {x : Data} {T : ℕ → ℝ} {q : State} (positive : x ∈ positiveData) (ordered : StrictMono T)
+    (late : Tendsto T atTop atTop) (cut : ∀ (j : ℕ), orbit x (T j) 0 = -1)
+    (transverse : ∀ (j : ℕ), 0 < field (orbit x (T j)) 0) (index : ∀ (j : ℕ), ↑j ≤ Bianchi32.Sclock x (T j))
+    (growth : ∃ c, 0 < c ∧ ∀ (j : ℕ), c * T j ≤ Real.exp (Bianchi32.Sclock x (T j)))
+    (center : q = visitCenter ∨ q = Bianchi51.flip visitCenter)
+    (approach : Tendsto (fun j => orbit x (T j)) atTop (nhds q)) : Returns x T q
+structure Repeated.Physical (x : Data) (k s : ℝ) (v : Wave) (m : ℝ → Mode ℂ) : Prop
+number of parameters: 5
+fields:
+  Repeated.Physical.initial : m s = (state x s).lift (freq k) v
+  Repeated.Physical.mode : ∀ (t : ℝ), HasDerivAt m (Repeated.speed x t • (state x t).rhs (freq k) (m t)) t
+  Repeated.Physical.momentum : ∀ (t : ℝ), (state x t).lin (freq k) (m t) = 0
+  Repeated.Physical.projected : ∀ (t : ℝ), (state x t).f (freq k) (m t) = raw x k s v t
+  Repeated.Physical.spatial : ∀ (t : ℝ),
+      (state x t).pError (freq k) (m t) (firstShape x k m t) = 0 ∧
+        (state x t).qError (freq k) (m t) (firstShape x k m t) (secondShape x k m t) = 0
+  Repeated.Physical.first : ∀ (t : ℝ), HasDerivAt (firstShape x k m) (Repeated.speed x t * Base.pRate (m t)) t
+  Repeated.Physical.second : ∀ (t : ℝ),
+      HasDerivAt (secondShape x k m)
+        (Repeated.speed x t * (state x t).qRate (m t) (firstShape x k m t) (secondShape x k m t)) t
+constructor:
+  Repeated.Physical.mk {x : Data} {k s : ℝ} {v : Wave} {m : ℝ → Mode ℂ} (initial : m s = (state x s).lift (freq k) v)
+    (mode : ∀ (t : ℝ), HasDerivAt m (Repeated.speed x t • (state x t).rhs (freq k) (m t)) t)
+    (momentum : ∀ (t : ℝ), (state x t).lin (freq k) (m t) = 0)
+    (projected : ∀ (t : ℝ), (state x t).f (freq k) (m t) = raw x k s v t)
+    (spatial :
+      ∀ (t : ℝ),
+        (state x t).pError (freq k) (m t) (firstShape x k m t) = 0 ∧
+          (state x t).qError (freq k) (m t) (firstShape x k m t) (secondShape x k m t) = 0)
+    (first : ∀ (t : ℝ), HasDerivAt (firstShape x k m) (Repeated.speed x t * Base.pRate (m t)) t)
+    (second :
+      ∀ (t : ℝ),
+        HasDerivAt (secondShape x k m)
+          (Repeated.speed x t * (state x t).qRate (m t) (firstShape x k m t) (secondShape x k m t)) t) :
+    Physical x k s v m
+def Repeated.Signals : Data → ℝ → (ℕ → ℝ) → (ℝ → Mode ℂ) → Prop :=
+fun x k T m =>
+  (∀ (y : ℕ → ℂ) (u : ℕ → ℝ), Grows T fun j => ‖decoded x k m (T j) (y j) (u j)‖) ∧
+    Grows T fun j => ‖pairReadout (state x (T j)) (freq k) (m (T j))‖
+def Repeated.Grows : (ℕ → ℝ) → (ℕ → ℝ) → Prop :=
+fun T y =>
+  Tendsto y atTop atTop ∧ ∃ c, 0 < c ∧ ∀ (p : ℝ), 1 / 8 < p → ∀ᶠ (j : ℕ) in atTop, c * T j ^ 2 ≤ ↑j ^ (4 * p) * y j ^ 4
+def Repeated.PointGrows : (ℕ → ℝ) → (ℕ → ℝ) → Prop :=
+fun T y =>
+  Tendsto y atTop atTop ∧ ∃ c, 0 < c ∧ ∀ (p : ℝ), 1 / 4 < p → ∀ᶠ (j : ℕ) in atTop, c * T j ^ 2 ≤ ↑j ^ (4 * p) * y j ^ 4
+def Repeated.realPair : Data → ℝ → (ℝ → Mode ℂ) → ℝ → ℝ → RWave :=
+fun x k m t u i => realSignal k (pairReadout (state x t) (freq k) (m t) i) u
+Repeated.pointwise_instability :
+  ∀ᵐ (x : BianchiAttractor.Vec),
+    x ∈ luData →
+      IntegrableOn (fun t => orbit x t 5) (Ici 0) volume ∧
+        ∃ T q,
+          Returns x T q ∧
+            (∀ᶠ (j : ℕ) in atTop, Good (orbit x (T j)) ∧ (bg (orbit x (T j))).U 3 ≠ 0) ∧
+              ∀ (k : ℝ),
+                k ≠ 0 →
+                  ∀ (s : ℝ) (u : ℕ → ℝ),
+                    ∀ᵐ (v : Wave),
+                      ∃ m,
+                        Physical x k s v m ∧
+                          Signals x k T m ∧
+                            (Grows T fun j => ‖(state x (T j)).augment (freq k) (m (T j))‖) ∧
+                              PointGrows T fun j => ‖realPair x k m (T j) (u j)‖
+def Repeated.Good : State → Prop :=
+fun z => Repeated.rate (bg z) ≠ 0 ∧ pivot z ≠ 0
+def Repeated.pairReadout : Base ℂ → ℂ → Mode ℂ → Wave :=
+fun a w m =>
+  have p := a.pRead w m;
+  have q := a.qRead w m p;
+  ![p, m.1 0, m.1 3, m.2.1] + (a.e * q / a.U 3) • ![a.U 0 + 4, a.B 0, a.B 3, a.M]
+def Repeated.fixedReadout : Base ℂ → ℂ → Mode ℂ → ℂ → Wave :=
+fun a w m x =>
+  have T := clockShift a w m;
+  ![m.1 0 - a.B 0 * T, m.1 3 - a.B 3 * T, m.2.1 - a.M * T, fixedTilt a w m x]
+def Repeated.decoded : Data → ℝ → (ℝ → Mode ℂ) → ℝ → ℂ → ℝ → Wave :=
+fun x k m t y u i => jetDecode k u (intrinsicSignals (state x t) k (m t) y i)
+Repeated.repeated_instability :
+  ∀ᵐ (x : BianchiAttractor.Vec),
+    x ∈ luData →
+      IntegrableOn (fun t => orbit x t 5) (Ici 0) volume ∧
+        ∃ T q,
+          Returns x T q ∧
+            (∀ᶠ (j : ℕ) in atTop, Good (orbit x (T j)) ∧ (bg (orbit x (T j))).U 3 ≠ 0) ∧
+              ∀ (k : ℝ),
+                k ≠ 0 →
+                  ∀ (s : ℝ),
+                    ∀ᵐ (v : Wave),
+                      ∃ m,
+                        Physical x k s v m ∧
+                          Signals x k T m ∧ Grows T fun j => ‖(state x (T j)).augment (freq k) (m (T j))‖
+Repeated.Returns.one_channel {x : Data} {k : ℝ} {T : ℕ → ℝ} {q : State} (r : Returns x T q) (hk : k ≠ 0) (s : ℝ) :
+  ∃ φ,
+    StrictMono φ ∧
+      ∃ i L,
+        L ≠ 0 ∧
+          ∀ (v : Wave),
+            L v ≠ 0 →
+              ∃ m,
+                Physical x k s v m ∧
+                  have y := fun n => ‖pairReadout (state x (T (φ n))) (freq k) (m (T (φ n))) i‖;
+                  Tendsto y atTop atTop ∧ ∃ c, 0 < c ∧ ∀ᶠ (n : ℕ) in atTop, c * T (φ n) ^ 2 ≤ y n ^ 4
+Repeated.horizon_decay :
+  ∀ᵐ (x : BianchiAttractor.Vec),
+    x ∈ positiveData → ∀ᶠ (t : ℝ) in atTop, orbit x t 5 ≤ Real.exp (-(√t / 128)) ∧ orbit x t 5 ≤ t ^ (-2)
+Repeated.two_passages {x : Data} {k : ℝ} (hx : x ∈ positiveData) (hk : k ≠ 0) {u : ℝ} (hu : Good (orbit x u))
+  (hw : (bg (orbit x u)).U 3 ≠ 0) (s t : ℝ) :
+  transfer x k u t * transfer x k s u = transfer x k s t ∧
+    relTransfer x k u t * relTransfer x k s u = relTransfer x k s t
+Repeated.finite_passages {x : Data} {k : ℝ} (hx : x ∈ positiveData) (hk : k ≠ 0) (t : ℕ → ℝ) (n : ℕ) :
+  (List.map (fun i => travel x k (t i) (t (i + 1))) (List.range n).reverse).prod = travel x k (t 0) (t n) ∧
+    Matrix.det (travel x k (t 0) (t n)) = weightAt x k (t n) / weightAt x k (t 0)
+Repeated.partition_chi {x : Data} {k : ℝ} (hx : x ∈ positiveData) (hk : k ≠ 0) (t : ℕ → ℝ)
+  (hg : ∀ (j : ℕ), Good (orbit x (t j))) (n : ℕ) :
+  orderedProduct (transfer x k) t n = transfer x k (t 0) (t n) ∧
+    Matrix.det (orderedProduct (transfer x k) t n) =
+      ↑(Real.exp (2 * (Bianchi32.Sclock x (t n) - Bianchi32.Sclock x (t 0)))) *
+        (boundary (orbit x (t n)) / boundary (orbit x (t 0)))
+Repeated.partition_pair {x : Data} {k : ℝ} (hx : x ∈ positiveData) (hk : k ≠ 0) (t : ℕ → ℝ)
+  (hg : ∀ (j : ℕ), (bg (orbit x (t j))).U 3 ≠ 0) (n : ℕ) :
+  orderedProduct (relTransfer x k) t n = relTransfer x k (t 0) (t n) ∧
+    Matrix.det (orderedProduct (relTransfer x k) t n) =
+      ↑(Real.exp (2 * (Bianchi32.Sclock x (t n) - Bianchi32.Sclock x (t 0)))) *
+        (relBoundary (orbit x (t n)) / relBoundary (orbit x (t 0)))

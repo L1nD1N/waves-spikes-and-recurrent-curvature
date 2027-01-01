@@ -1,0 +1,99 @@
+{
+  "scope": "Separate source extractions on one host. Shared pinned external packages. No project build products shared.",
+  "builds": [
+    {
+      "start_utc": "2026-12-31T22:56:56.826819+00:00",
+      "threads": 4,
+      "project_build_initially_absent": true,
+      "command": "lake --no-ansi build Repeated",
+      "exit": 0,
+      "end_utc": "2026-12-31T23:05:18.819883+00:00"
+    },
+    {
+      "start_utc": "2026-12-31T23:10:14.835471+00:00",
+      "threads": 4,
+      "project_build_initially_absent": true,
+      "command": "lake --no-ansi build Repeated",
+      "exit": 0,
+      "end_utc": "2026-12-31T23:18:21.419987+00:00"
+    }
+  ],
+  "formal_inputs_identical": 311,
+  "drivers_identical": [
+    "build",
+    "modules",
+    "roots",
+    "verify",
+    "paths",
+    "checks"
+  ],
+  "named_theorems_identical": 145,
+  "external_export": {
+    "bytes": 439189851,
+    "sha256": "2592a0e6e6fb67d7843f3a9c46625d95dc87a766c0d159974ec2d4a2162d969a",
+    "entry_points": 13,
+    "theorem_records_verified": 145
+  },
+  "evidence_identical": {
+    "pins.json": "7f853bad270e42318f48d572f90a4c9d184770fb7560fbfa63fb41c73eb93ee9",
+    "version.log": "e4cf4bdb1b3f0e23893e26fe7858c82292ade6b9466e70a80dd4e994436d1407",
+    "contract.log": "cb6bb2603744fa147171735989f873d40d0b17e82694a6ceb4c990de101f9749",
+    "axioms.log": "6d2478896bd15ac14cad9d60fb4e5d178b439cdcba387967a9639eac31f3a3de",
+    "replay.log": "808ffff29add2c21b977119903d8afc4a6463daf916d2628b4b1709484905c8e",
+    "modules.dot": "8bcf45d15d5a34da8e62bccdc89cd4749bf5bd933103702533ec01b7a73994d4",
+    "direct-uses.tsv": "855678ec45d96c12e86b52d65a06aad0abdbf9990cb401652665511331ca33ba",
+    "entry-points.tsv": "a7c1a8cdd6f2bc41374351178a7d5a61b9731d777f41d566adfcfa656d236268",
+    "proof-paths.tsv": "c9ea7514621acdb5f650abd910664a731024f55dc2f9e7361f7c123475c45f36",
+    "reachability.json": "414637529822bd21bebc5e45f4ade31c42e8e05f698b0926b580624a2c16c799",
+    "nanoda.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transport.json": "61a270db581aa4632537b5991c2b1d47d246c3e2674091f57195f178da25b87e"
+  },
+  "repeat_verification": {
+    "dependency_pins_verified": true,
+    "version": {
+      "exit": 0,
+      "seconds": 0.093,
+      "sha256": "e4cf4bdb1b3f0e23893e26fe7858c82292ade6b9466e70a80dd4e994436d1407"
+    },
+    "contract": {
+      "exit": 0,
+      "seconds": 4.938,
+      "sha256": "cb6bb2603744fa147171735989f873d40d0b17e82694a6ceb4c990de101f9749"
+    },
+    "axioms": {
+      "exit": 0,
+      "seconds": 4.921,
+      "sha256": "6d2478896bd15ac14cad9d60fb4e5d178b439cdcba387967a9639eac31f3a3de"
+    },
+    "replay": {
+      "exit": 0,
+      "seconds": 65.313,
+      "sha256": "808ffff29add2c21b977119903d8afc4a6463daf916d2628b4b1709484905c8e"
+    },
+    "export": {
+      "bytes": 439189851,
+      "sha256": "2592a0e6e6fb67d7843f3a9c46625d95dc87a766c0d159974ec2d4a2162d969a",
+      "entry_points": 13,
+      "theorem_records_verified": 145
+    },
+    "nanoda": {
+      "exit": 0,
+      "seconds": 48.469,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "repeat_experiments": {
+    "python": "3.10.0",
+    "dependencies": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "reportlab": "4.5.1"
+    },
+    "transport": {
+      "seconds": 3.375,
+      "exit": 0,
+      "source_sha256": "661b2d3c5136715c9953d23b3e765f782aa10234b2df50da5c84221bb9a1c750",
+      "log_sha256": "61a270db581aa4632537b5991c2b1d47d246c3e2674091f57195f178da25b87e"
+    }
+  }
+}

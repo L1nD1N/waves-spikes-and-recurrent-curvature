@@ -1,0 +1,530 @@
+\section{Dense capture by a single Kasner point}\label{cap:section}
+
+Let $\Phi_\tau$ be the flow of \eqref{eq:flow} on
+\eqref{eq:constraints}. Write $\mathcal M$ for the part with $a,r>0$.
+We use its ratio chart $(z_H/a,b_H/a,n/a,r/a)$ and Lebesgue measure
+in that chart. The two positive components stay positive at every
+finite time by their scalar evolution equations. In particular all
+the changes of variables below are made along complete orbits.
+
+\begin{theorem}[Dense Kasner capture]\label{thm:capture}
+For the state ordering $(x,z_H,r,b_H,n,a)$ put
+\[
+ q_*=(0,\sqrt3,0,0,0,0).
+\]
+Every nonempty open subset of $\mathcal M$ contains a datum $d$ such
+that $\Phi_\tau d\to q_*$ as $\tau\to+\infty$. The set of all such
+data has measure zero.
+\end{theorem}
+
+The point $q_*$ is $K^\#_-$ in \cite[eq.~(30)]{lu}.
+Its role on the hypersurface orthogonal subset $x=b_H=n=0$
+is described in \cite[\S2.7]{lu}. We need access to it from
+arbitrary open sets in the four-dimensional interior.
+The relevant incoming curvature direction has $x=-8/5$. Precisely
+there, the outgoing first shear component of the ideal reflection
+vanishes, violating a hypothesis of the passage estimate
+\cite[Lemma~7]{mixed}. We first give an exact argument for this last
+part of the orbit. We then construct incoming families using only
+regular reflections up to an interior point of the last straight leg.
+
+\subsection{An escape coordinate for the exact equations}
+
+Use the following local variables, with primes denoting
+$\dd/\dd\tau$,
+\[
+ A=a^2+b_H^2,\qquad H=\frac{b_H}{\sqrt A},\qquad
+ E=\frac{a^2}{A},\qquad S=\frac{n\sqrt A}{a},\qquad
+ \zeta=z_H+\frac{x}{2}.
+\]
+In particular $E>0$. The constraints give
+\begin{equation}\label{cap:sphere}
+ H^2+E=1,\quad x=-2SH,\quad
+ \frac{\zeta^2}{3}+S^2+A+r^2=1,\quad
+ \rho=n^2+a^2=(S^2+A)E.
+\end{equation}
+For the sphere identity use $S^2=n^2+x^2/4$.
+Differentiating $A$ and using $a x=-2b_Hn$ gives
+$A'/(2A)=2\rho+2x+z_H-2E$. Hence \eqref{eq:flow} gives
+\begin{equation}\label{cap:evolution}
+ \begin{aligned}
+ H'&=2E(H-2S), & S'&=2(\rho-E)S+3AH,\\
+ \zeta'&=2\rho\zeta+6r^2-3A, &
+ \frac{r'}r&=2\rho-2\zeta,\\
+ \frac{A'}{2A}&=-3SH+\zeta+2\rho-2E .
+ \end{aligned}
+\end{equation}
+For example, the $n$ term in $H'$ uses $na/\sqrt A=ES$.
+These equations do not divide by $b_H$ or $n$. Whenever we set
+$A=0$ we use the continuous polynomial extension of the transformed
+system, with the last row multiplied by $2A$. The defining quotients
+for $H,E,S$ are used only for $A>0$.
+
+The polynomial $\Psi=(4+H^2)S-4H$ satisfies
+\[
+ \Psi'=(4+H^2)S'+(2HS-4)H'
+      =2E(1+S^2)\Psi+(4+H^2)A(2ES+3H).
+\]
+In the limiting equations with $A=r=0$, the branch $\Psi=0$,
+$\zeta>0$ therefore has
+\[
+ S=\frac{4H}{4+H^2},\qquad
+ \frac{\zeta}{\sqrt3}=\frac{4-H^2}{4+H^2}.
+\]
+For $0<|H|<1$ on this branch the first equation of
+\eqref{cap:evolution} gives $H'/H=2E(H^2-4)/(4+H^2)$.
+Thus $|H|$ decreases from $1$ to $0$.
+The incoming end has $SH=4/5$ and $\zeta/\sqrt3=3/5$.
+For the full equations and $H\ne0$, put
+\[
+ J=\frac SH,\qquad F=\frac{\Psi}{H}=(4+H^2)J-4.
+\]
+Both are unchanged by simultaneous reversal of $b_H,n$.
+The equation for the signed displacement $F$ is
+\begin{equation}\label{cap:escape}
+ F'=2E(S^2+2J)F+(4+H^2)A(2EJ+3).
+\end{equation}
+
+Fix $0<\delta\le1/5$. Let $\mathcal D_\delta$ be the open subset
+of $\mathcal M$ specified by
+\begin{equation}\label{cap:ready}
+ H\ne0,\qquad A+r^2<\frac1{100},\qquad
+ \zeta>\frac9{10}+10A,\qquad 100A<\delta E .
+\end{equation}
+The band consists of points of $\mathcal D_\delta$ with $|F|\le\delta$.
+
+\begin{lemma}\label{cap:shoot}
+Suppose a continuous family of points of $\mathcal D_\delta$ on
+a connected parameter interval takes a value with $F\ge\delta$
+and a value with $F\le-\delta$. Some member stays in the band
+for all $\tau\ge0$ and converges to $q_*$.
+\end{lemma}
+
+\begin{proof}
+Throughout the band $3/4\le J\le21/20$, by the formula for $F$.
+It follows that
+\[
+ -11/5\le H'/H=2E(1-2J)\le-E,\qquad E'\ge0.
+\]
+Since $H^2E\le1/4$, we have
+$\rho\le(21/20)^2/4+1/100<29/100$, whence $r'/r<-1$.
+To control $A$ use $\zeta-\zeta^2/3\le3/4$ and \eqref{cap:sphere}.
+Writing $y=H^2$, we obtain
+\begin{align*}
+ \frac{A'}{2A}
+ &= -3Jy+\zeta+2(1-y)(J^2y+A-1)\\
+ &\le -\frac14+(2-3J+J^2)y-2J^2y^2+A\\
+ &\le -\frac14+\frac{5}{16}y-\frac98y^2+\frac1{100}
+ <-\frac16 .
+\end{align*}
+Indeed $\zeta+J^2y+A\le7/4$ and the last quadratic attains
+its maximum at $y=5/36$. Thus
+$(\zeta-10A)'\ge A/3>0$.
+All the strict inequalities in \eqref{cap:ready} persist up to
+any finite endpoint of an interval spent in the band, including
+$H\ne0$ by the lower bound on $H'/H$.
+
+Both faces point strictly outwards. Equation \eqref{cap:escape}
+gives $F'>0$ at $F=\delta$. At $F=-\delta$ the upper bound is
+\[
+ F'\le-3\delta E+26A<0
+\]
+by \eqref{cap:ready} and the bounds on $J$.
+
+For $\sigma=\pm1$ consider the set of parameters for which some
+$t\ge0$ satisfies
+\[
+ \sigma F(t)>\delta,\qquad
+ \Phi_s d\in\mathcal D_\delta,\quad \sigma F(s)>-\delta
+ \quad(0\le s\le t),
+\]
+where $d$ is the corresponding initial state. Each set is open
+in the parameter interval by joint continuity on the compact
+time interval of a witness. They are disjoint by comparing the
+two witness times. Both are nonempty by the hypotheses, using
+the strict derivatives for equality at time zero. Connectedness
+leaves a parameter outside both sets.
+
+This orbit starts with $|F|<\delta$. If it first leaves the open
+part of the band at finite time, \eqref{cap:ready} still holds
+there by the preceding estimates. The face derivative then
+provides a strict exit witness a little later, a contradiction.
+On the resulting infinite interval,
+\[
+ H(\tau)^2\le H(0)^2e^{-2E(0)\tau},\qquad
+ A(\tau)\le A(0)e^{-\tau/3},\qquad r(\tau)\le r(0)e^{-\tau}.
+\]
+The bound on $J$ gives $S\to0$, hence $x\to0$ and $n^2=S^2E\to0$.
+By \eqref{cap:sphere} and $\zeta>0$ we have $\zeta\to\sqrt3$.
+This proves the assertion.
+\end{proof}
+
+\subsection{The two finite-time inputs}
+
+In this section $m,u,v$ are logarithmic wall coordinates,
+\[
+ W=(m,u,v)=\left(-\log r,-\tfrac12\log A,-\tfrac12\log E\right).
+\]
+The open chamber is $\mathcal C=\{m,u,v>0\}$ in these coordinates.
+Define a linear height and a shear projection by
+\[
+ h(W)=\frac{m+2u}{3}+\frac v2,\qquad
+ \Pi(W)=\left(-\frac{m+2u}{3},\frac{2m+u}{3}\right).
+\]
+A direction $P$ has $h(P)=1$ and
+$\Pi(P)=(X_1,X_3)$ with $X_1^2+X_1X_3+X_3^2=3$.
+A real boundary coordinate $p$ parametrizes these directions by
+\begin{equation}\label{cap:spin}
+ \begin{aligned}
+ V(\alpha,\beta)&=(\alpha^2-\beta^2,\ \beta^2+2\alpha\beta,\
+                              -2\alpha\beta),\\
+ V(p)&=V(p,1),\qquad h(V(p))=(p^2+p+1)/3,\qquad
+ P(p)=V(p)/h(V(p)).
+ \end{aligned}
+\end{equation}
+The remaining point corresponds to $V(1,0)$. Equivalently these
+are the rank-one rays under the linear identification
+\[
+ \mathcal B(m,u,v)=
+ \begin{pmatrix}m+u+v&-v/2\\-v/2&u+v\end{pmatrix},
+ \qquad
+ \mathcal B(V(\alpha,\beta))=
+ \binom{\alpha}{\beta}(\alpha,\beta).
+\]
+This gives a smooth projective coordinate on the direction circle.
+
+Ideal motion has velocity $P$ until a wall is reached. The reflections
+in order $m,u,v$ are
+\[
+ \begin{aligned}
+ R_m(m,u,v)&=(-m,u+m,v),\\
+ R_u(m,u,v)&=(m+u,-u,v+2u),\\
+ R_v(m,u,v)&=(m,u+2v,-v).
+ \end{aligned}
+\]
+The new velocity is $R_iP/h(R_iP)$. A direction is regular if
+all its wall coordinates and $X_1$ are nonzero. A regular finite
+path has regular directions on all legs, positive flight times
+and only simple intermediate hits. At a simple hit the incident
+normal velocity is negative and the two other wall coordinates
+are positive. The height increases at unit speed along the path.
+
+We use the following results for the same signed constrained
+flow. At scale $T_j\to\infty$ convergence of states to $(Y,P)$
+means $W/T_j\to Y$ and $(x,z_H)\to\Pi(P)$.
+
+\begin{enumerate}
+\item
+By \cite[Proposition~9]{mixed}, for every nonempty open
+$\mathcal O\subseteq\mathcal M$ and any countable excluded set of
+backward directions, there exist scales $T_j\to\infty$, constants
+$0<\lambda_0<h_0$, a backward endpoint $q_0$ outside the
+exclusions and a nondegenerate interval of forward endpoints $p$
+with continuous families of exact states converging uniformly to
+\begin{equation}\label{cap:pencil}
+ (Y(p),P(p)),\qquad
+ Y(p)=\lambda_0 P(q_0)+(h_0-\lambda_0)P(p)\in\mathcal C .
+\end{equation}
+Every family member is reached from $\mathcal O$ at a positive
+time, with these times tending uniformly to infinity.
+We use a bounded closed subinterval of the real chart. The
+angle in that proposition has cosine and sine proportional to
+$(\zeta/\sqrt3,S\operatorname{sign}H)$. On compact interior
+subintervals $A,r^2,E\to0$ uniformly, so \eqref{cap:sphere}
+converts this angle limit to the asserted shear limit.
+The change from $\log(r/a)$ in the data chart of \cite{mixed}
+to $r/a>0$ preserves openness.
+
+\item
+For a fixed regular finite path from $(Y,P)$ to $(Y',P')$
+with $Y,Y'\in\mathcal C$, take any sequence of exact states
+converging to $(Y,P)$ at scale $T_j$. After elapsed time
+$[h(Y')-h(Y)]T_j$ the states converge to $(Y',P')$ at the same
+scale. This is the finite comparison of \cite[\S4, Lemma~7 and
+the free flights in Proposition~8]{mixed}, stated in this form
+in \cite[\S6.1, item~1]{essential}. Indeed the starting logs
+all exceed $\sqrt{T_j}$ eventually, as required in the latter
+formulation. One can also use the cut $L=(\log T_j)^2$ of
+\cite{mixed}. On free portions down to this cut the free equations
+of \cite[\S3]{mixed} give angular error $O(T_j e^{-2L})$ and
+additional position error $O(T_j^2 e^{-2L})$ over times $O(T_j)$.
+At each simple hit the other logs are bounded below by a positive
+multiple of $T_j$. The incident and reflected first shear components are
+nonzero. A passage changes position and time by $o(T_j)$
+and gives the reflected direction up to $o(1)$. Induction
+over the fixed list gives the claimed limits, with the last
+interior gap absorbing $o(T_j)$ errors in elapsed time.
+\end{enumerate}
+
+We will also use this comparison when the elapsed time differs
+by $o(T_j)$ from the specified one. In the last interior gap all
+logs are bounded below by a positive multiple of $T_j$. Their
+derivatives are bounded by \eqref{cap:evolution}, using
+$E'/E=-4H(H-2S)$. Thus the extra
+signed time changes the scaled position by $o(1)$ and the shear
+by $o(1)$, the latter by \eqref{eq:flow} and \eqref{cap:sphere}.
+
+\subsection{Access to the resonant direction}
+
+Set $p_\star=2+\sqrt3$. If $\Pi(P(p))=(X_1(p),X_3(p))$,
+then \eqref{cap:spin} gives
+\begin{equation}\label{cap:velocity}
+ -\frac{X_1(p)}2=\frac{p^2+4p+1}{2(p^2+p+1)},\qquad
+ X_3(p)+\frac{X_1(p)}{2}=\frac{3(p^2-1)}{2(p^2+p+1)}.
+\end{equation}
+At $p_\star$ these are $4/5$ and $3\sqrt3/5$, respectively.
+We exclude from the backward endpoints of \eqref{cap:pencil}
+the point at infinity and every real root of a nonzero integral
+polynomial of degree at most two. This countable exclusion
+is preserved by invertible integral fractional linear maps
+of determinant $\pm1$.
+
+\begin{lemma}\label{cap:access}
+For any pencil \eqref{cap:pencil} with this exclusion there are
+$C>0$, $q\in\R$ and a continuous reparametrization $f$ on a
+closed interval $I$ about $p_\star$ with $p_\star$ in its
+interior, taking values in the forward interval, such that
+for each $p\in I$ there is a regular finite path
+\[
+ (Y(f(p)),P(f(p)))\ \longrightarrow\ (Y_1(p),P(p)),
+ \qquad
+ Y_1(p)=C\left(V(q)+\frac{13}{20}V(p)\right).
+\]
+Throughout $I$ the point $Y_1(p)$ belongs to $\mathcal C$
+and satisfies $v<u$ and $v<m$.
+\end{lemma}
+
+\begin{proof}
+For a unimodular integral matrix $g$ write $g\cdot p$ for its
+fractional linear action and define
+\[
+ \mathcal B(R_gY)=g\mathcal B(Y)g^{\mathsf T},\qquad
+ V_g(p)=R_gV(p),\qquad L_g(t,p)=V_g(q)+tV_g(p).
+\]
+Thus $V_g(p)=(g_{21}p+g_{22})^2V(g\cdot p)$ when the denominator
+is nonzero. We use $e$ for the identity matrix. The three
+reflections above correspond to left multiplication by the
+matrices $j_m,j_u,j_v$ acting on columns as
+\[
+ (\alpha,\beta)\longmapsto
+ (\beta,\alpha),\quad(-\alpha-\beta,\beta),\quad(-\alpha,\beta),
+\]
+respectively. On the leg $CL_g(t,p)$ the elapsed ideal time
+from $t$ to $t'$ is $C(t'-t)h(V_g(p))$.
+
+\paragraph{Placing the terminal point.}
+Choose a reduced rational $\alpha/\gamma$ with $\gamma>0$
+strictly inside the forward interval and take an integral matrix
+$G$ of determinant one with first column $(\alpha,\gamma)^{\mathsf T}$.
+Use the matrices of the maps
+\[
+ T(z)=z+1,\qquad B_0(z)=\frac{z+2}{2z+5},\qquad g=GT^kB_0 .
+\]
+This choice of matrices also occurs in the corner construction
+of \cite[Lemma~10]{mixed}. Here we keep the terminal direction
+fixed at $p_\star$. Put $t_b=G^{-1}\cdot q_0$ and take
+\[
+ q=g^{-1}\cdot q_0
+   =-\frac52+\frac{1}{2(1-2(t_b-k))}.
+\]
+As $k\to\infty$, $q$ approaches $-5/2$ from above and
+$g\cdot p_\star\to\alpha/\gamma$. For all sufficiently large $k$,
+\[
+ -5/2<q<-247/100,\qquad 372/100<p_\star<374/100 .
+\]
+Write $s_1=13/20$. For $372/100<p<374/100$, the coordinates
+of $L_e(s_1,p)$ are
+\[
+ q^2-1+s_1(p^2-1),\qquad
+ 1+2q+s_1(1+2p),\qquad -2(q+s_1p).
+\]
+The first exceeds $5$, the second exceeds $1$ and the third
+lies in $(0,1/5)$.
+
+Choose
+\[
+ C=\frac{\lambda_0}{h(V_g(q))},\qquad
+ t_0(p)=\frac{h_0-\lambda_0}{C h(V_g(p))}.
+\]
+For $f(p)=g\cdot p$ the initial point in \eqref{cap:pencil}
+is exactly $CL_g(t_0(p),p)$. We have
+$V_g(q)=(2q+5)^2V_G(t_b)$, so its height tends to zero.
+Also $h(V_g(p_\star))\to\infty$, since the second entry of
+$g(p_\star,1)^{\mathsf T}$ is
+$(2p_\star+5)(\gamma(k+B_0(p_\star))+G_{22})$ and the height
+is positive definite in the two entries. Consequently
+$t_0(p_\star)<s_1$ for large $k$. Fix such a $k$ with
+$f(p_\star)$ strictly inside the forward interval.
+
+\paragraph{Excluding simultaneous hits.}
+For each unimodular integral matrix $b$ the endpoints
+$z=b\cdot q$ and $w=b\cdot p_\star$ are finite. The first is
+outside the excluded set and the second is a quadratic irrational.
+Simultaneous vanishing of two coordinates of $L_b(t,p_\star)$
+forces the corresponding minor of $V(z),V(w)$ to vanish.
+In the orders $(m,u),(m,v),(u,v)$ these minors are
+\[
+ (z-w)(2zw+z+w+2),\qquad
+ -2(z-w)(zw+1),\qquad 2(z-w).
+\]
+Each zero would put $z$ in the quadratic field generated by $w$.
+Consequently two walls cannot be hit at the same parameter.
+
+\paragraph{Folding and termination.}
+We give the reduction argument of \cite[\S5, proof of Lemma~7]{essential}
+here because its unrestricted direction hypothesis need not hold
+for a quadratic endpoint. Starting with $b=g$ and $t=t_0(p_\star)$,
+follow $CL_b(t,p_\star)$ toward $s_1$. Whenever a coordinate at
+$s_1$ is negative, take the earliest zero of such a coordinate.
+It occurs strictly after departure and before $s_1$ by affinity.
+A coordinate zero at departure has positive derivative, as follows
+from the reflection rule. At the chosen zero all other coordinates
+are positive by the preceding minor calculation and the choice of
+the first crossing. Replace $b$ by $j_i b$ at a hit of wall $i$.
+The position is unchanged and the normal velocity becomes positive.
+
+For termination, write $Y_*=L_e(s_1,p_\star)\in\mathcal C$.
+The terminal point in the current coordinates is $R_bY_*$.
+Each row $(c_1,c_2,c_3)$ of $R_b$ is integral and satisfies
+\[
+ c_1^2-c_1c_2+(c_2-c_3)^2=1 .
+\]
+Indeed its polynomial on the columns of \eqref{cap:spin} is
+$c_1\alpha^2+2(c_2-c_3)\alpha\beta+(c_2-c_1)\beta^2$.
+The three original polynomials have integral square coefficients,
+even mixed coefficient and discriminant four, properties preserved
+by unimodular substitution. Each row has a common weak sign.
+If $c_2>0$, then $c_1<0$ would give $c_1(c_1-c_2)\ge2$, while
+$c_3<0$ would give a lower bound
+$(c_2+1)^2-c_2^2/4>1$ on the left side. For $c_2<0$ negate the
+row, and for $c_2=0$ use $c_1^2+c_3^2=1$.
+
+Let $\mathbf 1=(1,1,1)^{\mathsf T}$. The integer
+$(4,10,9)R_b\mathbf 1$ is positive. In fact
+$\mathcal B(R_b\mathbf 1)$ is positive definite, and the linear
+functional $(4,10,9)Y$ on a triple $Y$ equals
+$4\mathcal B_{11}(Y)+6\mathcal B_{22}(Y)+2\mathcal B_{12}(Y)$.
+At reflection $i$ this integer changes by twice the sum of row
+$i$ of $R_b$, strictly negative since $(R_bY_*)_i<0$.
+There are therefore finitely many reflections.
+
+At termination $R_b$ is entrywise nonnegative by the row signs.
+For rows $u_1,u_2$ of $b$, its second column, computed using
+$\mathcal B(0,1,0)=I_2$, implies
+\[
+ \|u_1\|^2\ge\|u_2\|^2,\qquad
+ -\|u_2\|^2/2\le u_1\cdot u_2\le0 .
+\]
+The squared determinant is at least $3\|u_2\|^4/4$ and equals one.
+It follows that $\|u_2\|^2=1$, the integral dot product is zero
+and $\|u_1\|^2=1$. A signed swap negates the first wall coordinate
+and a diagonal matrix with opposite signs negates the third.
+Thus $b=\pm I_2$. The remaining straight leg reaches $CY_*$ with
+direction $P(p_\star)$.
+
+\paragraph{Regularity along the word.}
+All the encountered endpoints are irrational, so the three
+slopes are nonzero by \eqref{cap:spin}. For the first shear
+component, a separate check is needed. By \eqref{cap:velocity}
+its zeros are $-2\pm\sqrt3$. Only reflections with negative
+incident slope occur. In the boundary coordinate $z$ the allowed
+steps are
+\[
+ z\mapsto 1/z\quad(|z|<1),\qquad
+ z\mapsto-1-z\quad(z<-1/2),\qquad
+ z\mapsto-z\quad(z>0).
+\]
+Writing $s=\sqrt3$, the following finite set contains both zeros
+and is closed under every allowed step,
+\[
+ \left\{-(2+s),\ s-2,\ \pm(1+s),\ \pm s,\ \pm(s-1),\
+                  \pm\frac{1+s}{2},\ \pm\frac{s-1}{2}\right\}.
+\]
+For completeness, the full successor list can be read from
+\[
+ \begin{gathered}
+ -(2+s)\to 1+s\to -(1+s)\to s\to -s\to s-1,\\
+ s-1\to \{(1+s)/2,1-s\},\qquad 1-s\to\{-(1+s)/2,s-2\},\\
+ (1+s)/2\to -(1+s)/2\to (s-1)/2,\qquad s-2\to -(2+s),\\
+ (s-1)/2\to\{1+s,-(s-1)/2\},\qquad -(s-1)/2\to -(1+s).
+ \end{gathered}
+\]
+The terminal value $2+s$ does not belong to this set.
+Consequently none of the legs could have had a vanishing first
+shear component. This checks regularity only through the terminal
+leg. The curvature reflection that would follow it plays no role.
+
+Finally the crossing parameters for this finite word are quotients
+of affine-leg coefficients, with nonzero denominators. They vary
+continuously with $p$ near $p_\star$. Strict ordering, the signs of
+incident slopes, positivity of the other coordinates at each hit
+and all regularity conditions persist on a sufficiently small
+closed interval about $p_\star$. Affinity on each segment excludes
+any additional crossing. Shrink the interval so that $f$ remains
+defined with values inside the forward interval and the terminal
+coordinate bounds above hold. This gives the asserted paths.
+\end{proof}
+
+\subsection{Passage from the pencil to exact capture}
+
+\begin{proof}[Proof of Theorem~\ref{thm:capture}]
+Given a nonempty open $\mathcal O\subseteq\mathcal M$, take the
+pencil with the stated countable exclusion and apply
+Lemma~\ref{cap:access}. Write $I=[p_-,p_+]$ with
+$3<p_-<p_\star<p_+$. Let $d_j(p)$ be the continuous family
+of exact states supplied by the pencil at parameter $f(p)$.
+For all sufficiently large $j$ define
+\[
+ \widetilde d_j(p)=\Phi_{\tau_j(p)}d_j(p),\qquad
+ \tau_j(p)=\bigl(h(Y_1(p))-h_0\bigr)T_j .
+\]
+The time is positive by the regular path, and the dependence on
+$p$ is continuous. Each resulting point is still attainable
+from $\mathcal O$. The initial points of attainment and their
+times need no continuous choice.
+
+The scaled positions and shears of $\widetilde d_j(p)$ converge
+uniformly on $I$ to $Y_1(p)$ and $\Pi(P(p))$. To verify this,
+take any subsequence and any parameters on it tending to $p\in I$.
+The corresponding starting states converge at scale $T_j$ to
+$(Y(f(p)),P(f(p)))$ by the pencil convergence. The elapsed time
+differs from $[h(Y_1(p))-h_0]T_j$ by $o(T_j)$. The finite comparison
+for the fixed path at $p$ gives the asserted limits. Compactness
+of $I$ and continuity of the limiting functions now give uniform
+convergence. This argument uses the ideal height difference only
+as an elapsed time, so it requires no monotonicity of the exact
+height during passages.
+
+At the attained states $m,u,v,u-v$ are all bounded below by
+a common positive multiple of $T_j$ for large $j$. Thus
+\[
+ r^2=e^{-2m},\quad A=e^{-2u},\quad E=e^{-2v},\quad
+ A/E=e^{-2(u-v)}
+\]
+all tend uniformly to zero. In particular $H^2\to1$ and
+$J=-x/(2H^2)$. The limiting $\zeta$ in \eqref{cap:velocity}
+exceeds $9/10$ for $p>3$. It follows that for each fixed
+$\delta>0$ the families eventually satisfy \eqref{cap:ready}
+throughout $I$. Moreover
+\[
+ F(\widetilde d_j(p))\longrightarrow
+ -\frac52X_1(p)-4
+ =\frac{3(p_\star-p)(p-2+\sqrt3)}{2(p^2+p+1)} .
+\]
+Choose $0<\delta\le1/5$ less than both absolute endpoint values
+of this limit. At one sufficiently large index the entire
+family is in $\mathcal D_\delta$, and its left and right endpoint
+values of $F$ are respectively above $\delta$ and below $-\delta$.
+Lemma~\ref{cap:shoot} gives a member tending to $q_*$.
+It equals $\Phi_t d$ for some $d\in\mathcal O$ and finite $t>0$.
+The flow identity transfers the same limit to $d$.
+
+For the measure assertion, \cite[Theorem~1, part~1]{essential}
+applies to the signed vacuum system \eqref{eq:flow}--\eqref{eq:constraints}
+on $a>0$, $r\ge0$, with Lebesgue measure in the ratio chart above.
+For almost every individual datum its limit set contains the entire
+Kasner circle. Indeed the only sign identification in that theorem
+reverses $b_H,n$ together and fixes every point of the circle.
+A datum converging to $q_*$ has singleton limit set. Restricting
+the resulting null exceptional set to $r>0$ proves the claim.
+\end{proof}

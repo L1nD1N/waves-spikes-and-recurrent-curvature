@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the collected edition and the relevant study by title. The contribution records describe the role of each AI system."
+title: "Waves, spikes and recurrent curvature"
+authors:
+  - name: "L1nD1N"
+  - name: "OpenAI Codex (AI co-author)"
+abstract: >-
+  Four studies of vacuum spacetimes with two spatial symmetries.
+  We relate constrained linear wave transfer, growth through infinitely
+  many transitions, the formation and resolution of vacuum spikes, and
+  nonlinear approximation by solutions approaching a Kasner state.
+  A joint Lean statement gives one sequence of seed times for the
+  single-passage comparison, linear growth and negative curvature samples,
+  with opposite iterated limits for the unscaled curvature measurements.
+keywords:
+  - spacelike singularities
+  - vacuum Einstein equations
+  - Bianchi cosmology
+  - partial differential equations
+  - nonlinear dynamics
+  - Lean 4
+license:
+  - MIT
+  - CC-BY-4.0

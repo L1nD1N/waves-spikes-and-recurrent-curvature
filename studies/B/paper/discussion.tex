@@ -1,0 +1,104 @@
+\section{Comparison and checks}\label{sec:verification}
+
+\subsection{Related results and limits of the claim}
+
+Hewitt, Horwood and Wainwright \cite{hhw} and Lappicy and Uggla
+\cite{lu} study the exceptional homogeneous flow. The individual
+recurrence in \cite{attractor} and the quantitative estimates in
+\cite{mixed} are homogeneous results. Here they select observation times
+for an inhomogeneous linear equation. The areal formulation uses the
+local equations of Isenberg and Weaver \cite{iw}. The graph construction,
+the tilted quotient and the one-window comparison in \cite{wave} are
+prior work. We use the first two. No estimate from an isolated model
+transition is iterated.
+
+For comparison, Kofman, Uzan and Pitrou \cite[Sec.~IV]{kup} analyze
+perturbations on Kasner backgrounds. Rendall \cite[Sec.~5]{rendall}
+discusses a linearization about Bianchi II in twisted Gowdy symmetry.
+The orbit here has repeated changes of Kasner regime and nonzero
+twist throughout its interior history.
+
+Recent preprints report several distinct mechanisms for repeated dynamics.
+Li \cite[Thms.~1--3 and Prop.~7]{liTidal} considers tidal histories and
+phase sensitivity. Zhao \cite[Prop.~25 and Cor.~26]{zhao} studies
+inhomogeneous transitions and scaled spatial diagnostics in a twisted
+torus family. Zhao and Liu \cite[Thms.~2.2--2.3]{zl1} analyze transition
+sequences in a reduced family. The transport construction in
+\cite[Sec.~328.3]{liBKL} concerns a finite string of epochs with chosen
+initial profiles. These works motivate a distinction between recurrence
+of an inhomogeneous geometry and a linear input-output estimate along
+one fixed homogeneous geometry. The latter is the question answered here.
+
+The introduction of \cite{zl2} refers to an unpublished manuscript on
+breaking local spatial homogeneity at infinitely many curvature
+transitions. Its full text was unavailable for comparison. The present
+comparison is limited to the accessible statements. We make no priority
+claim for detecting spatial inhomogeneity at many transitions. None of the
+Hexagon manuscripts is an input to the proof.
+
+\subsection{Finite-cut diagnostic}
+
+As a check of the signs in \eqref{eq:full}--\eqref{eq:law}, set
+$x=-1$, $d=0.75$, $a=0.22$ and $r=0.50$ at $\tau=0$.
+Choose $n>0$ on the larger root for $n^2$ of \eqref{eq:constraints}
+and $b_H=a/(2n)$. Integrate the four basis lifts with both shape
+primitives, and separately the four quotient columns. The next two
+positive crossings occur near $3.112854$ and $6.211742$.
+The opposite sign of $n$ at the middle cut forces the level
+pivot $H$ to vanish between consecutive cuts. The free system
+transports through those zeros.
+
+\begin{figure}[htbp]
+ \centering
+ \includegraphics[width=\linewidth]{cuts.pdf}
+ \caption{One finite example. Left, $n$ on the background with the
+ three observation cuts marked. Right, the four Euclidean singular
+ values of the pair transfer from the first to the last cut on a
+ logarithmic scale. Their product is approximately $5.44154$ at
+ each frequency. The individual gains vary widely.}
+ \label{fig:cuts}
+\end{figure}
+
+For $k=1/8,1,-1,7$ the largest discrepancy among the projected
+solutions, both measured matrices and the two determinant ratios was
+below $4\cdot10^{-11}$ in the recorded run. Matrix errors use the
+Frobenius norm divided by the larger of one and the comparison norm.
+Determinant errors use the modulus of the relative error.
+In Figure~\ref{fig:cuts} individual gains vary with frequency while
+their product stays fixed.
+The computation supplies no asymptotic premise.
+
+\subsection{Formal scope}
+
+The Lean development starts with the normalized Hubble flow and the
+tilted modal system. In namespace \texttt{Repeated},
+\texttt{pointwise\_instability} gives the simultaneous real and complex
+growth statement. Its event argument is the tilted coordinate $\theta_j$.
+Equation \eqref{eq:group} converts any prescribed group positions to these
+coordinates before the incident vector is chosen.
+The \texttt{Physical} predicate checks the initial lift, evolution,
+momentum constraint, quotient projection, two spatial reconstructions
+and both time derivatives. The predicates \texttt{Grows} and
+\texttt{PointGrows} state divergence and the fourth powers of the bounds
+with the two indicated exponent ranges. The common subsequence assertion
+is \texttt{Returns.one\_channel}. The signed endpoint identities and
+finite compositions are available separately in \texttt{Transfer},
+\texttt{RegularTransfer} and \texttt{Partition}.
+
+The included audit reconstructs the named theorem list, prints axiom
+dependencies and replays the transitive closure. The independent check
+uses the exported terms. The derivation from the spacetime metric,
+the normalization estimate \eqref{eq:metricbound}, and the
+partial differential equation argument in Corollary~\ref{cor:local}
+are outside the formal boundary. We have no conclusion here about
+a generic nonlinear singularity or strong cosmic censorship.
+
+\paragraph{Contributions and availability.}
+L1nD1N set the research question and scope. OpenAI Codex and its
+parallel agents developed the proofs, implementation and manuscript.
+Gemini Neon contributed an independent check of the determinant
+calculation and its physical interpretation. The accompanying source
+package includes the proof map, numerical checks, version pins and
+verification records. The original code is available under the MIT
+license and the manuscript under CC BY 4.0. Upstream material
+retains its stated terms.

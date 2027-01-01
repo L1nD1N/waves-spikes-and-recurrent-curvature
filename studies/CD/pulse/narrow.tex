@@ -1,0 +1,1213 @@
+\section{Narrowing across a twist pulse}\label{sec:narrow}
+
+A zero of the spatial polarization can survive a large excursion of
+the normalized twist.  We construct a family for which the pulse
+changes the rate of narrowing, and measure this change on levels of
+spacetime curvature.  The estimates cover long intervals on each side
+of one pulse.  The small parameter varies the initial area and the
+normalized twist.  The twist constant of the vacuum metric stays fixed.
+
+\subsection{Data and measurements}
+
+The notation in this section is local.  Write $x=\theta\bmod 2\pi$
+and use elapsed time $s$.  The logarithmic area coordinate of
+\eqref{eq:metric} is
+\begin{equation}\label{nar:normalization}
+ s_{\rm area}=s+s_i,\qquad s_i=\tfrac13\log\varepsilon,\qquad
+ 0<\varepsilon<1 .
+\end{equation}
+Thus $D=\partial_s$, $E=c\partial_x$,
+$c=e^{-s_{\rm area}}\sqrt\alpha$ and $N=K^2 e^{2(\beta+s_{\rm area})}$
+for fixed $K\ne0$.  Denote the lapse in this time variable by
+$\mathcal N=e^{\beta-(P+s_{\rm area})/2}$.  The base metric is
+$\mathcal N^2(-\dd s^2+c^{-2}\dd x^2)$.  Put
+\[
+ \begin{gathered}
+ U=(X,Y,Z,W)=(P_s-1,e^P Q_s,cP_x,ce^P Q_x),\\
+ \rho=(X^2+W^2)^{1/2},\qquad q(a)=2-a^2/2 .
+ \end{gathered}
+\]
+
+Choose smooth periodic functions $P_0,Q_0,h_0,X_0,Y_0$ and a
+constant of integration for $\log n_0$.  Set
+\begin{equation}\label{nar:data}
+ \begin{aligned}
+ c_0&=\delta h_0,&
+ Z_0&=\delta h_0 P_{0x},&
+ W_0&=\delta h_0 e^{P_0}Q_{0x},\\
+ (\log n_0)_x&=-\frac{X_0Z_0+Y_0W_0}{\delta h_0},&
+ N_0&=\varepsilon n_0,&
+ \alpha_0&=\varepsilon^{2/3}\delta^2 h_0^2 .
+ \end{aligned}
+\end{equation}
+Here and below a subscript zero on initial fields denotes evaluation
+at $s=0$.  Require the right side of the equation for $\log n_0$
+to have zero mean.  This equation is precisely the momentum
+constraint.  Set
+\[
+ \beta_0=\tfrac16\log\varepsilon+\tfrac12\log n_0-\log|K|,
+ \qquad P_s(0)=1+X_0,\qquad Q_s(0)=e^{-P_0}Y_0 .
+\]
+The two initial connection functions in \eqref{eq:metric} are free.
+In particular $\mathcal N_0=\sqrt{n_0} e^{-P_0/2}/|K|$.
+The initial area is $\varepsilon^{-1/3}$.
+
+Let $\|\cdot\|_j$ denote the periodic $H^j$ norm, using normalized
+Lebesgue measure and the sum of squares of derivatives up to $j$.
+Take $B_0=100$.  With positive constants $m_*,\omega,A,\delta$
+specified below, impose the strict bounds
+\begin{equation}\label{nar:open}
+ \begin{gathered}
+  1/2<h_0,n_0<2,\qquad
+  \|U_0\|_6+\|h_0\|_6+\|\log n_0\|_6<B_0 ,\\
+  \|P_0\|_{C^1}<1,\qquad
+  \|Q_0\|_\infty<1+4m_*A/\delta,\qquad
+  \|Y_0\|_\infty+\|Z_0\|_\infty<\delta ,\\
+  |\rho_0-m_*|<\omega/4,\qquad X_0>m_*/2,\qquad
+  \left\|\frac{W_0}{\rho_0+X_0}-A\sin x\right\|_{C^1}<A/10 .
+ \end{gathered}
+\end{equation}
+These conditions define a relatively open set in the periodic
+constraint, with $H^7$ topology for $P_0,Q_0$, $H^6$ topology for
+$h_0,X_0,Y_0$ and the ordinary topology for the integration constant.
+We work with its smooth members.  This set is independent of
+$\varepsilon$.  For fixed constants the two eigenvalues of the
+marked orbit Gram matrix at $s=0$ are comparable to
+$\varepsilon^{-1/3}$ by the bounds on $P_0,Q_0$.  The lapse and base
+length density are bounded above and away from zero.  Thus this
+normalization avoids a short initial orbit cycle at the cost of
+letting the area grow.
+
+For example, take $h_0=n_0=1$, $P_0=Y_0=0$,
+$X_0=m_*$ and $Q_0=-(2m_*A/\delta)\cos x$.  The half-angle tangent
+in \eqref{nar:open} is $A\sin x+O_{C^1}(A^3)$, while
+$\rho_0=m_*+O(m_* A^2)$.  The example belongs to the set for
+sufficiently small $A$ relative to $\omega$.  Adding $a\cos x$ to
+$P_0$ and taking $n_0=e^{-m_* a\cos x}$ gives nonconstant normalized
+twist data for small fixed $a\ne0$.  The spatial variation can be
+independent of $\varepsilon$ for fixed $m_*$.  Indeed
+$|(\log n_0)_x|\le 2(m_*+\omega/4)$ under \eqref{nar:open}.
+The derivative of the mean constraint in the $Y_0$ direction $W_0$
+is nonzero since $\int W_0^2/h_0>0$.  Small changes of the free
+functions can therefore be corrected in this direction.  No parity
+condition is imposed.
+
+Use the orientation of \eqref{eq:tidal}.  Write $\mathcal K$ for
+the Kretschmann scalar in fixed units and put
+\begin{equation}\label{nar:invariants}
+ \begin{aligned}
+ \mathcal Q&=\mathsf E+\ii\mathsf B,&
+ \mathfrak S&=\frac{54(\det\mathcal Q)^2}
+                         {(\operatorname{tr}(\mathcal Q^2))^3},&
+ \psi&=\Im\mathfrak S,\\
+ \mathcal N^4\mathcal K&=8\Re\operatorname{tr}(\mathcal Q^2),&
+ \ell&=\log\mathcal K \quad(\mathcal K>0).
+ \end{aligned}
+\end{equation}
+Here $\mathsf E,\mathsf B$ contain the factor $\mathcal N^2$.
+The complex matrix represents the Weyl operator on self-dual
+bivectors up to a common scalar.  This follows by using the bivector
+pairs $(e_j\wedge e_0,e_k\wedge e_l)$ for cyclic $(j,k,l)$ and
+diagonalizing the Hodge star.  The common scalar cancels in
+$\mathfrak S$.  An orientation reversal conjugates $\mathfrak S$.
+
+In the branch constructed below, $\dd\ell$ is timelike and
+$\dd\ell,\dd\psi$ have rank two.  On $\ell=\ell_0$ let $L(\ell_0)$
+be the length between $\psi=-\lambda_0$ and $\psi=\lambda_0$ along
+the local arc perpendicular to the common kernel of the two covectors.
+Here $\lambda_0>0$ will be small and fixed.  On the central branch
+$\psi=0$ define
+\begin{equation}\label{nar:gradient}
+ \mathcal G=e^{-\ell/4}
+ \left(
+ g^{-1}(\dd\psi,\dd\psi)
+ -\frac{g^{-1}(\dd\ell,\dd\psi)^2}{g^{-1}(\dd\ell,\dd\ell)}
+ \right)^{1/2}.
+\end{equation}
+It is the length of the spatial gradient on the curvature level in
+local curvature units.  Both measurements are independent of
+orientation and use only the metric once the local branch is chosen.
+
+\subsection{The narrowing theorem}
+
+For $0<a<1$, $A_a=4/a$ and $a<y<A_a$ define
+\begin{equation}\label{nar:phase}
+ \Phi(a,y)=\log(y-a)-\frac a{A_a}\log(A_a-y)
+                    -\left(1-\frac a{A_a}\right)\log y .
+\end{equation}
+The function $r_a(t)$ determined by $\Phi(a,r_a(t))=q(a)t$ is
+strictly increasing from $a$ to $A_a$.  In fact
+$\Phi_y\,y(y-a)(A_a-y)=a(A_a-a)=2q(a)$, so that
+\begin{equation}\label{nar:radius}
+ 2r_a'=r_a(r_a-a)(A_a-r_a).
+\end{equation}
+Fix the arc $I=(-\pi/4,\pi/4)$.  Write
+\[
+ T=\frac{\log(1/\varepsilon)}{q(m_*)},\qquad
+ T_\pm=(1\pm\eta)T,\qquad I_T=[T/2,T_+] .
+\]
+
+\begin{theorem}\label{thm:narrow}
+Fix $K\ne0$.  For every sufficiently small fixed $m_*>0$ one can
+choose, in order, $\eta,\omega,A,\delta>0$ and then
+$\varepsilon_0>0$ such that the following holds for all the data
+\eqref{nar:data}--\eqref{nar:open} and $0<\varepsilon<\varepsilon_0$.
+The smooth vacuum solution exists on $0\le s\le T_++2$.
+There are continuous functions of the normalized data
+\[
+ x_*\in I,\qquad D_*>0,\qquad |m-m_*|<\omega,\qquad b\in\R
+\]
+independent of $\varepsilon$, with $|b|,D_*,D_*^{-1}$ bounded.
+Set
+\begin{equation}\label{nar:clock}
+ \begin{aligned}
+ M&=4/m,& H_*&=m+M,&
+ t_b&=\frac{\log(1/\varepsilon)-b}{q(m)},\\
+ \Gamma(s,x)&=\int_0^s\rho(t,x)\,\dd t,&
+ w(s)&=D_*^{-1}e^{-\Gamma(s,x_*)},&
+ r(s)&=r_m(s-t_b).
+ \end{aligned}
+\end{equation}
+Then $|t_b-T|<\eta T/4$.  The following conclusions hold.
+\begin{enumerate}
+\item
+For $0\le s\le T_+$ the field $W$ has exactly one zero $x_s$
+in $I$.  It is simple and
+\[
+ |x_s-x_*|\le C(e^{-s/3}+e^{-T/20}) .
+\]
+As $s$ grows in this range, $|x_s-x_*|=o(w(s))$.  At
+$x=x_*+w(s)\xi$, on compact $\xi$ intervals,
+\begin{equation}\label{nar:shape}
+ \begin{aligned}
+ (X,W)&=r(s)\left(\frac{1-\xi^2}{1+\xi^2},
+                              \frac{2\xi}{1+\xi^2}\right)+o(1),\\
+ (Y,Z)&=o(1),\qquad
+ N=(r(s)-m)(M-r(s))+o(1)
+ \end{aligned}
+\end{equation}
+in $C^3_\xi$.  Thus $W_x(s,x_*)=(2r(s)+o(1))/w(s)$.
+The twist term reaches $(M-m)^2/4+o(1)$ in the core and
+returns to $o(1)$ by $T_+$.  On $I$ away from $x_*$,
+$X/\rho\to-1$ uniformly on $|x-x_*|\ge d$ for each fixed $d>0$.
+
+\item
+On a fixed sufficiently small core,
+$\partial_\xi\psi(s,x_*+w(s)\xi)|_{\xi=0}=j_m+o(1)$ with
+\begin{equation}\label{nar:slope}
+ j_m=\frac{108m^2(m-2)^2(m+1)(m+4)}{(m^2+2m+4)^4}>0 .
+\end{equation}
+The same derivative holds on the local $\ell$ level through
+$(s,x_*)$ using the same spatial labels.  There is a fixed
+$\lambda_0>0$ such that on the areal cut the nearby two solutions
+$x_\pm(s)$ of $\psi=\pm\lambda_0$ satisfy
+\begin{equation}\label{nar:areal}
+ \begin{aligned}
+ \log\frac1{x_+(s)-x_-(s)}
+      &= ms+(M-m)(s-t_b)_++O(1),\\
+ -\partial_s\log(x_+(s)-x_-(s))&=r(s)+o(1).
+ \end{aligned}
+\end{equation}
+Here $u_+=\max(u,0)$.
+
+\item
+In this core the curvature measurements \eqref{nar:invariants} and
+\eqref{nar:gradient} are regular at late times.  On the local central
+branch $\psi=0$, $\ell$ increases with $s$.  Denote by $\mathcal I_T$
+its range for $s\in I_T$.  For every $\ell_0\in\mathcal I_T$,
+putting $\ell_b=(H_*+2)m t_b$, we have
+\begin{equation}\label{nar:length}
+ \log L(\ell_0)=
+ -\frac{m+6}{4(H_*+2)}\ell_0
+ -\frac{M-m}{4(H_*+2)}(\ell_0-\ell_b)_+
+ +O(1).
+\end{equation}
+Both parts of this interval on either side of $\ell_b$ have length
+comparable to $T$.  On the subintervals corresponding to
+$s\in[T_-,(1-\eta/2)T]$ and $s\in[(1+\eta/2)T,T_+]$ respectively,
+\begin{equation}\label{nar:length-derivative}
+ \frac{\dd\log L}{\dd\ell_0}
+     =-\frac{a+6}{4(H_*+2)}+o(1),\qquad a=m,\ M
+     \quad\text{respectively}.
+\end{equation}
+The proper length tends to zero and
+$e^{\ell_0/4}L(\ell_0)$ tends to infinity uniformly on $\mathcal I_T$.
+
+\item
+The positive quantity $\mathcal G$ strictly decreases and then
+strictly increases on $\mathcal I_T$, attaining its unique minimum
+at $\ell_c$.  With
+\[
+ A_1=\frac{M-4}{2(H_*+2)},\qquad A_2=\frac{4-m}{2(H_*+2)}
+\]
+one has the relative estimate
+\begin{equation}\label{nar:law}
+ \frac{\mathcal G(\ell_c+u)^2}{\mathcal G(\ell_c)^2}
+   =(1+o(1))\frac{A_2e^{-A_1 u}+A_1e^{A_2 u}}{A_1+A_2}
+ \qquad(\ell_c+u\in\mathcal I_T).
+\end{equation}
+Both ends recede from the minimum without bound.
+We have $\mathcal G=O(e^{-0.99s})$ throughout.  At the minimum
+$N=(1-m)(M-1)+o(1)$.
+\end{enumerate}
+\end{theorem}
+
+All constants may depend on the fixed parameters, including $A,\delta$
+and $K$.  For late-time statements through $T_+$, $o(1)$ denotes a
+quantity whose supremum in absolute value over the indicated data and
+$0<\varepsilon<\varepsilon_0$, $S\le s\le T_+(\varepsilon)$, tends
+to zero as $S\to\infty$.  For compact spatial windows this applies for
+each fixed window.  For statements on $I_T$ or $\mathcal I_T$ the
+limit is $\varepsilon\downarrow0$, uniformly over the data and the
+whole indicated interval.  Formula \eqref{nar:length} gives secant
+slopes on growing intervals through a bounded remainder.  The
+differential assertion in \eqref{nar:areal} uses actual curvature
+thresholds.  Both long regimes can be observed with
+$s_{\rm area}\to+\infty$, for example by restricting to
+$T_-\le s\le T_+$, since $s_i=-q(m_*)T/3$.
+No conclusion about the behavior after this window for an individual
+solution is required.
+
+\subsection{Energy estimates before the pulse}
+
+We prove Theorem~\ref{thm:narrow} in the rest of the section.
+Write $c=\delta e^{-s}h$, $N=\varepsilon e^{2s+v}$,
+$v(0)=\log n_0$.  In \eqref{eq:reduced}, $JU=(Z,W,X,Y)$.
+For estimates use the polynomial system
+\begin{equation}\label{nar:system}
+ \begin{aligned}
+ U_s={}&cJU_x-(0,Y,Z,0)\\
+       &+(Y^2-W^2,-XY+ZW,0,XW-ZY)+NU/2,\\
+ v_s={}&-|U|^2/2+N/2,\qquad h_s=Nh/2,\\
+ N_s={}&(2-|U|^2/2+N/2)N .
+ \end{aligned}
+\end{equation}
+The last equation preserves $N=\varepsilon e^{2s+v}$ by uniqueness.
+The rates preserve positivity of $h,c,N$ at finite times.  We will
+also use the regular auxiliary system obtained by setting $N=0$.
+
+The principal matrix on $(U,v,h,N)$ is symmetric, with block $cJ$
+and three zero entries.  The local $H^6$ theory follows by freezing
+$c$ in successive iterates and using the differentiated estimate
+below on a short interval.  On bounded $H^6$ sets the difference
+estimate one derivative lower controls the change of speed times
+the reference $U_x$ in $H^5$, giving contraction on a sufficiently
+short interval.  The uniform $H^6$ bound and the energy estimate
+in both directions give strong $H^6$ continuity.  The construction
+restarts on a common time interval for bounded $H^6$ data on
+bounded time slabs.  Higher differentiated estimates are linear
+in the highest norms with coefficients controlled by the $H^6$
+bound, so smoothness persists.  For the metric, integrate
+$P_s=1+X$, $Q_s=e^{-P}Y$ and the connection quadratures of
+\eqref{eq:metric}.  The defects $EP-Z$ and $e^PEQ-W$ satisfy a
+homogeneous triangular system with diagonal entries $N/2-1$ and
+$N/2+X$, and lower entry $-Y$.  The momentum defect
+$E(\log N)/2+U\cdot JU/4$ evolves with rate $N-1$.  All vanish by
+\eqref{nar:data}, so the reconstruction gives exact periodic vacuum
+metrics.
+
+During the estimates let $C$ denote constants depending only on
+$B_0$ and the fixed Sobolev constants, and $C_*$ constants which may
+also depend on $m_*$.  They may increase from line to line.  Set
+$\gamma=1/100$ and fix $B>10(1+B_0)$.  We take $B$ to be a fixed
+multiple of $1+B_0$.  On $0\le s\le T_-$ suppose temporarily that
+\begin{equation}\label{nar:early}
+ \begin{gathered}
+ |\rho-m_*|\le\omega,\quad |Y|+|Z|\le m_*,\quad
+ N\le e^{-\eta T/2},\qquad h\le3,\\
+ \mathcal E=1+\|U\|_6+\|v\|_6+\|h\|_6\le B e^{\gamma s}.
+ \end{gathered}
+\end{equation}
+Take $\omega<m_*/10$.  Then $\|v\|_\infty\le C(1+T)$ and
+\begin{equation}\label{nar:chain}
+ \|N\|_6\le C(1+T)^6e^{-\eta T/2}\mathcal E .
+\end{equation}
+Indeed, for $1\le j\le6$ each term of $\partial_x^j N$ is a
+constant times $N$ times a product of positive-order derivatives of
+$v$ of total order $j$.  Hölder's inequality and interpolation give
+\[
+ \|\partial_x^i v\|_{L^{2j/i}}
+ \le C\|v\|_\infty^{1-i/j}\|v\|_j^{i/j},\qquad 1\le i\le j .
+\]
+The exponents of the high norm sum to one.  This interpolation also
+gives the tame product bound
+$\|ab\|_6\le C(\|a\|_\infty\|b\|_6+\|b\|_\infty\|a\|_6)$.
+
+For the transport term at order $j$ the principal integral is
+\[
+ -\tfrac12\int c_x\langle \partial_x^j U,J\partial_x^j U\rangle
+ \,\dd x .
+\]
+The commutator terms contain
+$\delta e^{-s}\partial_x^i h\,J\partial_x^{j+1-i}U$,
+$1\le i\le j$.  For $i=j$ place $U_x$ in $L^\infty$ and for
+$i<j$ place $\partial_x^i h$ there.  This costs at most
+$C\delta e^{-s}\|h\|_6\|U\|_6$ in the norm inequality.  The diagonal
+damping is dissipative.  Using \eqref{nar:chain} on $NU,Nh$ and
+the tame bound on the quadratic terms gives
+\begin{equation}\label{nar:energy}
+ \mathcal E'\le
+ C\left(m_*+(1+T)^6e^{-\eta T/2}
+                  +\delta e^{-s}\mathcal E\right)\mathcal E .
+\end{equation}
+Upper right derivatives suffice at zero norms.  Choose
+$m_*<10^{-3}$ small enough that $Cm_*<\gamma/4$ here and in the
+difference estimate below.  The transport contribution to
+$\log\mathcal E$ is at most $C\delta B/(1-\gamma)$.
+Take $\delta$ sufficiently small and then $T$ sufficiently large
+at fixed $\eta$.  This improves the energy bound by a factor two.
+
+At fixed $x$, the linear system for $(Y,Z)$ has matrix $-I$
+plus a matrix of norm at most $\rho+N/2$.  The forcing is bounded by
+$CB\delta e^{-(1-\gamma)s}$.  Integrating the damped inequality gives
+\begin{equation}\label{nar:early-damp}
+ |Y|+|Z|\le C\delta e^{-0.95s}.
+\end{equation}
+For the other pair put
+\[
+ \begin{gathered}
+ F_1=Y^2+cZ_x,\qquad F_2=cY_x-ZY,\qquad V=Y^2+Z^2,\\
+ F_\rho=\frac{XF_1+WF_2}{\rho},\qquad f=\frac{XF_2-WF_1}{\rho^2}.
+ \end{gathered}
+\]
+The contribution $(-W^2,XW)$ is tangent to the circle.  Thus
+\begin{equation}\label{nar:polar}
+ \rho_s=N\rho/2+F_\rho,\qquad
+ \partial_s\arg(X+\ii W)=W+f,\qquad
+ (\log N)_s=q(\rho)+N/2-V/2 .
+\end{equation}
+Now $|F_\rho|\le C\delta e^{-0.95s}$ by \eqref{nar:early}
+and \eqref{nar:early-damp}.  Integration gives the strict bounds
+\[
+ |\rho-m_*|<\omega/2,\qquad h\le 2\exp(T e^{-\eta T/2}/2)<3
+\]
+for sufficiently small $\delta$ and large $T$.  Finally,
+\[
+ \log N\le\log 2-q(m_*)T+
+        \big(q(m_*)+2m_*\omega+e^{-\eta T/2}\big)T_-
+ \le-\eta T
+\]
+provided $2m_*\omega<\eta/4$.  These strict improvements close
+\eqref{nar:early} by continuity.  The same estimates hold for
+the auxiliary system on every $s\ge0$, with the $N$ terms deleted.
+
+\subsection{Continuation through the pulse}
+
+On $T_-\le s\le T_++2$ suppose initially that
+\begin{equation}\label{nar:late}
+ \begin{gathered}
+ \tfrac12 m_*\le\rho\le10/m_*,\quad |Y|+|Z|\le1,\qquad
+ N\le100/m_*^2,\quad h\le10^4/m_*^2,\\
+ \mathcal E_1=\mathcal E+\|N\|_6\le B e^{2\gamma s}.
+ \end{gathered}
+\end{equation}
+Use the polynomial equation for $N$ in the energy estimate.  Its
+source and the other polynomial sources have high norms bounded
+by $C_*\mathcal E_1$ on this range.  Hence
+\[
+ \mathcal E_1'\le C_*(1+\delta e^{-s}\mathcal E_1)\mathcal E_1,
+ \qquad \mathcal E_1(T_-)\le 2B e^{\gamma T_-}.
+\]
+Fix a constant $C_{\rm L}\ge1$ dominating $C_*$ in this inequality
+and the pointwise growth coefficient of the system for $(Y,Z)$
+on \eqref{nar:late}.  These constants are determined before $\eta$.
+Choose
+\begin{equation}\label{nar:eta}
+ 0<\eta<10^{-3},\qquad 4C_{\rm L}\eta<\gamma/4,\qquad
+ 2m_*+\frac{30\eta}{m_*(1-\eta)}<0.01 .
+\end{equation}
+The integral of $\delta e^{-s}\mathcal E_1$ is bounded independently
+of $T$, and the late duration is at most $2\eta T+2$.  The energy
+is at most $C_*\exp(\gamma T_-+4C_{\rm L}\eta T)$, improving
+\eqref{nar:late} for large $T$.  The forcing of $(Y,Z)$ is bounded
+by $C_*\delta e^{-0.98s}$.  Thus \eqref{nar:early-damp} gives
+\[
+ |Y|+|Z|\le C_*\delta e^{4C_{\rm L}\eta T}
+    \big(e^{-0.95T_-}+e^{-0.98T_-}\big)
+ \le C_*\delta e^{-0.8s}.
+\]
+The accumulated early damping pays for possible growth of this
+pair after the pulse.
+
+Here are spatial derivative estimates on the union of the two
+intervals.  Superscripts $C^j$ in these estimates refer to $x$.
+Interpolation between $C^0$ and $C^5$ using $H^6\hookrightarrow C^5$
+gives
+\[
+ \|(Y,Z)\|_{C^2}\le C_*\delta^{3/5} e^{-0.45s},\qquad
+ \|(Y,Z)\|_{C^3}\le C_*\delta^{2/5} e^{-0.30s}.
+\]
+Indeed the raw exponents are $-0.8(1-j/5)+0.02j/5$ for $j=2,3$.
+For terms $c\,\partial_x U$ in either norm the product bound is
+$C_*\delta e^{-0.96s}$.  In particular
+\begin{equation}\label{nar:F}
+ \|(F_1,F_2,V)\|_{C^2}\le C_*\delta e^{-0.88s},\qquad
+ \|(F_1,F_2,V)\|_{C^3}\le C_*\delta^{4/5}e^{-0.60s}.
+\end{equation}
+A smooth coefficient of $U,N$ on the compact range in use with
+$\rho\ge m_*/2$ has $C^j$ bound $C_* e^{0.02js}$ for $1\le j\le3$
+by the chain rule, counting the total differentiated order.
+
+The identity controlling the pulse is
+\begin{equation}\label{nar:H}
+ H=\rho+\frac{4+N}{\rho},\qquad
+ H_s=\left(1-\frac{4+N}{\rho^2}\right)F_\rho
+                         -\frac N{2\rho}V .
+\end{equation}
+It follows by cancellation of the terms free of $F_\rho,V$ in
+\eqref{nar:polar}.  Consequently
+\begin{equation}\label{nar:drift}
+ \begin{aligned}
+ \|(F_\rho,f,H_s)\|_{C^2}&\le C_*\delta e^{-0.8s},\\
+ \|(F_\rho,f,H_s)\|_{C^3}&\le C_*\delta^{4/5}e^{-0.50s}.
+ \end{aligned}
+\end{equation}
+Let $\mathfrak m$ be the smaller root of $y+4/y=H$ and
+$\mathfrak M=4/\mathfrak m$.  At time zero
+$\mathfrak m=\rho_0+O_*(\varepsilon)$.  The initial $H$ is
+uniformly separated from $4$.  By \eqref{nar:drift}, for $\delta$
+small enough relative to $m_*,\omega$ and then $T$ large, $H$ stays
+in a compact subinterval of $(4,\infty)$ and
+\begin{equation}\label{nar:roots}
+ |\mathfrak m-m_*|<\omega/2,\qquad
+ N=(\rho-\mathfrak m)(\mathfrak M-\rho),\qquad
+ \mathfrak m<\rho<\mathfrak M .
+\end{equation}
+Here the strict inequalities use $N>0$.  This improves the bounds
+on $\rho,N$.  The exact formula
+\begin{equation}\label{nar:h}
+ \frac{h(s,x)}{\rho(s,x)}
+  =\frac{h_0(x)}{\rho_0(x)}
+        \exp\left(-\int_0^s\frac{F_\rho(t,x)}{\rho(t,x)}\,\dd t\right)
+\end{equation}
+improves the upper bound on $h$ and bounds it away from zero.
+For example one may make the exponential lie in $[1/2,2]$.
+This completes the continuation through $T_++2$.
+The bounds on the early radius and the late duration in
+\eqref{nar:eta} imply, for large $T$,
+\begin{equation}\label{nar:gamma}
+ (m_*/2)s\le\Gamma(s,x)\le 0.01s\qquad(0\le s\le T_++2).
+\end{equation}
+Indeed on the late part one can use
+$2m_*s+(10/m_*)(2\eta T+2)$ for the upper bound.
+
+The hierarchy of parameters is now clear.  After $m_*$ and
+\eqref{nar:eta} take $\omega$ small enough for the early estimates
+and for
+\[
+ \left|q(m_*)/q(a)-1\right|<\eta/8
+ \quad\text{if }|a-m_*|\le\omega .
+\]
+Then choose $A$ small enough for the example in \eqref{nar:open}
+and $\delta<1$ small enough for the preceding inequalities and
+the angular estimate below.  All lower bounds on $T$ can be imposed
+last.  The estimates for the reduced fields so far do not involve
+any high norms of the unscaled metric.
+
+\subsection{The pulse phase and the angular variable}
+
+The initial $C^3$ bounds and \eqref{nar:drift} give bounded spatial
+$C^3$ norms of $H,\mathfrak m,\mathfrak M$ on the whole slab.
+The rates $\mathfrak m_s,\mathfrak M_s$ have the bounds in
+\eqref{nar:drift}.  Define
+\[
+ \mathfrak b=\Phi(\mathfrak m,\rho)-\log\varepsilon
+                         -q(\mathfrak m)s,\qquad
+ \nu=\mathfrak m/\mathfrak M .
+\]
+We claim
+\begin{equation}\label{nar:phase-rate}
+ \|\mathfrak b(0)\|_{C^3}\le C_*,\qquad
+ \|\mathfrak b_s\|_{C^3}\le C_* e^{-0.35s}.
+\end{equation}
+Small $N$ requires care at both roots.  Use the identities
+\begin{align*}
+ \Phi&=\log N-(1+\nu)\log(\mathfrak M-\rho)
+                              -(1-\nu)\log\rho,\\
+ \Phi&=-\nu\log N+(1+\nu)\log(\rho-\mathfrak m)
+                              -(1-\nu)\log\rho .
+\end{align*}
+Use the first on the lower half of the interval of radii and the
+second on the upper half, each on a neighborhood extending past the
+midpoint.  The first identity and $\log N-\log\varepsilon=2s+v$
+give the initial bound.  With the roots fixed and the errors set to
+zero, \eqref{nar:radius} gives $\partial_s\Phi=q(\mathfrak m)$.
+For the first identity the exact remainder is
+\begin{align*}
+ \mathfrak b_s={}&-\frac V2+
+    \left(\frac{1+\nu}{\mathfrak M-\rho}
+                -\frac{1-\nu}{\rho}\right)F_\rho
+    -\frac{(1+\nu)\mathfrak M_s}{\mathfrak M-\rho}\\
+    &+\nu_s\log\frac{\rho}{\mathfrak M-\rho}
+                  -s q'(\mathfrak m)\mathfrak m_s .
+\end{align*}
+For the second it is
+\begin{align*}
+ \mathfrak b_s={}&\frac{\nu V}2+
+    \left(\frac{1+\nu}{\rho-\mathfrak m}
+                -\frac{1-\nu}{\rho}\right)F_\rho
+    -\frac{(1+\nu)\mathfrak m_s}{\rho-\mathfrak m}\\
+    &+\nu_s\big(\log(\rho-\mathfrak m)+\log\rho-\log N\big)
+                  -s q'(\mathfrak m)\mathfrak m_s .
+\end{align*}
+The denominators in use are bounded away from zero.  The upper half
+can occur only for $s\ge T_-$, where
+$\|\log N\|_{C^3}\le C_*(1+s)e^{0.02s}$ by the formula for $v$.
+The smooth coefficients cost at most $C_*e^{0.06s}$ through three
+derivatives.  Equations \eqref{nar:F} and \eqref{nar:drift} now give
+\eqref{nar:phase-rate}.  The identities hold on overlapping open
+sets, so no cutoff is differentiated.
+
+The inverse $\mathcal R(a,\phi)$ of $\Phi(a,\cdot)$ has bounded
+derivatives through order three for $|a-m_*|\le\omega$ and
+$\phi\in\R$.  At the lower and upper ends respectively use
+\[
+ e^\phi=(y-a)(A_a-y)^{-a/A_a} y^{a/A_a-1},\qquad
+ e^{-\phi A_a/a}=(A_a-y)(y-a)^{-A_a/a} y^{A_a/a-1}.
+\]
+Each right side has nonzero radial derivative at the corresponding
+endpoint.  The inverse function theorem applies uniformly down to
+zero in the new variables.  Differentiating the second exponential in
+$a$ only introduces polynomial factors in $\phi$ multiplying a
+decaying exponential.  This also proves uniform exponential approach
+of $r_a$ to its two endpoints.  From
+\[
+ \rho=\mathcal R\big(\mathfrak m,\log\varepsilon+
+                            q(\mathfrak m)s+\mathfrak b\big)
+\]
+we obtain, for $1\le j\le3$,
+\begin{equation}\label{nar:spatial}
+ \|\partial_x^j\rho\|_\infty\le C_*(1+s)^j,\qquad
+ \|\partial_x^j\Gamma\|_\infty\le C_*(1+s)^{j+1}.
+\end{equation}
+
+For the angle solve a real two-component equation at each $x$,
+\[
+ a_s=-f e^\Gamma d/2,\qquad d_s=f e^{-\Gamma}a/2,\qquad
+ (a,d)(0)=\left(1,\frac{W_0}{\rho_0+X_0}\right).
+\]
+Here $a,d$ are components of a column.  Twice the argument of
+$(e^{-\Gamma/2}a,e^{\Gamma/2}d)$ has derivative $\rho$ times the
+sine of that double angle plus $f$.  Its initial value agrees with
+$\arg(X+\ii W)$ modulo $2\pi$, so \eqref{nar:polar} identifies
+the angles.  By \eqref{nar:gamma} and \eqref{nar:spatial},
+\[
+ \|e^{\pm\Gamma}\|_{C^3}\le C_*(1+s)^6 e^{0.01s}.
+\]
+The column coefficients thus have $C^3$ norm at most
+$C_*\delta^{4/5} e^{-0.40s}$, and $C^2$ norm at most
+$C_*\delta e^{-0.60s}$.  The initial tangent has bounded $C^3$
+norm by \eqref{nar:open}.  Integrating gives
+$\|a-1\|_{C^2}+\|d-d(0)\|_{C^2}\le C_*\delta$ and bounded $C^3$
+norms.  With $p=d/a$ we have the exact formulas
+\begin{equation}\label{nar:angle}
+ \begin{aligned}
+ z&=e^\Gamma p,&
+ (X,W)&=\rho\left(\frac{1-z^2}{1+z^2},\frac{2z}{1+z^2}\right),\\
+ z_s&=\rho z+\tfrac12 f(1+z^2),&
+ \|p_s\|_{C^3}&\le C_*e^{-0.40s}.
+ \end{aligned}
+\end{equation}
+The $C^2$ bound on $p_s$ is $C_*\delta e^{-0.60s}$.
+Choose $\delta$ so that $a\ge1/2$ and
+$\|p-A\sin x\|_{C^1}<A/6$.  Then $p_x>A/2$ on $I$ and $p$ has
+opposite endpoint signs there.  This proves uniqueness and simplicity
+of its zero and of the zero of $W$.  The velocity of the zero is
+$-p_s/p_x$ at that point.  From here on constants in $O(\cdot)$
+and in inequalities may depend on all the fixed parameters.
+
+\subsection{Parameters independent of the initial twist size}
+
+Use a superscript $0$ for the auxiliary solution of \eqref{nar:system}
+with $N=0$ and the same $U_0,h_0,v(0)$.  Here $\mathfrak m^0=\rho^0$.
+Define $\mathfrak b^0$ by the lower formula for the phase using
+$2s+v^0$ for $\log N-\log\varepsilon$.  This regular expression
+gives \eqref{nar:phase-rate} directly by differentiation.  In this
+case the bounds \eqref{nar:spatial} also follow by integrating
+$\rho_s^0=F_\rho^0$.  The estimates for the column apply for all
+time.  Thus $\mathfrak m^0,\mathfrak b^0,p^0$ converge in spatial
+$C^3$ to functions $m_\infty,b_\infty,p_\infty$.  They depend
+continuously in $C^1$ on the normalized inputs, since convergence of
+the drifts is uniform and finite-time solutions depend continuously
+on those inputs.
+
+We need the same limiting parameters in the actual solution with
+an error smaller than its shrinking width.  We show
+\begin{equation}\label{nar:comparison}
+ \|(\mathfrak m,\mathfrak b,p)(s)-
+              (m_\infty,b_\infty,p_\infty)\|_{C^1}
+   \le C\big(e^{-s/3}+e^{-T/20}\big)
+ \qquad(0\le s\le T_++2).
+\end{equation}
+For $0\le s\le T/3$, the early bounds and
+$q(m_*)-2/3>1.2$ give $N\le Ce^{-1.2T}$, and then
+$\|h-h^0\|_\infty\le Ce^{-1.1T}$.  Use the actual speed in the
+principal part of the $U-U^0$ equation.  The additional forcing
+$(c-c^0)J U_x^0$ is bounded by $Ce^{-1.1T}$ by the early energy.
+Diagonalize $J$ with the pairs $(X\pm Z)/\sqrt2,(Y\pm W)/\sqrt2$.
+The transformed damping blocks have diagonal $-1/2$ and
+off-diagonal entries $1/2$ or $-1/2$.  At a component of maximum
+absolute value their contribution to the rate of that absolute
+value is nonpositive.  Following the corresponding characteristics,
+the supremum $L_d$ of the absolute transformed differences satisfies
+\[
+ D^+L_d\le Cm_* L_d+Ce^{-1.1T}.
+\]
+Indeed the quadratic terms have Lipschitz constant $Cm_*$ on
+the early range and the remaining $NU/2$ is part of the forcing.
+The upper derivative inequality also follows by taking a maximum
+on the compact circle at each time.  Our initial choice of $m_*$
+includes this absolute constant.  Integration from identical initial
+values, then integration of the $v$ difference, yields sup-norm
+errors at most $Ce^{-0.9T}$.
+
+Through $T/3$, the root formula and the lower phase formula with
+$2s+v$ give the same comparison for $\mathfrak m,\mathfrak b$
+with a polynomial time factor.  For $p=e^{-\Gamma}W/(\rho+X)$,
+\eqref{nar:angle} gives
+$\rho+X=2\rho/(1+e^{2\Gamma}p^2)\ge C^{-1}e^{-2\Gamma}$.
+The difference of the two $\Gamma$ integrals costs at most one
+time factor.  Even two inverse denominators cost at most
+$Ce^{0.04T/3}$.  The three sup-norm errors at $T/3$ are therefore
+at most $Ce^{-0.7T}$.  Interpolation with uniform $C^2$ bounds gives
+$C^1$ errors at most $Ce^{-0.3T}$.  The auxiliary tails from $T/3$
+and the actual drifts integrated from $T/3$ in either direction
+are bounded by $C\exp(-0.35\min(s,T/3))$.  This proves
+\eqref{nar:comparison}.
+
+Let $x_*$ be the unique zero of $p_\infty$ in $I$ and take
+\[
+ D_*=p_\infty'(x_*),\qquad m=m_\infty(x_*),\qquad b=b_\infty(x_*).
+\]
+The bound $p_x>A/2$ proves the claimed continuity, two-sided
+bounds on $D_*$ and the estimate on $x_s-x_*$.  The choice of
+$\omega$ and boundedness of $b$ imply $|t_b-T|<\eta T/4$.
+Using \eqref{nar:comparison} in the inverse phase formula gives
+\begin{equation}\label{nar:center}
+ \begin{aligned}
+ \rho(s,x_*)&=r(s)+O\left((1+s)(e^{-s/3}+e^{-T/20})\right),\\
+ |z(s,x_*)|&\le C e^{0.01s}(e^{-s/3}+e^{-T/20}) .
+ \end{aligned}
+\end{equation}
+Both errors tend to zero uniformly in the late-time sense.
+In particular $|x_s-x_*|/w(s)\to0$.  Also
+$|p_\infty(x)|\ge (A/2)|x-x_*|$ on $I$ and
+$e^{\Gamma(s,x)}|p(s,x)-p_\infty(x)|=o(1)$.
+Thus the absolute half-angle tangent $|z|$ tends to infinity
+whenever $e^{\Gamma(s,x)}|x-x_*|$ tends to infinity.  This proves
+the separated-label assertion of the theorem.
+
+The first error in \eqref{nar:center} has bounded integral on the
+whole slab and integral $o(1)$ on $I_T$.  The exponential approach
+at both ends of \eqref{nar:radius} gives
+\begin{equation}\label{nar:integrated}
+ \Gamma(s,x_*)=ms+(M-m)(s-t_b)_++O(1).
+\end{equation}
+We will use the integrable estimate \eqref{nar:center} again for
+the relative gradient law.
+
+\subsection{Local spacetime profiles with three derivatives}
+
+For a late reference time $s_0\le T_+$ freeze the width and use
+\begin{equation}\label{nar:frozen}
+ s=s_0+\sigma,\qquad x=x_*+w(s_0)\xi,\qquad
+ G(\sigma)=\int_0^\sigma r(s_0+t)\,\dd t,\qquad \zeta=e^{G(\sigma)}\xi .
+\end{equation}
+All estimates here are uniform on $|\sigma|\le1$ and any fixed
+compact $\xi$ interval, with the interval restricted below for the
+curvature formulas.  In these coordinates one has
+\begin{equation}\label{nar:jets}
+ \begin{aligned}
+ \rho&=r(s)+o(1),& z&=\zeta+o(1),\\
+ N&=(r(s)-m)(M-r(s))+o(1),&
+ (Y,Z,EU)&=o(1)
+ \end{aligned}
+ \qquad\text{in }C^3_{\sigma,\xi}.
+\end{equation}
+We justify the differentiated convergence.
+
+First take spatial derivatives alone.  The difference
+$\Gamma(s,x)-\Gamma(s_0,x_*)$ is $G(\sigma)+o(1)$ by
+\eqref{nar:center} and \eqref{nar:spatial}, with spatial variation
+$O((1+s_0)^2w(s_0))$.  Its $j$th $\xi$ derivative for $1\le j\le3$
+is $O((1+s_0)^{j+1}w(s_0)^j)$.  These quantities tend to zero
+by \eqref{nar:gamma}.  The large factor in $z$ is
+$e^{\Gamma(s_0,x_*)}=1/(D_*w(s_0))$.  After multiplication by
+this factor the constant term of $p$ at $x_*$ tends to zero by
+\eqref{nar:comparison}.  Its first rescaled derivative tends to
+one by the definition of $D_*$ and the uniform $C^2$ bound.
+The next two derivatives are $O(w(s_0))$ and $O(w(s_0)^2)$.
+This proves the spatial assertion for $z$ without demanding
+smallness of three derivatives in \eqref{nar:comparison}.
+The radius and $N$ assertions follow from \eqref{nar:spatial},
+\eqref{nar:center}, \eqref{nar:roots} and the bounded spatial
+$C^3$ norm of $H$, using $N=\rho(H-\rho)-4$.
+
+For mixed derivatives of $EU$ through order three, replace each
+time derivative using \eqref{nar:system}.  Every term retains
+at least one $\delta e^{-s}$.  Its total spatial derivative order
+is at most four, since each time differentiation can raise that
+order by at most one.  The undifferentiated factors of $U,N,h$ are
+bounded and each differentiated one costs at most $Ce^{0.02s}$ by
+$H^6$ control.  This gives $O(\delta e^{-0.92s})$.  For $Y,Z$
+the terms involving transport have the same decay bound.  Every
+other term contains $Y,Z$ or a spatial derivative of one of them
+through order three, since their source system is homogeneous
+linear in the pair.  This factor costs at most $Ce^{-0.30s}$,
+the remaining differentiated factors together at most $Ce^{0.06s}$.
+The same reasoning applied to $F_\rho,f$ through order two gives
+$o(1)$, since $\rho$ is separated from zero.  These bounds remain
+valid after passage to $\xi$ derivatives.  Finally substitute
+\eqref{nar:polar}, \eqref{nar:angle} and the equation for $N_s$
+recursively for the remaining time derivatives.  On the frozen
+window $z$ is bounded, and the leading functions in
+\eqref{nar:jets} satisfy exactly the resulting equations with
+$F_\rho=f=V=0$.  This proves \eqref{nar:jets}.
+
+Equation \eqref{nar:angle} now gives \eqref{nar:shape}, including
+the derivative at the center.  The model maximum of $N$ occurs at
+$r=(m+M)/2$ a bounded time from $t_b$.  It is attained inside $I_T$
+and $N=o(1)$ at $T_+$ on the indicated cores.  The early estimate
+on $N$ rules out a larger maximum at bounded times.  In particular
+on every fixed compact $\xi$ interval at the moving width $w(s)$,
+the maximum over time on each such rescaled label is
+$(M-m)^2/4+o(1)$.
+
+We also need the relative speed.  By \eqref{nar:h},
+$h/\rho$ and its reciprocal are bounded, its spatial derivatives
+through order three are bounded by \eqref{nar:drift} and
+\eqref{nar:spatial}, and its time derivatives through order two,
+including the mixed derivative of order two, tend to zero by the
+bounds on $F_\rho$.  Thus
+\begin{equation}\label{nar:speed}
+ \frac{c(s_0+\sigma,x_*+w(s_0)\xi)}{c(s_0,x_*)}
+    =e^{-\sigma}\frac{r(s_0+\sigma)}{r(s_0)}+o_{C^2_{\sigma,\xi}}(1).
+\end{equation}
+
+\subsection{The curvature profile}
+
+We evaluate \eqref{eq:tidal} at the limiting jet.  Put
+\[
+ \begin{gathered}
+ u=\frac{1-\zeta^2}{1+\zeta^2},\qquad v_1=\frac{2\zeta}{1+\zeta^2},\\
+ X=ru,\qquad W=rv_1,\qquad Y=Z=0,\qquad N=(r-m)(M-r).
+ \end{gathered}
+\]
+Here $r=r(s)$, $EU=0$ at the model jet, and $r^2+N+4=rH_*$.
+By the momentum constraint, $E\log\mathcal N=0$ and the spatial
+derivative of the scaled twist $\vartheta=K e^{\beta+s_{\rm area}}$
+vanishes.  The only lapse-scaled spatial bracket up to antisymmetry
+is $[e_1,e_3]^*=-W e_2$.  The scaled second form is
+\[
+ k=\begin{pmatrix}
+ 1-rA_0&0&-\vartheta/2\\
+ 0&ru/2&0\\
+ -\vartheta/2&0&-1-ru/2
+ \end{pmatrix},\qquad
+ A_0=\frac{H_*+2u}{4},\qquad \vartheta^2=N .
+\]
+The block in the $13$ plane of $k/r$ has trace $-A_0-u/2$
+and determinant
+\[
+ \frac{(1-rA_0)(-1-ru/2)-N/4}{r^2}=\frac14+\frac{A_0u}{2}.
+\]
+Both are independent of $r$.  This real symmetric block is conjugate
+by a rotation to its value at $r=m$.  The bracket divided by $r$
+is a multiple of the alternating area form on the same plane
+with output along $e_2$, hence invariant under this rotation.
+All spatial derivative terms in \eqref{eq:tidal} vanish here.
+The remaining quadratic tensors in the brackets and $k$ transform
+equivariantly.  Thus $\mathcal Q/r^2$ is conjugate to its value at
+$r=m$.  This calculation uses a rotation at a point only.
+
+At $r=m$ put
+\[
+ j=-\frac{m^2+2mu}{4},\qquad b_1=mu/2,\qquad
+ d_1=-1-mu/2,\qquad H_1=mv_1 .
+\]
+Inserting the bracket and the diagonal form into \eqref{eq:tidal}
+gives diagonal electric and magnetic matrices with entries
+\begin{equation}\label{nar:entries}
+ \begin{aligned}
+ \mathcal E_m&=(-j-H_1^2/2,\ b_1(j+d_1)+H_1^2/2,\
+                                       d_1(j+b_1)-H_1^2/2),\\
+ \mathcal B_m&=\tfrac{H_1}{2}(b_1-d_1,\ j-2b_1+d_1,\ b_1-j).
+ \end{aligned}
+\end{equation}
+Write $\mathcal S_m$ for the resulting speciality index,
+$J_m=\Im\mathcal S_m$ and $F_m=8(|\mathcal E_m|^2-|\mathcal B_m|^2)$.
+The functions $F_m,J_m$ are respectively even and odd.  At zero,
+\[
+ F_m(0)=\frac{m^2(m+2)^2(m^2+2m+4)}4,\qquad
+ \mathcal S_m(0)=\frac{27m^2(m+2)^2}{(m^2+2m+4)^3}.
+\]
+Since $\mathcal E_m'(0)=0$ and
+$\mathcal B_m'(0)=m(b_1-d_1,j-2b_1+d_1,b_1-j)|_{\zeta=0}$,
+logarithmic differentiation gives
+\[
+ J_m'(0)=\mathcal S_m(0)
+ \left(2\sum_i\frac{\mathcal B'_{m,i}}{\mathcal E_{m,i}}
+  -6\frac{\mathcal E_m\cdot\mathcal B_m'}{|\mathcal E_m|^2}
+ \right)_{\zeta=0}=j_m
+\]
+with $j_m$ from \eqref{nar:slope}.  The three electric entries
+at zero are $m(m+2)/4,-m(m+2)^2/8,m^2(m+2)/8$.
+
+For the actual jet, the two contractions
+$\operatorname{tr}(\mathcal Q^2)$ and $\det\mathcal Q$ are
+polynomials in $U,N,EU$.  Indeed the bracket and second form
+expressions give polynomials in $U,\vartheta,EU$ using
+$E\vartheta=-(U\cdot JU)\vartheta/4$ and
+$E\log\mathcal N=-U\cdot JU/4-Z/2$.
+Simultaneous reversal of the two fiber legs preserves orientation,
+fixes $U,EU$ and changes the sign of $\vartheta$.
+The contractions are even polynomials in $\vartheta$.
+This removes any need for uniform derivative bounds for
+$\sqrt N$ near the two ends of the pulse.  By \eqref{nar:jets},
+\begin{equation}\label{nar:weyl}
+ \mathfrak S=\mathcal S_m(\zeta)+o_{C^3}(1),\qquad
+ \mathcal N^4\mathcal K=(r/m)^4 F_m(\zeta)+o_{C^3}(1)
+\end{equation}
+in the frozen coordinates on a small core.  In fact $F_m$ and
+$J_m'$ are bounded below by positive constants on a common small
+$\zeta$ interval by compactness of the allowed $m$ range.
+Since $r\le 4/(m_*-\omega)$, the $\xi$ interval can be decreased
+once to keep $e^{G(\sigma)}\xi$ in that interval for
+$|\sigma|\le1$.  This fixes the denominators and proves the
+areal derivative assertion.
+
+\subsection{Comparison at equal Kretschmann scalar}
+
+In the frozen coordinates we claim
+\begin{equation}\label{nar:ell}
+ \begin{aligned}
+ \ell(s,x)-\ell(s_0,x_*)&=(H_*+2)G(\sigma)+B_m(\zeta)+o_{C^3}(1),\\
+ B_m(\zeta)&=-2\log(1+\zeta^2)+\log(F_m(\zeta)/F_m(0)).
+ \end{aligned}
+\end{equation}
+For the spatial dependence use
+\begin{align*}
+ 2\log\mathcal N&=\log N-2\log|K|-P-3s_{\rm area},\\
+ \log N&=\log\varepsilon+\log n_0+
+           \int_0^s\big(q(\rho)+N/2-V/2\big)\,\dd t,\\
+ P&=P_0+s+\Gamma-\log(1+z^2)+\log(1+z(0)^2)
+                                 +\int_0^s fz\,\dd t .
+\end{align*}
+The last identity follows by differentiating $\log(1+z^2)$
+in \eqref{nar:angle}.  The spatial derivatives of $\log N$
+of orders one through three have polynomial bounds in $1+s$
+by \eqref{nar:spatial}, \eqref{nar:F} and $N=\rho(H-\rho)-4$.
+The same is true of $P+\log(1+z^2)$, since
+$\|fz\|_{C^3}\le C(1+s)^6 e^{-0.49s}$ by
+\eqref{nar:drift} and \eqref{nar:angle}.
+In particular the bound on $P_{0x}$ in $H^6$ here may cost
+$C/\delta$ by \eqref{nar:data}.  These polynomial bounds vanish
+after applying the corresponding positive powers of $w(s_0)$.
+It follows at $\sigma=0$ that
+\[
+ 2\big(\log\mathcal N(s_0,x)-\log\mathcal N(s_0,x_*)\big)
+       =\log(1+\xi^2)+o_{C^3_\xi}(1).
+\]
+Together with \eqref{nar:weyl} this gives
+\eqref{nar:ell} at $\sigma=0$.
+
+For time differentiation,
+\[
+ \partial_s\log\mathcal N=-1-|U|^2/4+N/4-X/2 .
+\]
+In the model, $4\partial_s\log(r/\mathcal N)=r(H_*+2u)$
+by \eqref{nar:radius}.  This equals the $\sigma$ derivative of
+$(H_*+2)G-2\log(1+\zeta^2)$ since $\zeta_\sigma=r\zeta$.
+Equations \eqref{nar:jets} and \eqref{nar:weyl} give convergence
+of the time derivative of \eqref{nar:ell} through two further
+mixed derivatives.  Pure spatial derivatives through order three
+also follow at each $\sigma$ from the spatial formulas above,
+with $\xi$ in the logarithm replaced by $\zeta$.  This establishes
+the joint $C^3$ assertion.
+
+The model Jacobian of $(\ell,\psi)$ in $(\sigma,\xi)$ equals
+\[
+ (H_*+2)r e^G J_m'(\zeta)>0,\qquad
+ \ell_\sigma=r\big(H_*+2+\zeta B_m'(\zeta)\big)+o(1).
+\]
+After decreasing the fixed core, both the actual Jacobian and
+$\ell_\sigma$ have positive uniform lower bounds.  The base inverse
+metric is $\mathcal N^{-2}\operatorname{diag}(-1,(c/w(s_0))^2)$
+in these coordinates.  Since $c/w(s_0)=O(e^{-0.99s_0})$ by
+\eqref{nar:gamma}, $\dd\ell$ is timelike.  The common kernel of
+$\dd\ell,\dd\psi$ is precisely the two-dimensional spacelike orbit
+plane.  In particular the rank excludes local spatial homogeneity.
+
+We give the local branch choices explicitly.  For $|\sigma|\le1$
+there is a unique nearby zero of $\psi$ on each time cut,
+given by $\xi=\xi_c(\sigma)=o_{C^3}(1)$ by the implicit function
+theorem and \eqref{nar:weyl}.  Indeed the model zero is $\xi=0$,
+the derivative in $\xi$ is bounded below, and the model has
+bounded derivatives of every fixed order on the smaller core.
+The zeros found at overlapping reference times agree, since ratios
+of widths a bounded time apart are bounded and the zero displacements
+in both coordinates tend to zero.  Write $x_c(s)$ for this central
+label and $\ell_*(s)=\ell(s,x_c(s))$.  Then
+\begin{equation}\label{nar:central-clock}
+ \ell_*(s_0+\sigma)-\ell_*(s_0)=(H_*+2)G(\sigma)+o_{C^3}(1).
+\end{equation}
+In particular $\ell_*$ increases for all sufficiently late reference
+times.
+
+For the levels through $(s_0,x_*)$ or $(s_0,x_c(s_0))$, choose a
+common $|\xi|\le b_*$ so small that $\sigma=\pm1$ give opposite
+strict signs of the level difference by \eqref{nar:ell}.
+Each level is a graph $\sigma=\Sigma(\xi)$ with uniformly bounded
+slope $-\ell_\xi/\ell_\sigma$.  The model is described by
+\[
+ G=-B_m(\zeta)/(H_*+2),\qquad \xi=\zeta e^{-G},\qquad
+ \psi=J_m(\zeta).
+\]
+For the actual graph the derivative of $\psi$ with respect to $\xi$
+is the Jacobian divided by $\ell_\sigma$, hence bounded above and
+below by positive constants.  At zero it is $j_m+o(1)$ since
+$B_m$ is even.  One fixed sufficiently small $\lambda_0>0$
+therefore gives two unique local endpoints $\psi=\pm\lambda_0$
+with $\xi$ separation bounded above and away from zero, both on
+these graphs and on the areal cut.  Their existence uses only
+the specified local interval.  A horizontal lift of the quotient
+arc exists by integration of the connection along the arc.
+All choices of initial fiber point give the same length by the
+isometries.
+
+On the areal cut let $a_m>0$ solve $J_m(a_m)=\lambda_0$ in
+the small interval.  Oddness gives the other endpoint $-a_m$.
+Taking the implicit derivatives at $\sigma=0$ in the frozen
+coordinates gives
+\[
+ x_\pm(s)=x_*+w(s)(\pm a_m+o(1)),\qquad
+ x_\pm'(s)=w(s)(\mp a_m r(s)+o(1)).
+\]
+In fact $-\psi_\sigma/\psi_\xi=\mp a_m r(s)+o(1)$ at the two
+thresholds.  Since $a_m$ is bounded away from zero,
+\eqref{nar:integrated} gives both assertions in \eqref{nar:areal}.
+The two rates tend respectively to $m$ and $M$ uniformly, for
+example on $[T_-,(1-\eta/2)T]$ and $[(1+\eta/2)T,T_+]$.
+
+\subsection{Two slopes for the intrinsic length}
+
+On the graph of $\ell=\ell_0=\ell_*(s_0)$ the quotient length
+element is
+\begin{equation}\label{nar:line}
+ \frac{\mathcal N}{c}\,w(s_0)
+    \sqrt{1-\big(c\,\Sigma'(\xi)/w(s_0)\big)^2}\,\dd\xi .
+\end{equation}
+The square root tends to one uniformly.  On this arc
+$\mathcal N\asymp e^{-\ell_0/4}$ by \eqref{nar:weyl}, and
+$c\asymp e^{-s_0}$ by \eqref{nar:h}.  The endpoint separation
+thus gives
+\begin{equation}\label{nar:len-clock}
+ \log L=s_0-\Gamma(s_0,x_*)-\ell_0/4+O(1).
+\end{equation}
+In particular $Le^{\ell_0/4}\to\infty$ by \eqref{nar:gamma}.
+
+To express $\Gamma$ using the curvature level, use the exact identity
+at fixed $x$,
+\begin{equation}\label{nar:rel}
+ 4\partial_s\log(\rho/\mathcal N)
+        =H\rho+2X+V+4F_\rho/\rho .
+\end{equation}
+At $x_*$,
+\[
+ X-\rho=-\frac{2\rho z^2}{1+z^2},\qquad
+ |H-H_*|\le C(e^{-s/3}+e^{-T/20}) .
+\]
+By \eqref{nar:center} both errors have bounded integrals in absolute
+value on the full slab.  So do $V,F_\rho/\rho$ by
+\eqref{nar:F} and \eqref{nar:drift}.
+Initially $\rho/\mathcal N$ is bounded above and away from zero
+by \eqref{nar:normalization}--\eqref{nar:open}.  At late times
+\eqref{nar:weyl} gives
+\begin{equation}\label{nar:central-tide}
+ \ell(s,x_*)-4\log(\rho/\mathcal N)(s,x_*)
+              =\log(F_m(0)/m^4)+o(1).
+\end{equation}
+Moving to $x_c(s)$ changes $\ell$ by $o(1)$ by \eqref{nar:ell}.
+Integration of \eqref{nar:rel} gives
+\[
+ \ell_0=(H_*+2)\Gamma(s_0,x_*)+O(1).
+\]
+The piecewise linear part of \eqref{nar:integrated} has inverse
+with bounded slopes, so with $\Gamma=\Gamma(s_0,x_*)$,
+\[
+ s_0=\Gamma/m+(1/M-1/m)(\Gamma-m t_b)_++O(1).
+\]
+Substitute into \eqref{nar:len-clock} and use $mM=4$ to obtain
+\eqref{nar:length}.  Since $t_b$ lies within $\eta T/4$ of $T$
+and the two model slopes of $\Gamma$ are positive and bounded,
+the parts of $\mathcal I_T$ separated by $\ell_b$ each have
+length comparable to $T$.  Also $\inf\mathcal I_T\to+\infty$,
+so the negative slopes in \eqref{nar:length} imply $L\to0$
+uniformly.  The same length comparison up to constant factors
+holds for the transverse arc between the areal thresholds.
+
+We prove \eqref{nar:length-derivative} directly from moving
+curvature levels.  Take $s_0$ in either of the two indicated
+subintervals and write $a=m$ or $a=M$ accordingly.  Throughout
+$|\sigma|\le1$ the model has $r(s_0+\sigma)=a+o_{C^2}(1)$ and
+$G(\sigma)=a\sigma+o_{C^3}(1)$ by the exponential tails of
+\eqref{nar:radius}.  Keep the width frozen at $s_0$.  In this chart
+parametrize nearby arcs by $(\tau,y)$ through
+\[
+ \ell=\ell_*(s_0+\tau),\qquad \psi=J_m(y),\qquad -a_m\le y\le a_m .
+\]
+The inverse exists for $|\tau|$ in a fixed small interval by
+the Jacobian bound and the strict endpoint margins above, decreasing
+$\lambda_0$ if necessary.  Indeed for a small change of level the
+same vertical sign test gives a graph, on which the strict increase
+of $\psi$ gives the second inversion.  By
+\eqref{nar:ell}, \eqref{nar:weyl} and \eqref{nar:central-clock},
+the inverse satisfies, in joint $C^2$,
+\[
+ \sigma=\tau-\frac{B_m(y)}{a(H_*+2)}+o(1),\qquad
+ \xi=e^{-a\tau} D_m(y)+o(1),\qquad
+ D_m(y)=y\exp\left(\frac{B_m(y)}{H_*+2}\right).
+\]
+These are the inverse formulas for the limiting pair, since
+$\zeta=y$ and $(H_*+2)G(\sigma)+B_m(y)=(H_*+2)G(\tau)$
+in that pair.  The bounds on inverse derivatives follow by
+differentiating the two defining equations.  In particular
+$D_m'$ stays positive on the small interval.
+
+Put $L_\tau=L(\ell_*(s_0+\tau))$.  Substitute this parametrization
+into \eqref{nar:line}, replacing $\dd\xi$ by $\xi_y\,\dd y$ and
+$\Sigma'$ by $\sigma_y/\xi_y$.  Using \eqref{nar:speed} and
+\eqref{nar:weyl} gives
+\begin{align*}
+ \frac{c(s_0,x_*)}{w(s_0)}e^{\ell_*(s_0+\tau)/4}L_\tau
+   &=\frac{a}{m} e^{(1-a)\tau}\,I_{m,a}+o_{C^1_\tau}(1),\\
+ I_{m,a}&=\int_{-a_m}^{a_m}
+      F_m(y)^{1/4}\exp\left(-\frac{B_m(y)}{a(H_*+2)}\right)
+                                  D_m'(y)\,\dd y .
+\end{align*}
+In this substitution the lapse contributes
+$(a/m)F_m(y)^{1/4}$ after scaling by the level, the inverse speed
+contributes $e^\sigma$ after normalization, and the metric square
+root tends to one with one derivative.  The integral has fixed
+positive lower and upper bounds.  Logarithmic differentiation at
+$\tau=0$ and \eqref{nar:central-clock} give
+\[
+ \frac{\dd\log L}{\dd\ell_0}
+ =\frac{1-a}{a(H_*+2)}-\frac14+o(1)
+ =-\frac{a+6}{4(H_*+2)}+o(1),
+\]
+since $4/a=H_*-a$ for either choice of $a$.
+
+\subsection{The intrinsic gradient minimum}
+
+On the branch $\psi=0$ write $\mathcal G_*(s)=\mathcal G(\ell_*(s))$.
+Projection in the base inverse metric gives exactly
+\begin{equation}\label{nar:proj}
+ \mathcal G_*(s_0+\sigma)=
+ \frac{c}{w(s_0)}(\mathcal N^4\mathcal K)^{-1/4}
+ \frac{|\psi_\xi-\psi_\sigma\ell_\xi/\ell_\sigma|}
+ {\sqrt{1-\big(c\,\ell_\xi/(w(s_0)\ell_\sigma)\big)^2}},
+\end{equation}
+where the right side is evaluated at $\xi_c(\sigma)$.
+Factor out $c(s_0,x_*)/w(s_0)$ before taking limits.
+The remaining numerator inside the fraction is
+$j_m e^{G(\sigma)}+o_{C^2}(1)$ by \eqref{nar:weyl},
+\eqref{nar:ell} and $\xi_c=o_{C^3}(1)$.  The square root is
+$1+o_{C^2}(1)$ by \eqref{nar:speed}.  The scaled curvature factor
+is $m/(r(s_0+\sigma)F_m(0)^{1/4})+o_{C^2}(1)$.
+It cancels the variable radius in \eqref{nar:speed}.
+All limiting factors here have positive lower bounds.  Therefore
+$\mathcal G_*(s_0)=O(e^{-0.99s_0})$ and
+\begin{equation}\label{nar:local-gradient}
+ \log\frac{\mathcal G_*(s_0+\sigma)^2}{\mathcal G_*(s_0)^2}
+       =2G(\sigma)-2\sigma+o_{C^2}(1).
+\end{equation}
+Differentiating this identity and \eqref{nar:central-clock}
+at $\sigma=0$ gives, with $r=r(s_0)$,
+\begin{equation}\label{nar:derivatives}
+ \begin{aligned}
+ \frac{\dd\log\mathcal G^2}{\dd\ell}
+    &=\frac{2(1-1/r)}{H_*+2}+o(1),\\
+ \frac{\dd^2\log\mathcal G^2}{\dd\ell^2}
+    &=\frac{(r-m)(M-r)}{r^2(H_*+2)^2}+o(1).
+ \end{aligned}
+\end{equation}
+The first derivative is strictly negative for $r\le1/2$ and
+strictly positive for $r\ge3/2$.  For $1/2\le r\le3/2$ the
+second derivative is bounded below by a positive constant.
+The model radius increases through these intervals in order
+and both outer intervals occur on $I_T$ for large $T$.
+This proves the uniqueness and monotonicity assertions.  At the
+minimizing time $s_c$, $r(s_c)=1+o(1)$ and
+$s_c=t_b+r_m^{-1}(1)+o(1)$ by \eqref{nar:radius}.
+Equation \eqref{nar:jets} gives the value of $N$ there.
+The inverse $r_m^{-1}(1)$ stays bounded for the chosen compact
+$m$ range.  Thus $\ell_c=\ell_*(s_c)$ has distance comparable
+to $T$ from both endpoints of $\mathcal I_T$.
+
+\subsection{Relative control over the full interval of levels}
+
+To compare levels a diverging distance apart we return to the
+integrated estimates.  For $s\in I_T$ let
+\[
+ P_c=\int_{s_c}^s r(t)\,\dd t,\qquad
+ u=\ell_*(s)-\ell_c .
+\]
+Then uniformly on $I_T$,
+\begin{equation}\label{nar:integral-law}
+ \begin{aligned}
+ u&=(H_*+2)P_c+o(1),\\
+ \log\frac{\mathcal G_*(s)^2}{\mathcal G_*(s_c)^2}
+     &=2P_c-2(s-s_c)+o(1).
+ \end{aligned}
+\end{equation}
+For the first line integrate \eqref{nar:rel} at $x_*$ between
+the two times.  The absolute errors from replacing $\rho,H$ by
+$r,H_*$ are bounded after integration by
+$C(1+T)^2 e^{-T/20}$ using \eqref{nar:center} and
+\eqref{nar:comparison}.  The $X-\rho$ contribution is bounded by
+\[
+ C\int_{T/2}^{T_+} e^{0.02t}
+                    \big(e^{-2t/3}+e^{-T/10}\big)\,\dd t=o(1).
+\]
+The remaining terms have vanishing tails by \eqref{nar:drift}
+and \eqref{nar:F}.  Equation \eqref{nar:central-tide} and the move
+to the intrinsic center contribute only endpoint errors.
+For the second line apply \eqref{nar:proj} at $\sigma=0$ at
+each time, obtaining the uniform relative approximation
+\[
+ \mathcal G_*(s)=(1+o(1))
+   \frac{c(s,x_*)}{w(s)}
+   \frac{m j_m}{\rho(s,x_*) F_m(0)^{1/4}} .
+\]
+By \eqref{nar:h}, $\log(h/\rho)(s,x_*)$ has oscillation $o(1)$
+on $I_T$.  The increment of $\Gamma(s,x_*)$ is $P_c+o(1)$ by
+\eqref{nar:center}.  This proves \eqref{nar:integral-law}
+without accumulating pointwise derivative errors.
+
+In the integrated radius variable $P_c$ the model obeys
+$\dd r/\dd P_c=(r-m)(M-r)/2$.  Hence
+\[
+ \frac{r-m}{M-r}=C_c e^{(M-m)P_c/2},\qquad
+ C_c=\frac{r(s_c)-m}{M-r(s_c)}
+          =\frac{1-m}{M-1}+o(1).
+\]
+Integrating $\dd s/\dd P_c=1/r$ and using $mM=4$ gives
+\[
+ s-s_c=\frac{P_c}{m}
+      -\frac12\log\frac{m+MC_c e^{(M-m)P_c/2}}{m+MC_c}.
+\]
+It follows from \eqref{nar:integral-law} that the squared gradient
+ratio equals
+\[
+ (1+o(1))
+ \frac{m e^{(4-M)P_c/2}+MC_c e^{(4-m)P_c/2}}{m+MC_c}.
+\]
+Replacing $P_c$ by $u/(H_*+2)$ changes each exponential by
+a relative $o(1)$.  Replacing $C_c$ by $(1-m)/(M-1)$ changes
+the two positive weights by relative $o(1)$ uniformly, leaving
+weights $(4-m)/(M-m)$ and $(M-4)/(M-m)$ respectively.  This is
+\eqref{nar:law}, including at the most distant levels.  In
+particular the ratio to the minimum diverges at both ends while
+the absolute gradient in curvature units remains small.
+This completes the proof of Theorem~\ref{thm:narrow}.

@@ -1,0 +1,41 @@
+{
+  "revision": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+  "documents": [
+    {
+      "paper": "I",
+      "url": "https://raw.githubusercontent.com/openai/math/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
+      "bytes": 4056106,
+      "sha256": "72491d646ba525bfefc82e9071f126dc94b768d7884de1fcf36eeaa9c20a6e8f"
+    },
+    {
+      "paper": "II",
+      "url": "https://raw.githubusercontent.com/openai/math/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-II-Gravitational-radiation-and-the-endpoints-of-null-infinity-December-30-2026/paper.pdf",
+      "bytes": 1143512,
+      "sha256": "ef5e87beeb9f93b3badaea14da81542b559a1f7cd7455b3eb5c62c8be779f27d"
+    },
+    {
+      "paper": "III",
+      "url": "https://raw.githubusercontent.com/openai/math/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-III-Vacuum-waves-and-the-focusing-of-light-December-30-2026/paper.pdf",
+      "bytes": 1948863,
+      "sha256": "472ed22b75be9bcd297201b3135600674a1f8da30d4baa0f757dc81fb9dd51eb"
+    },
+    {
+      "paper": "IV",
+      "url": "https://raw.githubusercontent.com/openai/math/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-IV-Stabilization-by-focused-gravitational-waves-December-30-2026/paper.pdf",
+      "bytes": 3324048,
+      "sha256": "30663f297b9c28cf73b48e34bc4abfdbfe7d29b0dcc801c68e7d417917f474db"
+    },
+    {
+      "paper": "V",
+      "url": "https://raw.githubusercontent.com/openai/math/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-V-Stable-attractors-and-curvature-growth-in-vacuum-collapse-December-30-2026/paper.pdf",
+      "bytes": 4181707,
+      "sha256": "0f9a159b0a8a2e9347d2d63d9fa7a8c67dd991b41e454b8a65793597d9163d01"
+    },
+    {
+      "paper": "VI",
+      "url": "https://raw.githubusercontent.com/openai/math/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026/paper.pdf",
+      "bytes": 6132606,
+      "sha256": "e97ee715e803314f7b47e098562a0d09413e3d2f273f0dc841d099dedf0c063c"
+    }
+  ]
+}

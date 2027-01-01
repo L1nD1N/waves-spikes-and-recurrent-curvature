@@ -1,0 +1,116 @@
+\section{Returns on a single background}\label{sec:returns}
+
+We specify the homogeneous inputs because the order of selection in
+Theorem~\ref{th:main} matters. All results cited in this section from
+\cite{mixed,attractor} are included as Lean sources and enter the
+dependency check. No statistical independence of consecutive passages
+is assumed.
+
+\subsection{Three homogeneous inputs}
+
+In the ratio chart use the measure $\nu_*$ of \cite{mixed} with density
+$a(0)^2/y_4$ relative to Lebesgue measure on the interior. This density
+is positive and smooth there. Define
+\begin{gather*}
+ m=-\log r,\quad \ell=-\log a,\quad b_*=-\tfrac12\log(b_H^2+a^2),
+ \qquad H_*=m+2\ell,\\
+ I_*=\frac{d\,m}{6}+\frac{\ell}{2}+\frac{(1+x)b_*}{6}.
+\end{gather*}
+One has $m\ge0$, $0\le b_*\le\ell$, $|x|\le2$ and
+$I_*\ge\ell/3+dm/6$. Direct differentiation gives
+\begin{equation}\label{eq:H}
+ (H_*+3S)'=4+x\ge2,\qquad(\ell+S)'=d>0 .
+\end{equation}
+We use the following specific facts.
+\begin{enumerate}
+\item By the individual-orbit theorem of \cite{attractor}
+(\texttt{Bianchi51.typical\_attractor}), almost surely the past limit
+set together with its image under $(b_H,n)\mapsto(-b_H,-n)$ equals
+the union of the Kasner circle and the single transitions. In particular
+one of $z_+,z_-$ belongs to the limit set of the actual orbit.
+\item The bounds \texttt{ae\_control} and \texttt{support\_growth}
+of \cite{mixed} give, for almost every interior datum, a constant $C$ with
+\begin{equation}\label{eq:control}
+ S(N_0)<3\log(2+N_0)\quad\text{for large integers }N_0,
+ \qquad 1+I_*(t)\le Ce^{S(t)}\quad(t\ge0).
+\end{equation}
+More precisely the first result on compact initial sets also gives
+$|\operatorname{arsinh}(b_H/a)(N_0)|\ge (2+N_0)^{-5}$ eventually.
+The support bound uses this latter estimate.
+\item The sampling result \texttt{Bianchi32.Occ.pick\_time}
+of \cite{mixed} has the following consequence with empty excluded set.
+Take a compact interior set $D_*$ of positive $\nu_*$ measure on which
+$H_*(0)\le C$, $t\le C+H_*(t)$ and the support bound in
+\eqref{eq:control} hold uniformly for $t\ge0$, with $C\ge1$.
+There exists $B_*>0$ such that if $T\ge 2C$, $0<z\le1$ and $z^5T\ge1$,
+then at a time $s_T\in[T,11T/10]$ one has $b_*(s_T)\ge z^5T$ except
+on a subset of $D_*$ of measure at most $B_*z$.
+\end{enumerate}
+These sets cover almost all interior data using countably many choices.
+Indeed exhaust the open chart by compact sets. On each, $H_*(0)$ is
+bounded. The integer clock estimate and monotonicity of $S$ give
+$S(t)\le C_1+3\log(2+t)$ after increasing $C_1$. With \eqref{eq:H}
+this implies $t\le C+H_*(t)$ for a datum-dependent $C$. Impose this
+bound and the support bound for successive integer constants on each
+compact set. The restrictions are closed by continuity at every fixed
+time. Discard zero-measure restrictions. We can pass between $\nu_*$
+and Lebesgue null sets on this exhaustion.
+
+\subsection{Finite propagation radius}
+
+\begin{proposition}\label{prop:horizon}
+Almost every interior datum satisfies
+$a(t)\le\exp(-\sqrt t/128)$ and $a(t)\le t^{-2}$ eventually.
+In particular $\int_{\tau_0}^{\infty}a\,\dd t<\infty$ for each
+finite $\tau_0$.
+\end{proposition}
+\begin{proof}
+On one of the compact restrictions apply the sampling estimate to
+$T=1024^j$ and $z=2^{-j}$. Since $\sum_j B_*2^{-j}<\infty$,
+the first Borel--Cantelli lemma gives times $s_j$ in the indicated
+windows with $\ell(s_j)\ge b_*(s_j)\ge32^j$ for every sufficiently
+large $j$, almost surely. For large $t$ choose
+$1024^j\le t/2<1024^{j+1}$. Then $s_j<t$. By \eqref{eq:H},
+\[
+  \ell(t)\ge32^j-S(t)\ge32^j/2\ge\sqrt t/128
+\]
+eventually, using \eqref{eq:control} at $\lceil t\rceil$ and
+$\sqrt t<64\cdot32^j$. The second estimate follows from
+$2\log t\le\sqrt t/128$ for large $t$. Integrability follows by comparison
+and continuity. The sampling windows serve to control the propagation
+radius. They impose no schedule on the curvature returns.
+\end{proof}
+
+\subsection{Quantitative transverse returns}
+
+\begin{proposition}\label{prop:cross}
+For almost every background the returns stated in
+Theorem~\ref{th:main} exist. Both factors in \eqref{eq:boundary}
+have finite nonzero limits along this same sequence.
+\end{proposition}
+\begin{proof}
+First suppose $t\ge0$ and $z_H(t)\le1$. Then $d\ge1$ gives
+$H_*\le6I_*$. By \eqref{eq:H} and \eqref{eq:control},
+\[
+        2t\le6I_*+3S,\qquad e^{S(t)}\ge c_0t,
+        \qquad c_0=(3C+2)^{-1}.
+\]
+Fix a sign given by the individual-orbit theorem. At that target
+$x'=6n^2>1$ and $z_H<1$. Every sufficiently close visit can be
+moved in time to a nearby crossing of $x=-1$ with $x'>0$. Indeed,
+while $x'>1$ the required time displacement is at most the initial
+$|x+1|$. Bounded speed in a neighborhood keeps the orbit there for
+this displacement if the original visit is close enough. The shift tends
+to zero with the distance to the target. Select crossings recursively
+closer to this same target and later than the previous one, with
+$z_H<1$ and $T_j>e^j/c_0$. This gives both clock estimates.
+
+At the target $d_*=48/25$, $\Delta_*=d_*^2$, $U_*=(0,0,0,\pm3/2)$,
+$N_*=\sigma_*=0$ and $A_{\chi,*}=25/8$.
+Formula \eqref{eq:boundary} therefore gives the two limits
+\[
+  \frac{\pm3/2}{(25/8)d_*^2},\qquad \frac{\pm3/2}{d_*^2}.
+\]
+Continuity proves eventual regularity. Neither the primitive reconstruction
+nor the observation matrices themselves were evaluated at $a=0$.
+\end{proof}

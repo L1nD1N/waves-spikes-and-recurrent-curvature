@@ -1,0 +1,18 @@
+{
+  "scope": "Small Init control only. No project export is modified.",
+  "original": {
+    "exit": 0,
+    "export_sha256": "18944481f9e942a1a6407b0ab19086f363ad8713a6584b0a86e0ed9ba4ac6da0",
+    "diagnostic_fragment": ""
+  },
+  "proof_replaced_by_its_statement": {
+    "exit": 101,
+    "export_sha256": "f5051000efbb2df62b28d71e9f4cc1b361bd66071fb8a6ac6d121063dcb3b38a",
+    "diagnostic_fragment": "self.def_eq(u, v)"
+  },
+  "choice_disallowed": {
+    "exit": 1,
+    "export_sha256": "18944481f9e942a1a6407b0ab19086f363ad8713a6584b0a86e0ed9ba4ac6da0",
+    "diagnostic_fragment": "unpermitted axiom \"Classical.choice\""
+  }
+}

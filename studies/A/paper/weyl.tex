@@ -1,0 +1,114 @@
+\section{Two measurements using only the metric}\label{sec:curvature}
+\subsection{The curvature clock}
+We use signature $(-+++)$ and
+$R^\alpha{}_{\beta\mu\nu}=\partial_\mu\Gamma^\alpha_{\nu\beta}
+-\partial_\nu\Gamma^\alpha_{\mu\beta}+\cdots$.
+Let $\N=e^{\beta-(P+s)/2}$ be the areal lapse in $s$. In an orthonormal
+frame define
+$\mathsf E_{ij}=\N^2 C_{i0j0}$ and
+$\mathsf B_{ij}=\N^2\epsilon_i{}^{kl}C_{klj0}/2$, with $\epsilon_{123}=1$.
+Choose the oriented four-volume with $\epsilon_{0123}=-1$ in this frame
+for the dual below. With Frobenius contraction denoted by a dot put
+\begin{equation}\label{eq:weyldef}
+ \begin{split}
+ F_c&=\N^4\K=8(\mathsf E\cdot\mathsf E-\mathsf B\cdot\mathsf B),\\
+ L_2&=\frac{16\mathsf E\cdot\mathsf B}{F_c},\qquad
+ L_3=\frac{\im\tr[(\mathsf E+\ii\mathsf B)^3]}{F_c^{3/2}} .
+ \end{split}
+\end{equation}
+All powers of $\N$ cancel in the ratios. For the cubic formula, the
+six-dimensional bivector representation in the pairs
+$(e_j\wedge e_0,e_k\wedge e_l)$, $(j,k,l)$ cyclic, has all-lowered blocks
+$\N^{-2}\left(\begin{smallmatrix}\mathsf E&\mathsf B\\
+\mathsf B&-\mathsf E\end{smallmatrix}\right)$. Raising the last pair
+negates the first column of blocks. On the complex space determined by
+the Hodge star with a fixed sign, the resulting matrix is
+$-\N^{-2}(\mathsf E+\ii\mathsf B)$. Oriented frame changes act by
+similarity. Reversing the orientation flips the signed signals together.
+
+On any homogeneous spacetime where \eqref{eq:xi} is defined, $\Xi_j=0$.
+Its first variation thus annihilates both arbitrary infinitesimal
+diffeomorphisms and tangents to smooth homogeneous families. On a
+homogeneous slice the pullback of this covector variation is the
+spatial differential of
+\begin{equation}\label{eq:A}
+ \A_j=\delta L_j-\frac{(L_j)_u}{\ell_u}\,\delta\ell,\qquad
+ \delta\ell=\frac{\delta F_c}{F_c}-4\delta\log\N ,
+\end{equation}
+where we give the complex coefficient, suppressing the common phase.
+Indeed terms varying the projection coefficient multiply the background
+$\dd\ell$, normal to the slice. Also $\delta\Xi_j$ is orthogonal to
+$\dd\ell$ by differentiating the orthogonality identity. The same
+formula for $\A_j$ follows by following the perturbed curvature level
+to first order. Its values at opposite phases differ by twice the
+corresponding real amplitude. A shift of both phases by infinitesimal
+amounts adds nothing since the unperturbed spatial derivative vanishes.
+To align the phases between cuts we use the normals to the background
+homogeneous slices, which keep $\zeta$ fixed. These slices are
+intrinsically determined near the cuts. The alignment through the
+intervening times uses the homogeneous foliation, including where the
+clock is singular.
+
+Writing $d_\K=|\dd\ell|$ on the background, we obtain the peak ratio
+\begin{equation}\label{eq:grad}
+   \frac{\sup|\delta\Xi_j|}{d_\K}
+      =\frac{\kappa c\,|\A_j|}{(1-\sigma^2)|\ell_u|}
+      =\frac{z\,|\A_j|}{|\partial_t\ell|}.
+\end{equation}
+Indeed quotient arclength on a $u$-slice is
+$\N\sqrt{1-\sigma^2}\,\dd\theta/c$ and
+$d_\K=\sqrt{1-\sigma^2}|\ell_u|/\N$.
+The last equality uses $t_u=ce^t/(1-\sigma^2)$ exactly.
+We never divide by a background pseudoscalar or use the curvature
+clock to propagate across the transition.
+
+\subsection{Finite-frequency formulas on the reference metric}
+Use the mode \eqref{eq:pure} with $V=-Y_m/C_m$. This agrees with
+\eqref{eq:elementary} for $m=3/2$. Let $a=v=1-mT$, $H=mS$ and set
+$(j,b,d)=((1-a^2-H^2)/4,(a-1)/2,-(a+1)/2)$ locally in this calculation.
+The background electric and magnetic matrices are diagonal, with entries
+\begin{equation}\label{eq:eb}
+ \begin{split}
+ E_c(a,H)&=(-j-H^2/2,\ b(j+d)+H^2/2,\ d(j+b)-H^2/2),\\
+ B_c(a,H)&=\tfrac H2(b-d,\ j-2b+d,\ b-j).
+ \end{split}
+\end{equation}
+Only diagonal perturbations enter the traces at first order. With
+$v_0=(0,1,-1)$ the needed variations are exactly
+\begin{equation}\label{eq:dEB}
+ \begin{split}
+ \delta E_c&=(E_c)_a\dot p+(E_c)_H H_1+\tfrac12 z^2 p\,v_0,\\
+ \delta B_c&=(B_c)_a\dot p+(B_c)_H H_1-\tfrac12 z\rho\,v_0,\qquad
+ 4\delta\log\N=-2p .
+ \end{split}
+\end{equation}
+Here are details of the spatial terms. At zero twist choose
+$G=H_c=0$ and use the frame dual to
+\[
+  \N\dd t,\quad \N e^t\dd\zeta,\quad
+  e^{(P-t)/2}(\dd y+Q\dd v),\quad e^{(-P-t)/2}\dd v .
+\]
+Off the reference write $D_x=e^{-t}\partial_\zeta$,
+$u_x=D_xP/2,\ n_x=D_x\log\N,\ r_Q=e^P Q_t/2$ and $H=e^P D_x Q$.
+The spatial brackets multiplied by $\N$ are
+$-u_x e_2,\ u_x e_3-H e_2,\ 0$ in order $(12,13,23)$.
+The Koszul formula gives the spatial Ricci diagonal times $\N^2$ as
+\[
+ (-2u_x^2-H^2/2,\ H^2/2-D_xu_x+n_xu_x,\
+                      -H^2/2+D_xu_x-n_xu_x).
+\]
+With the sign $k=\tfrac12\mathcal L_{e_0}g_{\rm space}$, the diagonal
+of $\N k$ is $(j,b,d)$ up to terms quadratic in $u_x,r_Q$, and its only
+off-diagonal pair is $(\N k)_{23}=r_Q$. Add
+$(\tr k)k-k^2$ to the spatial Ricci tensor for the electric part.
+The magnetic part is the spatial curl
+$\epsilon_i{}^{kl}\nabla_k k_{lj}$. Substituting the same brackets
+gives the scaled magnetic diagonal
+\[
+ B_c+\left(-2u_xr_Q,\ (u_x+n_x)r_Q-D_x r_Q,\
+                           (u_x-n_x)r_Q+D_x r_Q\right)
+\]
+to first order. The three fields $u_x,n_x,r_Q$ vanish at the reference.
+The spatial derivatives give precisely the last terms of
+\eqref{eq:dEB}. Finally $\delta\log\N=b_{\rm lapse}-p/2=-p/2$ since
+the variation of $\beta$ vanishes for this mode.

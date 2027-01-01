@@ -1,0 +1,96 @@
+\section{A spatial signal at the center}\label{sec:crest}
+The orbit metric divided by its area is a map to the hyperbolic plane
+with metric $\dd P^2+e^{2P}\dd Q^2$. The orthogonal horizontal lifts
+of $D,E$ have equal absolute lengths. The first is fixed by $\dd s$
+and $Ds=1$, the second by the base orientation. Define
+\begin{equation}\label{eq:obs}
+ \begin{split}
+ \chi&=\log[-g^{-1}(\dd s,\dd s)]=s-2\beta+P,\qquad
+ \phi=\tfrac12\big[(1+X)^2+Y^2+Z^2+W^2\big],\\
+ \I&=E\phi-\frac{D\phi}{D\chi}E\chi .
+ \end{split}
+\end{equation}
+Constant changes of Killing basis add a constant to $s$ and act by
+isometries of the shape metric. Thus the scalars use the symmetry
+planes intrinsically. Only the sign of the spatial derivative requires
+a base orientation. We use $\I$ only where $D\chi\ne0$.
+A constant metric rescaling adds a constant to
+$\chi$. Now
+\[
+ D\chi=4+X-2M=2+X+(|U|^2-N)/2,\qquad
+ E\chi=Z+U\cdot JU/2 .
+\]
+On the homogeneous background $E\chi=-\sigma D\chi$ by
+\eqref{eq:bridge} and the constraint. Moreover $D\chi\ge1$ for $N\le1$.
+Both $\chi$ and $\phi$ depend on $u$ alone, so $\I=0$.
+
+For the variation, the terms with time derivatives of the variations
+cancel, as do the two variations of the spatial speed. In the
+representative of \eqref{eq:aug} the result, with matched phase, is
+\begin{equation}\label{eq:obsvar}
+  \delta\I=\ii\kappa c
+    \left[f_X+U\cdot f-\frac{\phi_u}{\chi_u}(p-2b)\right].
+\end{equation}
+The formula also follows by subtracting an infinitesimal time
+translation from both scalars at fixed $\chi$. In particular the
+coefficient is unchanged by a spatial relabeling.
+
+Take $U_0=0$ in \eqref{eq:Hmatrix}, temporarily with arbitrary transverse
+solution $V$. Put $D_V=mTV-\dot V$. Then
+\begin{equation}\label{eq:pure}
+ p=-SV,\quad \dot p=S D_V,\quad
+ w=(mV-T\dot V)/z,\quad \rho=zTV,\quad H_1=T D_V,\quad b=0 .
+\end{equation}
+In particular $\delta\phi=\dot p$, $\phi_t=-m^2S^2$ on the reference.
+At $t=0$ the sine coefficient (negative imaginary part) of
+\eqref{eq:obsvar} is exactly
+\begin{equation}\label{eq:sine}
+ \I_{\sin}^*(0)=\kappa
+      \left(\dot V(\kappa)+\frac{m^2 V(\kappa)}{2+m^2/2}\right).
+\end{equation}
+Here $\dot V(z)=-z\partial_z V(z)$. For the choice $Y_m$ this is
+asymptotic to $-C_m(m+2m^2/(4+m^2))\kappa^{1-m}$.
+At fixed incoming $z_i>0$ the initial states have bounded nonzero
+norm as $\kappa\to0$ since the limiting transverse pair is
+$(mV+\dot V,-V)$ evaluated at $z_i$, which cannot be zero by uniqueness.
+This yields a threshold at $m=1$ for this family and normalization.
+For the corresponding actual return, impose the same coordinates
+\eqref{eq:cut} at entry. On $z_i$ fixed and $\kappa=z_i e^{-L}$ the
+error in \eqref{eq:sine} is $\mathcal E_L$ by
+\eqref{eq:cutinv}, \eqref{eq:energy} and \eqref{eq:obsvar}.
+Taking $L$ sufficiently slowly makes this $o(\kappa^{1-m})$ on any
+given compact $m$-range.
+
+\begin{proof}[Proof of Theorem~\ref{th:gain}]
+For $m=3/2$ use the elementary solution
+\begin{equation}\label{eq:elementary}
+ V(z)=\frac{\cos z+z\sin z}{z\sqrt z},\qquad
+ \dot V=\tfrac32 V-\sqrt z\cos z .
+\end{equation}
+Direct differentiation gives the scalar equation. Take $z_i=1$.
+At entry $|V(1)|\le2$, $|\dot V(1)|\le4$ and $V(1)^2\ge1$.
+The input $(p,\dot p,w,\rho)$ therefore has sup norm at most seven
+and at least $1/2$, using $p^2+\rho^2=V(1)^2$ there. On the interior
+declare \eqref{eq:cut} to equal this input. The corresponding augmented
+input differs from the reference by $\mathcal E_L$. Equation
+\eqref{eq:sine} gives
+\[
+  \sqrt{\kappa}\,\I_{\sin}^*(0)
+     =\tfrac{111}{50}(\cos\kappa+\kappa\sin\kappa)-\kappa^2\cos\kappa .
+\]
+This proves the first limit with the comparison just obtained.
+
+Use exactly the same canonical data on the incoming free Kasner system.
+Its longitudinal equation has
+$\partial_t(\dot p^2+z^2p^2)=-2z^2p^2$. The initial pair is bounded by
+$2S(-L),7S(-L)$ componentwise. Since $\phi$ is constant along this
+free background, at the central time
+\[
+  |\I_{\sin}^{\fr}(0)|=\kappa(1+m)|\dot p(0)|
+  \le \kappa(1+m)\sqrt{53}\,S(-L)
+  \le5\sqrt{53}\,\kappa^{5/2}.
+\]
+In this comparison the transverse data are allowed to be nonzero.
+They feed the longitudinal equation in \eqref{eq:wall} through the
+curvature potential. The comparison free equation lacks that coupling.
+\end{proof}

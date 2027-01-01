@@ -1,0 +1,8 @@
+{
+  "start_utc": "2026-12-31T19:10:20.959765+00:00",
+  "threads": 3,
+  "project_build_initially_absent": true,
+  "command": "lake --no-ansi build Transition",
+  "exit": 0,
+  "end_utc": "2026-12-31T19:15:08.416349+00:00"
+}

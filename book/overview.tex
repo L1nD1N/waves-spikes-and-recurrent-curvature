@@ -1,0 +1,319 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=26mm,top=27mm,bottom=28mm,headheight=14pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,xcolor,tikz,fancyhdr}
+\definecolor{ink}{RGB}{17,45,68}
+\definecolor{green}{RGB}{1,99,104}
+\definecolor{ice}{RGB}{196,233,229}
+\definecolor{gold}{RGB}{220,150,92}
+\definecolor{paper}{RGB}{237,246,245}
+\definecolor{tone}{RGB}{70,90,105}
+\usepackage[colorlinks=true,urlcolor=green,linkcolor=green,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Waves, spikes and recurrent curvature},
+pdfsubject={Four studies of vacuum spacetimes with two spatial symmetries},
+pdfauthor={L1nD1N and OpenAI Codex (AI co-author)}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.055}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{Waves, spikes and recurrent curvature}}
+\fancyhead[R]{\small\color{ink}Introduction}
+\fancyfoot[C]{\small\color{tone}\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\KK}{\mathcal K}
+\newcommand{\VI}{\mathrm{VI}_{-1/9}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\heading}[2]{\pdfbookmark[1]{#2}{#1}%
+{\color{green}\sffamily\bfseries\small #1\par}\vspace{2pt}
+{\color{ink}\sffamily\bfseries\LARGE #2\par}\vspace{6pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\color{ink}\sffamily\large\bfseries #1\par}\nobreak}
+\newcommand{\study}[4]{\par\vspace{3pt}
+{\color{green}\sffamily\small\bfseries PART #1\hfill #2\par}
+{\color{ink}\sffamily\large\bfseries #3\par}
+#4\par}
+\newcommand{\note}[1]{\par\begingroup\setlength{\fboxsep}{10pt}%
+\colorbox{paper}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\endgroup\par}
+\begin{document}
+\pagenumbering{roman}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+\fill[ink] (current page.south west) rectangle (current page.north east);
+\begin{scope}[shift={(current page.south west)},x=1mm,y=1mm]
+\draw[ice!34!ink,line width=.35pt] (26,263)--(184,263);
+\draw[ice!34!ink,line width=.35pt] (26,47)--(184,47);
+\draw[ice!25!ink,line width=.35pt] (26,105)--(184,105);
+\foreach \x in {0,1,-1}{
+ \draw[ice!30!ink,line width=.4pt,dashed] ({105+32*\x},66)--({105+32*\x},145);}
+\input{profiles}
+\end{scope}
+\end{tikzpicture}
+{\color{ice}\sffamily\small VACUUM COSMOLOGY\hfill COLLECTED STUDIES\quad A--D\par}
+\vspace*{17mm}
+{\sffamily\bfseries\color{white}\fontsize{33}{38}\selectfont
+Waves, spikes and\\recurrent curvature\par}
+\vspace{4mm}
+{\sffamily\color{ice}\fontsize{16}{21}\selectfont
+Four studies of vacuum spacetimes\\with two spatial symmetries\par}
+\vspace{10mm}
+{\large\color{white}L1nD1N and OpenAI Codex (AI co-author)\par}
+\vfill
+{\small\color{ice}Limiting curvature profiles of Part D, Theorem 8\par}
+\vspace{5mm}
+{\sffamily\small\color{white}Research manuscripts\hfill 1 January 2027\par}
+\clearpage
+\heading{01}{The question and the four studies}
+What remains of an oscillatory approach to a spacelike singularity when
+a vacuum spacetime is allowed to vary from place to place? We retain
+two commuting spacelike Killing fields and a nonzero twist. In the
+remaining spatial direction an initially small difference can be
+transported across a curvature transition, concentrated on a short
+interval or amplified over a long sequence of returns.
+
+The four studies use complementary measurements. Parts A, B and D share
+a sequence of events on a homogeneous seed. Part C supplies a nonlinear
+analysis of spatial structure for other carefully specified initial data.
+The next pages give the common statement and its proof.
+
+\study{A}{29 pages}{One curvature transition}
+{What does one transition do to an incident wave? A constrained
+four-component transfer law separates the effect of the transition
+from propagation in the neighboring Kasner regimes. The estimate is
+weighted in frequency. Each experiment has its own incoming data.}
+
+\study{B}{16 pages}{One wave through many transitions}
+{What happens if the wave is launched only once? An exact volume
+identity for the linear transport follows a fixed group frequency
+through the intervening evolution. For almost every input there is
+growth even at points specified in advance on the return slices.}
+
+\study{C}{41 pages}{Formation and resolution of vacuum spikes}
+{Can a sharp spatial change be measured intrinsically? Proper length
+and curvature gradients distinguish two regimes. A moving zero persists
+through a twist pulse in one. In the other a contrast develops on a
+curvature scale and disappears on a common arc. The time windows are finite.}
+
+\study{D}{31 pages}{Dense Kasner capture and loss of recurrence}
+{Must every nearby solution keep changing curvature sign in the same
+region? At the specified reference data it need not. A single Kasner
+saddle has a dense basin of measure zero. The resulting exact deformations
+and a separate localization argument give arbitrarily close data with
+different late behavior.}
+
+\vfill
+{\footnotesize\color{tone}The four headings above link to the articles in the collected PDF.
+Original article pagination and theorem numbers are retained. The labels A--D
+on the pages below identify the articles.}
+\clearpage
+\heading{02}{A common sequence of returns}
+Consider the expanding exceptional Bianchi $\VI$ backgrounds of B
+and D. Write $p$ for a point in the positive ratio chart and
+$(x,z_H,r,b_H,n,a)$ for the state at Hubble time $\tau$, increasing
+towards the past. The volume statements use Lebesgue measure in
+$(z_H/a,b_H/a,n/a,r/a)$, with $a,r>0$. Put $d=2-z_H$.
+
+\sub{Common-return proposition}
+For almost every $p$ there is a strictly increasing sequence
+$T_j\to\infty$ of transverse crossings of $x=-1$ with $x'>0$
+approaching one of
+\[
+ q_\pm=(-1,2/25,0,0,\pm12\sqrt3/25,0).
+\]
+The following conclusions hold on this same sequence.
+
+\textbf{A.} Orient $(b_H,n)$ once by the limiting sign. Fix the
+basis supplied by the single-passage theorem at strength $3/2$.
+For each error tolerance and each sufficiently large fixed window
+length $L$, all sufficiently late centers admit A's all-frequency
+comparison. It holds also for any prescribed normalized evolution
+satisfying the visit and clock hypotheses of A. The threshold may
+depend on $L$.
+
+\textbf{B.} Fix a nonzero group wave number $k$, a finite launch
+time $\tau_0$ and a sequence of observation points. For almost every
+input in $\mathbb C^4$, one constrained linear solution exhibits the
+simultaneous growth in B at the times $T_j$. In particular its real
+four-component measurement tends to infinity in norm and is eventually
+bounded below by $C\sqrt{T_j}/j^\alpha$ for each $\alpha>1/4$.
+The null set of inputs may depend on the choices made before the input.
+
+\textbf{D.} For every real deformation parameter $\epsilon$, the
+Kretschmann scalar $\KK$ of the exact family $g_{p,\epsilon}$ tends
+to $-\infty$ along $T_j$, uniformly on each fixed group half-line
+$\xi\ge l$. A separate sequence $S_j\to\infty$ gives $+\infty$.
+For $\epsilon\ne0$, the differentials of $\KK$ and the oriented dual
+contraction are independent on the late negative samples. The same
+seed admits the approximants on the next page.
+
+\sub{Matching the labels}
+The tilted spatial argument of the point measurement in B must be
+$\theta_j=\xi_j+\Phi(T_j)$ for the group label $\xi_j$ used in D, where
+\[
+ \Phi(\tau)=\int_0^\tau \frac{a(v)^2}{d(v)}\,\dd v,\qquad
+ s-\theta=\int_0^\tau\frac{d(v)^2-a(v)^2}{d(v)}\,\dd v .
+\]
+The clocks in A are normalized separately. In B the change in phase is
+$e^{ik\theta_j}e^{-ik(\Phi(T_j)-\Phi(\tau_0))}=e^{ik(\xi_j+\Phi(\tau_0))}$.
+The shared times are
+parameters from the seed. They carry over to the exact family in its
+inherited chart. They need not be equal readings of proper time or
+crossings of a shear section for the perturbed fields.
+\clearpage
+\heading{03}{Two orders of observation}
+Arbitrarily close agreement at any fixed finite list of return times
+can coexist with unbounded discrepancies later.
+Here is a precise statement for the global family on the quotient line
+in D, Theorem 1(i)--(ii).
+
+\sub{An order-of-limits corollary}
+There are positive-chart seeds $p_i\ne p$ tending to $p$, captured
+by the same point $q_*=(0,\sqrt3,0,0,0,0)$. Take any real
+$\epsilon_i\to\epsilon$ and any positions $\xi_j$ bounded below
+eventually. Fix a nonzero twist $\kappa$. Use the initial Hubble
+scale $\HH_p(0)=|\kappa|/(2\sqrt3\,r_p(0))$ and the corresponding scale
+for each $p_i$. The reduced launch fields converge smoothly on every
+compact interval of the group coordinate. Put
+\[
+ M_{ij}=\KK[g_{p_i,\epsilon_i}](T_j,\xi_j),\qquad
+ M_j=\KK[g_{p,\epsilon}](T_j,\xi_j).
+\]
+The first inner limit below is the finite number $M_j$. The second
+inner limit is $+\infty$ for each fixed $i$. Thus in the extended reals
+\note{\vspace{-2pt}\[
+ \lim_{j\to\infty}\lim_{i\to\infty}M_{ij}=-\infty,
+ \qquad
+ \lim_{i\to\infty}\lim_{j\to\infty}M_{ij}=+\infty .
+\]\vspace{-10pt}}
+Both assertions hold in particular for $\epsilon_i=\epsilon\ne0$.
+There is no uniform settling time in $i$ and no conclusion about an
+arbitrary diagonal $i=i(j)$.
+
+\sub{Proof of the joint assertions}
+Take the return witnesses in D's reduced curvature alternative.
+The sign change $(b_H,n)\mapsto(-b_H,-n)$ preserves both constraints.
+The oriented value of $n$ tends to the positive target and the
+quantity $|d-48/25|+a+r^2$ tends to zero. This supplies A's smallness
+condition after the tolerance and length are fixed. Apply its existence
+and prescribed-evolution clauses separately. For B apply the augmented
+growth and real-event estimates to these same returns. Intersect the two
+full-measure input sets. The real-event estimate holds for every
+realization of the chosen input, so it applies to the single solution
+from the augmented estimate.
+
+For D, the finite-time orbit is continuous in the seed. The potential
+height is an exponential of a finite-time integral with continuous
+integrand. The ratio $b_H/a$ is regular at each finite time, and the
+positive area margin keeps the curvature formula smooth there.
+The additive constant in D's lapse formula, $2\log\HH_p(0)$,
+varies continuously since $r_p(0)>0$.
+This proves $M_{ij}\to M_j$ at fixed $j$. The negative return limit
+and each captured positive tail now give the two displayed limits.
+A common onset of positivity would force $M_j\ge0$ at every sufficiently
+late fixed return, contradicting $M_j\to-\infty$.
+\hfill$\square$
+\clearpage
+\heading{04}{Where the spike analysis enters}
+Part C asks what a local spatial difference actually looks like.
+Retain two commuting Killing fields and write $s$ for negative log
+area and $\theta$ for the normal label. In the notation of C and D,
+$D=\partial_s|_\theta$ and $E=c\partial_\theta|_s$. Take
+$U=(X,Y,Z,W)$ in this order.
+
+\sub{An exact equation-level connection}
+At each point of the areal strip of every exact deformed seed in D,
+the equations used in C take the form
+\[
+\begin{aligned}
+ DX &= EZ+\tfrac12 NX+Y^2-W^2,\\
+ DW &= EY+(\tfrac12 N+X)W-ZY,\\
+ DN &= (2-\tfrac12|U|^2+\tfrac12 N)N,\\
+ Dc &= (\tfrac12 N-1)c.
+\end{aligned}
+\]
+Indeed the first and fourth field components give the first two
+rows. Differentiating $N=e^{2\mu}$ and $c=e^{\log c}$ gives the
+last two. The spatial derivatives remain in these identities.
+This is the input to the local modulation calculation of C.
+Additional hypotheses on a whole spatial interval are essential to
+deduce a spike. We do not infer them from the identities.
+
+\sub{Two experiments in C}
+In Theorem 2 the zero of a spatial component moves, and the proper
+length between two invariant readings has different slopes before
+and after a large twist pulse. It tends to zero while still covering
+many curvature radii. The scalar reflection law $m\mapsto 4/m$ is
+classical. Tracking the error and the length on a common curvature
+level is the issue here.
+
+Theorem 3 uses a different range of incoming speeds. A pulse of the
+twist and a subsequent turn of the polarization are separated by a
+growing interval. A transverse contrast contracts to the scale of
+curvature, then disappears uniformly on a spatial arc. Corollary 10
+checks the change along one freely falling observer. The estimates
+hold on a normalized open ball for increasingly long finite intervals.
+Changing the delay changes the data.
+
+\sub{Two distinct localizations in D}
+The two cover curves are the limiting normalized curvature readings
+of D, Theorem 8, over $-2.44\le u\le2.44$. The center escapes to
+$\xi=-\infty$ in group coordinates. Theorem 9 uses a different
+construction, with independent weighted trace choices and one central
+timelike geodesic in a narrowing cone. Neither construction converts
+the two finite experiments of C into infinitely many spikes at a fixed
+spatial position.
+\clearpage
+\heading{05}{What stability means here}
+\sub{A negative answer with specified quantifiers}
+Fix one of the reference solutions in D, Theorem 1, and a bounded
+observation interval of area-normal labels. Can all sufficiently
+small allowed changes of initial data preserve both signs arbitrarily
+late on that interval?
+
+\textbf{No.} D, Theorem 7, selects approximants with control of the
+entire propagation integral. The changes are supported in one compact
+interval of the spatial quotient. They tend to zero in every fixed
+$C^k$ and finite Sobolev norm of the differences. Their developments
+agree with settling solutions on the prescribed band. Each eventually
+has positive Kretschmann scalar there. The reference has negative and
+positive readings on two distinct sequences of late times.
+
+A statement about most perturbations would need a separate definition
+of typicality and additional estimates. The almost-everywhere results
+here concern finite-dimensional spaces. An infinite family of freely
+chosen trace coefficients alone does not give an open neighborhood of
+ordinary Cauchy data.
+
+\sub{What cannot be inferred}
+The wave that grows in B is a solution of a linearized equation. The
+deformations and captured approximants in D are exact solutions.
+No result here identifies that wave with a tangent to this particular
+family or proves that it causes capture. Escape of curvature on a
+local region also does not determine visibility at null infinity or
+extendibility of a maximal development.
+
+The
+\href{https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/390.md}{six vacuum collapse preprints},
+especially Part V, describe a related claim of stable alternating
+curvature on selected geodesics. Its tracked core has four independent
+natural scalar differentials at an event. In a regular two-Killing
+region these differentials annihilate two independent vectors and
+have rank at most two. The comparison is local. No step above uses
+the preprints as hypotheses.
+
+\sub{Proof record and attribution}
+The accompanying Lean file \texttt{Common.lean} proves the joint
+statements for the reduced equations. The metric dictionary, long-time
+estimates of C, fixed support and the cone argument in D retain their
+written proofs. Each article has a separate verification record.
+
+{\small L1nD1N directed the project. OpenAI Codex (AI co-author) and its
+parallel agents developed the proofs, code, manuscripts and this synthesis.
+Gemini Neon contributed to the studies as recorded in their credits.
+Claude Opus 5.6 contributed to the original single-transition study.
+These are research manuscripts with internal checks. Original text
+and diagrams are licensed under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+Original code is licensed under MIT. Source notices accompany this volume.}
+\end{document}

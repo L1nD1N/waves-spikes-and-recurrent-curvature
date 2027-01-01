@@ -1,0 +1,6 @@
+Full audit
+axiom propext
+axiom Quot.sound
+axiom Classical.choice
+roots 407, transitive closure 55653
+PASS: empty kernel accepted and matched 55653 declarations

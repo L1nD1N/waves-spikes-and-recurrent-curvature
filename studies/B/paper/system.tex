@@ -1,0 +1,143 @@
+\section{Background and reduced equations}\label{sec:system}
+\subsection{The exceptional flow}
+
+We use the Hubble normalization of \cite{lu,spacetime,wave} with
+$(x,z_H,r,b_H,n,a)=(\Sigma_1,\Sigma_3,R_1,R_3,N_-,A)$ and time directed
+to the past. Set $\rho=n^2+a^2$, $d=2-z_H$ and $\Delta=d^2-a^2$.
+A prime means $\dd/\dd\tau$. The vacuum equations read
+\begin{equation}\label{eq:flow}
+\begin{aligned}
+ x'&=2\rho x-6b_H^2+8n^2,&
+ z_H'&=2\rho z_H+6r^2-4n^2-3a^2,\\
+ r'&=(2\rho-x-2z_H)r,&
+ b_H'&=(2\rho+2x+z_H)b_H-4na,\\
+ n'&=-2(1-\rho+x)n+3b_Ha,&
+ a'&=(2\rho-d)a .
+\end{aligned}
+\end{equation}
+The two invariant constraints are
+\begin{equation}\label{eq:constraints}
+ x^2+xz_H+z_H^2+3(r^2+b_H^2+n^2+a^2)=3,\qquad
+ xa+2b_Hn=0 .
+\end{equation}
+For a ratio vector $(y_1,y_2,y_3,y_4)$ put $h_0=-2y_2y_3$ and
+\[
+ a=\left(1+(h_0^2+h_0y_1+y_1^2)/3+y_2^2+y_3^2+y_4^2\right)^{-1/2}.
+\]
+The state is $a(h_0,y_1,y_4,y_2,y_3,1)$. The vector field is polynomial
+on a compact invariant set. The factors $a,r$ stay positive at finite
+times if positive initially. On this interior,
+\begin{equation}\label{eq:delta}
+ d\mp a=\tfrac14(d\mp a)^2+
+ \tfrac13(x+z_H/2\mp3a/2)^2+r^2+(b_H\mp n)^2>0 .
+\end{equation}
+This follows by expansion using both constraints. In particular
+$0<a/d<1$. We will use the two derivatives
+\begin{equation}\label{eq:dprime}
+ d'=2\rho d-a^2-6r^2,\qquad
+ \Delta'=4\rho\Delta-12dr^2 .
+\end{equation}
+
+\subsection{Local vacuum equations with a marked plane}
+
+We recall the areal formulation to specify the geometric content of the
+linear system. These local equations follow from
+\cite[Sec.~2, (1), (6)--(12)]{iw} and the reduction in \cite{wave}.
+No periodicity of the remaining spatial direction is imposed.
+Set $R=e^{-s}$ and take $\theta$ constant along the area normals.
+Choose temporal gauge for the plane connection, and choose a constant
+basis of its two generators in which the first twist vanishes. The metric
+and the two connection quadratures in these conventions are
+\begin{equation}\label{eq:metric}
+\begin{split}
+ g={}&e^{2(\nu-U_0)}(-\alpha\,\dd R^2+\dd\theta^2)\\
+     &+R e^P\big[\dd y+Q\,\dd v+(G_c+QH_c)\,\dd\theta\big]^2
+          +R e^{-P}(\dd v+H_c\,\dd\theta)^2,\\
+ U_0={}&(P-s)/2,\quad \beta=\nu+\tfrac12\log\alpha,\qquad
+ (H_c)_R=\frac{K e^{2\beta}}{\sqrt\alpha\, R^3},\quad
+ (G_c)_R=-Q(H_c)_R .
+\end{split}
+\end{equation}
+Here $K\ne0$ stays fixed under perturbation. Direct inversion on the base
+gives $\chi=P+3s-2\mu+2\log|K|$ with $\mu=\log|K|+\beta+s$.
+Use
+\[
+ \begin{gathered}
+ c=R\sqrt\alpha,\qquad D=\partial_s,\qquad E=c\partial_\theta|_s,\qquad N=e^{2\mu},\\
+ U=(X,Y,Z,W)=(DP-1,e^P DQ,EP,e^P EQ).
+ \end{gathered}
+\]
+Thus $D=\nabla s/g^{-1}(\dd s,\dd s)$ on the base. Write
+$JU=(Z,W,X,Y)$, $\lambda=N/2-1$ and $M=1-U\cdot U/4+N/4$.
+Dots between vectors denote the bilinear pairing, also over $\C$.
+The reduced vacuum equations become
+\begin{align}
+ DU&=J EU+F,\qquad D\log c=\lambda,\quad D\mu=M,\label{eq:red}\\
+ F&=\big(\tfrac N2X+Y^2-W^2,\;(\lambda-X)Y+ZW,\;
+                \lambda Z,\;(\tfrac N2+X)W-ZY\big),\notag\\
+ 0&=\mathcal C=E\mu+\tfrac14U\cdot JU.\label{eq:momentum}
+\end{align}
+In particular the two second-order equations give the first two
+components of \eqref{eq:red} upon using $D=-R\partial_R$. The last
+two use $[D,E]=\lambda E$. The first-order equations for $\alpha,\beta$
+give the other rows. To reconstruct, evolve $DP=1+X$ and $DQ=e^{-P}Y$.
+The defects $Z_0=EP-Z$ and $W_0=e^PEQ-W$ satisfy
+\[
+ DZ_0=\lambda Z_0,\qquad DW_0=(N/2+X)W_0-YZ_0 .
+\]
+Since $U\cdot JF=(N-1)U\cdot JU/2$ and $EN=2NE\mu$, one also has
+$D\mathcal C=(N-1)\mathcal C$. The initial three constraints therefore
+suffice. The connection quadratures leave only choices of fiber origins
+on the initial graph.
+
+\subsection{One logarithmic coordinate for the entire evolution}
+
+Write $\HH$ for the Hubble factor, with $(\log\HH)'=3-2\rho$.
+Normalize $\HH(0)=1$. In the homogeneous chart of \cite{wave} let
+$w_g$ be the group parameter and set $\xi=a(0)w_g$. This is the logarithm
+of the determinant of the plane action. With the spatial origin fixed,
+\begin{equation}\label{eq:group}
+  g_{\rm base}=\HH^{-2}(-\dd\tau^2+a^{-2}\dd\xi^2),\quad
+  s=\xi+\int_0^\tau d\,\dd t,\quad
+  \theta=\xi+\Phi(\tau),\quad \Phi'=a^2/d,\quad \Phi(0)=0 .
+\end{equation}
+Indeed, the frame coefficient $C_g$ of \cite{wave} satisfies
+$a(0)C_g=\HH a$. The plane area is $e^{-\xi}/(P_g Q_g)$ with
+$(\log P_g)'=1+x$ and $(\log Q_g)'=1-x-z_H$. Thus $s'=d$ at fixed
+$\xi$, and the displayed choice of $\theta$ makes its gradient orthogonal
+to that of $s$. In particular $-g^{-1}(\dd s,\dd s)=\HH^2\Delta$.
+Set
+\begin{equation}\label{eq:time}
+ u=s-\theta,\qquad \gamma=\frac{\dd u}{\dd\tau}=\frac{\Delta}{d},
+ \qquad \sigma=\frac ad,\quad L_0=1-\sigma^2,\quad
+ \dot\Phi=\frac{\sigma^2}{L_0}.
+\end{equation}
+Hereafter a dot above a field denotes $\partial_u$ at fixed $\theta$.
+One has $D=\partial_u$, $E=c(\partial_\theta|_u-\partial_u)$ and
+$c=\sigma$ on the background. The rescaling of the areal spatial coordinate
+sets the tilt parameter $h$ of \cite{wave} to one once and for all.
+
+For clarity, the homogeneous substitution of \cite{wave} in this
+normalization is
+\begin{equation}\label{eq:bridge}
+ U=\frac{2}{\Delta}
+ \begin{pmatrix}
+ -d(1+x)+2a^2\\ \sqrt3\,(d b_H-a n)\\ a(1+x-2d)\\
+ \sqrt3\,(d n-a b_H)
+ \end{pmatrix},
+ \qquad N=\frac{12r^2}{\Delta},\qquad Z=-\sigma(X+4).
+\end{equation}
+The derivatives at fixed $u$ satisfy
+$P_\theta=-3$ and $e^P Q_\theta=W/c+Y$.
+In particular $U,\mu,c$ depend on $u$ alone, although $P,Q$ generally
+vary along the slice. Substitution of \eqref{eq:bridge} into
+\eqref{eq:flow}--\eqref{eq:constraints}, with $\dd/\dd\tau=\gamma\,\dd/\dd u$
+on these homogeneous variables, gives
+\begin{equation}\label{eq:background}
+ B=\dot U=(I+\sigma J)^{-1}F,\quad
+ \dot\sigma=\lambda\sigma,\quad \dot N=2NM,\quad
+ U\cdot JU=4\sigma M.
+\end{equation}
+These identities also follow directly from the areal equations. All
+interior solutions have $N>0$. We evaluate limits of endpoint factors at
+$N=\sigma=0$ only after cancellation.

@@ -1,0 +1,263 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=27mm,bottom=28mm,headheight=14pt]{geometry}
+\usepackage{tikz}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx,fancyhdr,xcolor,booktabs,enumitem,bm,mathrsfs}
+\definecolor{ink}{RGB}{19,48,69}
+\definecolor{link}{RGB}{0,86,94}
+\usepackage[colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Dense Kasner capture and the loss of recurrent curvature transitions},
+ pdfsubject={Nonlinear dynamics of exceptional vacuum Bianchi VI(-1/9)},
+ pdfauthor={L1nD1N and OpenAI Codex (AI co-author)}}
+\setlength{\emergencystretch}{2em}
+\setlength{\jot}{4pt}
+\setlength{\parskip}{1.5pt plus 1pt minus 1pt}
+\setlength{\parindent}{1.15em}
+\linespread{1.02}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{Dense Kasner capture}}
+\fancyhead[R]{\small\color{ink}Exceptional vacuum Bianchi $\VI$}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\VI}{\mathrm{VI}_{-1/9}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\ve}{\varepsilon}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\wt}{\mathcal W}
+\newcommand{\Obs}{\mathcal O}
+\newcommand{\Dq}{\mathcal D}
+\newcommand{\kb}{\mathfrak b}
+\newcommand{\kbp}{\mathfrak p}
+\newcommand{\kbq}{\mathfrak q}
+\newcommand{\WW}{\mathscr W}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\pre}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\hex}[1]{\href{https://hexagonmath.org/pdf/#1}{Hexagon #1}}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\im}{Im}
+\numberwithin{equation}{section}
+\newcommand{\N}{\mathcal N}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\setcounter{tocdepth}{1}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\color{ink}\LARGE\bfseries Dense Kasner capture and the loss of\\[4pt]
+recurrent curvature transitions\par}
+\vspace{7pt}
+{\large Exceptional Bianchi $\VI$ and inhomogeneous vacuum solutions}\\[12pt]
+{\large L1nD1N and OpenAI Codex (AI co-author)}\\[5pt]
+{\small Research manuscript \quad $\cdot$ \quad 1 January 2027}
+\end{center}
+
+\begin{abstract}
+We study persistence of infinitely many curvature transitions near
+exceptional vacuum Bianchi $\VI$ solutions. The initial states converging
+to one specified Kasner point form a dense null set in the
+four-dimensional interior. The proof steers a family through regular
+transitions and uses a trapping argument at a final resonant direction.
+We then retain two commuting spatial symmetries and a nonzero twist.
+For almost every homogeneous seed, an exact inhomogeneous deformation
+preserves unbounded curvature of both signs. Yet these solutions are
+smoothly approximable by inhomogeneous solutions on which the
+Kretschmann scalar tends uniformly to positive infinity on each bounded
+observation interval. A selection with control of the propagation
+radius permits a fixed compact support for the initial changes in the
+spatial quotient. A curvature Jacobian certifies the loss of spatial
+homogeneity. We also give a moving concentration profile and a
+separate construction with infinitely many free trace parameters on
+one past cone. We identify the parts verified in Lean, including dense
+capture and the two curvature alternatives in the reduced system.
+\end{abstract}
+
+\section{Persistence in a specified observation region}
+
+In an oscillatory cosmology, following more and more transitions
+for longer finite times does not determine the final behavior of a
+nearby solution. A perturbation might preserve the observed history
+to any given accuracy, then send the solution permanently into a
+different regime. We prove that this happens near an almost-everywhere
+set of exceptional vacuum backgrounds. It also happens near explicitly
+inhomogeneous solutions that retain the entire recurrent tail.
+
+Our homogeneous input is the expanding vacuum Bianchi $\VI$ system
+of \cite{lu}, with time increasing towards the past. Its interior
+$\mathcal M$ has a four-dimensional ratio chart, specified in
+Section~\ref{sec:system}. All almost-everywhere assertions below use
+Lebesgue measure in that finite-dimensional chart. The inhomogeneous
+equations have two commuting spacelike Killing fields and nonzero
+twist. We fix their generators and work locally in the orbits, with
+one real coordinate on the spatial quotient. Let $\mathcal K$ be
+the Kretschmann scalar in fixed units and $\mathcal P$ the corresponding
+oriented dual contraction.
+
+\begin{theorem}[Curvature alternative]\label{thm:main}
+For almost every $p\in\mathcal M$ there is an exact family
+$g_{p,\epsilon}$, $\epsilon\in\R$, with homogeneous member
+$g_{p,0}$, and there is a sequence $p_j\ne p$ tending to $p$, with
+the following properties.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item There are two sequences of past Hubble times tending to infinity,
+chosen before $\epsilon$, along which $\mathcal K$ on $g_{p,\epsilon}$
+tends respectively to $-\infty$ and $+\infty$. The limits are uniform
+on each right half-line $\xi\ge l$ in the logarithmic group coordinate.
+For $\epsilon\ne0$, $\dd\mathcal K\wedge\dd\mathcal P$ is nonzero
+there on the sufficiently late negative sequence.
+\item Take any nonzero $\epsilon_j\to\epsilon$. The Cauchy data of
+$g_{p_j,\epsilon_j}$ converge smoothly on every compact subinterval
+of the launch line to the data of $g_{p,\epsilon}$. For each $j$
+the normalized variables tend to a single Kasner state. On each
+right half-line the Kretschmann scalar tends uniformly to $+\infty$
+and the same two-form is eventually nonzero.
+\item Given any bounded interval of area-normal labels, the changes
+in initial data can instead be supported in one fixed compact interval
+of the quotient, with convergence in every fixed $C^k$ and finite
+Sobolev norm of the differences. On the given interval the new
+developments retain the exact settling solutions throughout the
+singular direction. The reference there still exhibits both signs
+arbitrarily late.
+\end{enumerate}
+\end{theorem}
+
+Each half-line assertion fixes its lower endpoint before taking
+the time limit. There is no common settling time for all approximants.
+The fixed support can depend on the observation interval and the seed.
+Part (iii) makes no assertion about the singular behavior of the
+surrounding transition zones. It rules out a neighborhood on which
+every perturbation preserves the stated recurrent signs on the
+given band. It leaves open questions about typical perturbations,
+the existence of recurrent observers elsewhere and other basins.
+
+\paragraph{The exceptional dynamics.}
+Theorem~\ref{thm:capture} gives the underlying density statement.
+The point $q_*$ is a saddle. The orbit family used to approach it
+must be aimed at a direction for which a regular reflection estimate
+breaks down. The proof ends the regular comparison \emph{before}
+that reflection. An exact escape coordinate in the original dynamics
+then separates two exits. Between them there must be a captured orbit.
+Choosing this orbit with a quantitative upper bound on the propagation
+integral is a separate step, needed only for the fixed support.
+
+\paragraph{Other constructions.}
+Theorem~\ref{thm:escape} describes where strong spatial contrast can
+survive on the recurrent solutions as the geometry approaches the
+homogeneous seed on bounded intervals. The centers escape in the
+spatial quotient. In the appendix, Theorem~\ref{thm:trace} gives a
+different family with independent perturbations at infinitely many
+returns and a single central timelike geodesic. It controls a shrinking
+causal cone. Neither construction is an open neighborhood theorem.
+
+\subsection{Related results and the question of stability}
+
+The individual-orbit results of \cite{mixed,essential} describe
+measure and recurrence in this model. The geometric conventions of
+\cite{spacetime,wave,recurrent} will be useful below. The single-passage
+and repeated-passage calculations of \cite{wave,recurrent} are linear.
+Here the settling data are obtained by controlling the \emph{exact}
+homogeneous flow and transforming both kinds of solutions. No
+infinite-time linear approximation is used.
+
+The fractional linear map is classical. Berger and Moncrief
+\cite[eqs.~(27)--(28)]{bm} generate $U(1)$ solutions from Mixmaster
+backgrounds. Lim \cite{lim} constructs exact non-orthogonally transitive
+spikes by a transformation of Kasner. The issue here is the coexistence
+of two incompatible asymptotics within the transformed exceptional
+system, the control of spatial derivatives at arbitrarily late returns
+and the selection of a common observation domain.
+
+There are close recent precedents. The circular constructions in
+\cite{zhao,zl2} and the approximation result of
+\cite[Theorems 2 and 3]{liTidal} concern significant changes in tidal
+history. The latter controls a fraction of a compact slice. We
+prescribe a bounded interval of labels and retain an entire exact
+region there. Our normalized target derivatives have
+$XZ+YW=2\sigma M$ by \eqref{eq:background}. Near the returns in
+\eqref{eq:three}, $M\to7/16$ and $\sigma>0$ at finite time. This
+pairing is preserved by \eqref{eq:invert}. It differs from the
+orthogonal derivative pairing in the circular family of
+\cite[proof of Theorem 8.1]{zl2}. The unpublished item listed
+as reference 15 in that manuscript is particularly close in topic.
+We have not located a public text for a theorem-by-theorem comparison.
+
+The preprint \cite{liBKL} discusses oscillatory histories without
+symmetry. The six vacuum collapse preprints \cite{oai} also make
+strong claims about recurrent curvature. In particular Part V,
+Theorems A--C, gives a log-periodic leading term with both signs on
+selected emitters and discusses open basins including on closed
+spatial manifolds. Its tracked model requires four independent
+curvature differentials at an event \cite[Part V, (3.2) and
+Lemma 7.2]{oai}. Here their rank is at most two since both Killing
+vectors annihilate each natural scalar. The difference is local,
+irrespective of spatial topology. The fixed-profile decay in Part IV
+also concerns a distinct linear return operator. We use no theorem
+from these recent preprints. Our local curvature signs do not decide
+visibility from infinity, extension of maximal developments, or
+either cosmic censorship conjecture.
+
+\medskip
+\noindent\textit{Reading guide.}
+The proof of Theorem~\ref{thm:main} consists of
+Sections~\ref{cap:section}--\ref{sec:support}. The moving spatial
+profile and the appendix can be read separately after the equations
+and the construction of the exact family.
+
+\input{system}
+\input{capture}
+\input{transfer}
+\input{rank}
+\input{support}
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:main}]
+Intersect the full-measure sets for \eqref{eq:three} and
+Theorem~\ref{thm:support}. Use the sequence in \eqref{sup:selection},
+which cannot contain the recurrent seed by the distinct limit sets.
+For (i) and (ii) use the smooth quadratures of Section~\ref{sec:transfer},
+\eqref{eq:signs} and Proposition~\ref{prop:rank}. The agreement
+region in (iii) is exactly the one in Theorem~\ref{thm:support}.
+\end{proof}
+
+\input{profile}
+
+\section{Extent of the formal verification}
+
+The Lean proof of \texttt{Nonlinear.dense\_null} concerns the whole
+positive interior in the ratio chart. Theorems
+\texttt{physical\_alternative} and
+\texttt{nonlinear\_alternative} in the same namespace include the reduced
+differential equations, the smooth convergence of the specified
+launch fields, the curvature alternatives and the moving spatial
+samples. The proof of the curvature Jacobians differentiates the
+actual reduced fields. The identification of these polynomials
+with four-dimensional curvature uses \eqref{eq:cartan}--\eqref{eq:weyl}.
+The metric reconstruction, frame estimates at all orders, selection
+with integral control, fixed-support construction, continuous profile
+calculations beyond the formal samples and the appendix are analytic.
+The accompanying verification record states the exact interfaces and
+lists the independent algebra checks.
+
+\smallskip
+\noindent\textit{Contributions.}
+L1nD1N directed the project. OpenAI Codex (AI co-author) and its
+parallel agents developed the proofs, code and article. Gemini Neon
+provided an independent critique of the nonlinear deformation and
+its interpretation. The accompanying contribution record identifies
+the sources of earlier results and reused material.
+
+\appendix
+\input{trace}
+\input{references}
+\end{document}

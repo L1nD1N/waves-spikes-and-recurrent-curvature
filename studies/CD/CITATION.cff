@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Cite the relevant manuscript by title together with these proof sources. The contribution record describes the role of each AI system."
+title: "Vacuum spikes and recurrent curvature transitions"
+authors:
+  - name: "L1nD1N"
+  - name: "OpenAI Codex (AI co-author)"
+abstract: >-
+  Formation and resolution of vacuum spikes without a reflection condition
+  gives finite-window estimates for two nonzero-twist regimes.
+  Dense Kasner capture and the loss of recurrent curvature transitions
+  proves density of the basin of a specified Kasner point in exceptional
+  vacuum Bianchi VI(-1/9) and studies nearby exact inhomogeneous solutions
+  with incompatible curvature tails. The collection includes Lean 4
+  proofs of the density theorem, a reduced curvature alternative and
+  selected spike estimates.
+keywords:
+  - general relativity
+  - spacelike singularities
+  - Bianchi cosmology
+  - vacuum Einstein equations
+  - nonlinear dynamics
+  - Lean 4
+license:
+  - MIT
+  - CC-BY-4.0

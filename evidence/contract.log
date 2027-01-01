@@ -1,0 +1,70 @@
+def Common.AtCenter : Bianchi32.Data → (ℕ → ℝ) → State → Prop :=
+fun x T q =>
+  (∀ᶠ (j : ℕ) in atTop, Transition.InteriorSeed.Centered (3 / 2) (face q (orbit (↑x) (T j)))) ∧
+    Tendsto (fun j => Transition.InteriorSeed.budget (3 / 2) (face q (orbit (↑x) (T j)))) atTop (𝓝 0)
+def Common.Passages : Bianchi32.Data → (ℕ → ℝ) → State → Prop :=
+fun x T q =>
+  ∃ b,
+    Transition.Joint.Basis (3 / 2) b ∧
+      ∀ ε > 0,
+        ∃ L₀ ≥ 0,
+          ∀ L ≥ L₀,
+            ∀ᶠ (j : ℕ) in atTop,
+              have z := face q (orbit (↑x) (T j));
+              (∃ A R, Transition.Passage.Window (3 / 2) L ε b z A R) ∧
+                ∀ (A : ℝ → Transition.Tilt.Base ℝ),
+                  Transition.Passage.Visit (3 / 2) z A →
+                    Transition.Clock.Evolution L A → ∃ R, Transition.Passage.Window (3 / 2) L ε b z A R
+def Common.Readings : Bianchi32.Data → (ℕ → ℝ) → Prop :=
+fun x T =>
+  ∀ (k : ℝ),
+    k ≠ 0 →
+      ∀ (s : ℝ) (u : ℕ → ℝ),
+        ∀ᵐ (v : Repeated.Wave),
+          ∃ m,
+            Repeated.Physical (↑x) k s v m ∧
+              Repeated.Signals (↑x) k T m ∧
+                (Repeated.Grows T fun j => ‖(Repeated.state (↑x) (T j)).augment (Transition.Tilt.freq k) (m (T j))‖) ∧
+                  Repeated.PointGrows T fun j => ‖Repeated.realPair (↑x) k m (T j) (u j)‖
+def Common.OppositeLimits : Bianchi32.Data → (ℕ → Bianchi32.Data) → (ℕ → ℝ) → Prop :=
+fun x y T =>
+  ∀ (ε : ℝ) (e : ℕ → ℝ),
+    Tendsto e atTop (𝓝 ε) →
+      ∀ (h : ℝ) (g : ℕ → ℝ),
+        Tendsto g atTop (𝓝 h) →
+          ∀ (L : ℝ) (ξ : ℕ → ℝ),
+            (∀ᶠ (j : ℕ) in atTop, L ≤ ξ j) →
+              (∀ (j : ℕ),
+                  Tendsto (fun n => Common.K (y n) (e n) (g n) (T j) (ξ j)) atTop (𝓝 (Common.K x ε h (T j) (ξ j)))) ∧
+                Tendsto (fun j => Common.K x ε h (T j) (ξ j)) atTop atBot ∧
+                  ∀ (n : ℕ), Tendsto (fun j => Common.K (y n) (e n) (g n) (T j) (ξ j)) atTop atTop
+Common.exact_layer (x : Bianchi32.Data) (ε : ℝ) {p : Ehlers.Domain} (hp : p ∈ seedStrip x) :
+  Layer.Jet (layer (fun z => Ehlers.transfer ε (seedProfile x z)) p.2) p.1
+Common.finite_time {x : Bianchi32.Data} {y : ℕ → Bianchi32.Data} (hy : Tendsto y atTop (𝓝 x)) {e : ℕ → ℝ} {ε : ℝ}
+  (he : Tendsto e atTop (𝓝 ε)) {g : ℕ → ℝ} {h : ℝ} (hg : Tendsto g atTop (𝓝 h)) (t ξ : ℝ) :
+  Tendsto (fun n => Common.K (y n) (e n) (g n) t ξ) atTop (𝓝 (Common.K x ε h t ξ))
+Common.common_returns :
+  ∀ᵐ (z : Vec),
+    z ∈ luData →
+      ∃ x,
+        ↑x = z ∧
+          (∀ (ε : ℝ), Exact x ε) ∧
+            ∃ T S q,
+              Repeated.Returns (↑x) T q ∧
+                AtCenter x T q ∧
+                  Passages x T q ∧
+                    Readings x T ∧
+                      Tendsto S atTop atTop ∧
+                        Tendsto (fun j => orbit (↑x) (S j)) atTop (𝓝 Trap.sharp) ∧
+                          (∀ (ε h L K : ℝ),
+                              ∀ᶠ (j : ℕ) in atTop,
+                                ∀ ξ ≥ L,
+                                  (Wedge.physical x ε h (T j) ξ).1 < -K ∧
+                                    K < (Wedge.physical x ε h (S j) ξ).1 ∧
+                                      (ε ≠ 0 → Wedge.physicalWedge x ε h (T j) ξ ≠ 0)) ∧
+                            ∃ y,
+                              OppositeLimits x y T ∧
+                                Tendsto y atTop (𝓝 x) ∧
+                                  (∀ (n : ℕ), y n ≠ x ∧ Gate.Quiet ↑(y n) ∧ PhysicalTail (y n)) ∧
+                                    ∀ (ε : ℝ) (e : ℕ → ℝ),
+                                      Tendsto e atTop (𝓝 ε) → SmoothApproach y e x ε ∧ ∀ (n : ℕ), Exact (y n) (e n)

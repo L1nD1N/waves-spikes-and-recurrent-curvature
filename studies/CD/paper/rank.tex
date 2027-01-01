@@ -1,0 +1,93 @@
+\section{Detecting loss of spatial homogeneity}\label{sec:rank}
+
+There is a subtlety in the preceding comparison. A change that
+disappears on the normalized tail could in principle be a coordinate
+change or even a change between homogeneous metrics. We use spacetime
+scalars to exclude both possibilities.
+
+\begin{proposition}\label{prop:rank}
+Fix $\epsilon\ne0$ and $l\in\R$. On a recurrent solution the gradients
+of $\mathcal K$ and $\mathcal P$ are independent for all $\xi\ge l$
+at every sufficiently late $T_j$. On a captured solution they are
+independent there for every sufficiently late $\tau$.
+\end{proposition}
+\begin{proof}
+Where $F\ne0$, set
+\[
+  \ell_K=\log|\mathcal K|=\log|F|+2\widehat\chi,\qquad
+  L_2=G/F,\qquad
+  \mathcal J=(\dd\ell_K\wedge\dd L_2)(\partial_\tau,\partial_\xi).
+\]
+The Jacobian for $(\mathcal K,\mathcal P)$ is $\mathcal K^2\mathcal J$.
+Use the variable $p_0=\epsilon\Lambda$ with the seed held fixed. Then
+\[
+ f=1+p_0(-\sqrt3\,v/2+\ii),\qquad
+ \partial_\xi=-4p_0\partial_{p_0}
+\]
+on these scalar readings. This removes the vanishing factor \emph{before}
+taking a limit. Indeed, near either endpoint with $v$ bounded, the
+variables in the scaled curvature formulas are smooth functions of the
+state, $v,p_0$ and the signed scaled twist. The time derivatives of
+$v,p_0$ use $v'=2(1+x)v-4n$ and $p_0'=-2(1+x)p_0$.
+The spatial derivatives $E\widehat U$ and their $p_0$ derivatives
+vanish in the limit because of the prefactor $a/d$. The quadratic
+contractions are even in the scaled twist. For $\ell_K$ one adds
+the purely temporal Hubble term from \eqref{eq:chi}, whose derivative
+is regular. At $p_0=0$ the parameter derivatives are
+\[
+ \partial_{p_0}(\widehat X,\widehat W)=(-2W,2X),\qquad
+ \partial_{p_0}(\widehat Y,\widehat Z)=(2Z,-2Y),\qquad
+ \partial_{p_0}\widehat\chi=\sqrt3\,v .
+\]
+Thus one differentiates \eqref{eq:diag} at the limiting states without
+ever dividing the seed convergence error by $p_0$.
+
+At a return $v=-x/(2n)$ tends to $1/(2n_*)$ with $n_*$ the value of $n$ at $q$. Put $d_*=48/25$, $y=2\sqrt3\,n_*/d_*=\pm3/2$
+and $C_\chi=2+y^2/2$. Tilted-time differentiation at the limiting
+wall is $\mathcal D=-W^2\partial_X+XW\partial_W$ by \eqref{eq:reduced}.
+In particular the limit of $\partial_\tau\widehat\chi$ is
+$d_* C_\chi$ by \eqref{eq:dprime}. Also
+$\sqrt3/(2n_*)=C_\chi/(2y)$. Consequently, evaluating the right
+sides at $X=0,W=y$,
+\[
+\begin{aligned}
+ (\ell_K)_\tau&\longrightarrow d_*(\mathcal D F/F+2C_\chi),&
+ (L_2)_\tau&\longrightarrow d_*\mathcal D L_2,\\
+ (\ell_K)_{p_0}&\longrightarrow (2/y)\mathcal D F/F+C_\chi/y,&
+ (L_2)_{p_0}&\longrightarrow (2/y)\mathcal D L_2 .
+\end{aligned}
+\]
+From \eqref{eq:diag},
+$\mathcal D L_2=\operatorname{sgn}(y)3588699/2401$, hence
+\begin{equation}\label{eq:rankreturn}
+  \mathcal J/p_0\longrightarrow
+     -\frac{12d_*C_\chi}{y}\mathcal D L_2
+     =-\frac{172257552}{2401}.
+\end{equation}
+
+On the captured tail $v\to0$, $\partial_\tau\ell_K\to12$ and
+$\partial_\tau L_2\to0$. At $W=0$ the same formulas give
+\[
+ F=\tfrac14 X^2(X+2)^2(X^2+2X+4),\qquad
+ \partial_W L_2=\frac{2(X+1)(X+4)}{X(X^2+2X+4)}.
+\]
+Thus $2X_*\partial_W L_2=2$ and $\mathcal J/p_0\to-96$.
+All the limits are uniform on the half-line by the bounds on $p_0$
+and by smoothness in the enlarged variables. Since $p_0$ is nonzero
+at every finite point, these limits prove the proposition.
+\end{proof}
+
+Independence of the two gradients leaves room for at most a
+two-dimensional local isometry orbit at those points. This test
+does not require remembering which generators were used to construct
+the solution. The half-line qualifier is important. There is also
+no count of inequivalent nonzero moduli here. Put $\epsilon'=\epsilon e^{-4\delta}$. Comparing the
+$\epsilon$ solution at $\xi+\delta$ with the $\epsilon'$ solution at
+$\xi$ shifts $s,\theta$ by $\delta$, $P$ by $-3\delta$ and $\beta$
+by $-\delta$. The quadratures give $Q\mapsto e^{3\delta}Q$,
+$H_c\mapsto e^{-\delta}H_c$ and $G_c\mapsto e^{2\delta}G_c$
+up to shear and the choice of fiber origins. The coordinate pullback
+uses $y_{\rm shifted}=e^{2\delta}y$ and
+$v_{\rm shifted}=e^{-\delta}v$ in \eqref{eq:metric}. Thus magnitudes
+of $\epsilon$ with a common sign at one fixed seed need not
+distinguish unmarked spacetimes on the line.

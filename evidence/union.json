@@ -1,0 +1,3572 @@
+{
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "manifest_name_only_normalized": true,
+  "groups": {
+    "A": 35,
+    "A+B+CD": 12,
+    "A+CD": 118,
+    "B": 32,
+    "B+CD": 259,
+    "CD": 70
+  },
+  "distinct": 526,
+  "files": {
+    "Bianchi32.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "ead41bf8093bc71a8d015e2531d2f55ab8a56c3196e2ab9792199dfdc2fce04a"
+    },
+    "Bianchi32/Activation.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "2e0caab2a0c5fffaa080c28002fee187896d909c58820922dbaa9ab96e71b47e"
+    },
+    "Bianchi32/AimedPencil.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "320a850f76bce91af51cd443476ca9d079a5e7ae96f05890521985884b629dae"
+    },
+    "Bianchi32/Aiming.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "4ef9979586b038610574700efeb54cba3f72342944f83f827e8103df70de32ca"
+    },
+    "Bianchi32/Approach.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "c901a278131e4594e23866bd2745caf96ac46f8a73045542c135789c6488efe2"
+    },
+    "Bianchi32/Boundary.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "1d40ce796b93c405c24c9ee0c5c135f45c4837eb2011caf7ad3de854fba2f850"
+    },
+    "Bianchi32/Bridge.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "fafdb9d9dddd6d458db44a9ab53a8aaab62c0745b64e1d0ec6e44aa8e00cd5b9"
+    },
+    "Bianchi32/Central.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "a80a5c8055c84a87caa71aeb91ba2b270a1f2d637b9c10f40474c6defad99c91"
+    },
+    "Bianchi32/CentralBase.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "7141aeb7b851c45691cd9da1d02e00b894506588551ba7f08f7b96c2f1fec999"
+    },
+    "Bianchi32/CentralCoords.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "94675db442389c4602c3fab0a48dd09d57e3a737e32d585ac094ae296cea0909"
+    },
+    "Bianchi32/CentralCurve.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "ef91cddef25786a710bd449a37760846dbe8a4922aa4cc638d518fd2e94c14ae"
+    },
+    "Bianchi32/CentralDiff.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "a8da787365600e41e0a996d6677b8c70e60b3e747fb807eb9db8299e7dde4dd4"
+    },
+    "Bianchi32/CentralJet.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "1850c3606541593b480f9d4cf667879d3f3acfc3b52c21167869eaa47efc260e"
+    },
+    "Bianchi32/CentralLift.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "a11f58ce8d5a46bc6d5da7bd98f0ef093134004219b4215c26aff2fe5bfbef1b"
+    },
+    "Bianchi32/CentralOpen.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "3c192e49237db68ed42bddb9b8b181c5d2aeaef7264f082f800b61908fa0d2d0"
+    },
+    "Bianchi32/CentralPhysical.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "ba31a03305dd4f225aff0ca107510c0235a12c443b063fc15816250507bfc9fe"
+    },
+    "Bianchi32/CentralPolar.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "b39cbf808b70e3e7263c9de38baa41f41741c954d7be3dccc818ca4342d69ab3"
+    },
+    "Bianchi32/CentralTube.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "e461ada37244bfaaf3662abdefa7d1348e41148a6710752f2f6e761989abbcdf"
+    },
+    "Bianchi32/Chamber.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "3d3b805859236245154d30048cc234558b5e75a3e3704cc0f3bfa626cd6a39f4"
+    },
+    "Bianchi32/ChamberAngles.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "4772f2f130c3fee2d04ddce0576eacc6724c7253a3fb8e2af81ffa874b6e6498"
+    },
+    "Bianchi32/ChamberBase.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "1cea5c7f55f64c1390417b963ecf041f6368702797dc1c563d2e740676213fce"
+    },
+    "Bianchi32/ChamberForms.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "3be30803b21680d58d3d84f1323e9e1f1f5164f00a17409d828471b145792fc0"
+    },
+    "Bianchi32/ChamberGeneric.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "0b2c72eb52b490dc724b81eb1725d334874b8d146a01cf320cc3bc9c0e46b8d1"
+    },
+    "Bianchi32/ChamberHits.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "d304991588057fb6939ef5cc253c44e93263ff94c96034d8bef415c467f4430d"
+    },
+    "Bianchi32/ChamberPath.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "acc0f7f44a4c7fbbf02b1e8b23223f6e2d9f31772e667c196f3d69f6b77792f2"
+    },
+    "Bianchi32/ChamberTranslate.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "8ade3f5ff594b6b9bda6004b70adc9b584540aaa2f9ccf569a6d913828a29ea3"
+    },
+    "Bianchi32/CoIdeal.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "10279df556398a0897dba04a16db7cb5b3d7b0ecc51af3a2a1fe4126f829b9fc"
+    },
+    "Bianchi32/Coframe.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "23802646b3fe7a67b146aa13475b5e331f1794fc08e629254a3a5b78d1efd151"
+    },
+    "Bianchi32/Composition.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "d386a785b82688a4f88463084f5b118a404b2e664a47e1d7ec24716471ff4fd9"
+    },
+    "Bianchi32/Continuation.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "c38a237f88458412711f20a5e383e1cb3095b22461d443f2ec493143404acf1a"
+    },
+    "Bianchi32/Curvature.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "527c995b7f631391ac3cb1fd44a1fa7340f94e819614627f89cff9b326e6e876"
+    },
+    "Bianchi32/CutTest.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "fb8efb94f3f2ddc250cf8e9e7fd249945c2b0e589117b37072cc8826e1dd149b"
+    },
+    "Bianchi32/Duration.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "fa939eafc02cb1096cd839e01851bd2d1f5ad36f3ed338ca825e9fcc2ec30ac9"
+    },
+    "Bianchi32/FirstCut.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "c9c62ba37beaa2e17a87ecd8d4dd42477bcb069bbba6e22ecb27cfc5df6efa67"
+    },
+    "Bianchi32/FlightBase.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "4cac539e696fdc9ec0f96626ad6df7d8370cb6a079084811597f91e87813a0f2"
+    },
+    "Bianchi32/FlightBounds.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "1663dbef2b8440734ecb5a133cd7089b9a5beb00e5034aa8fb2e9e757ef740ea"
+    },
+    "Bianchi32/FreeChain.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "5026e2f68b5a6134d772fdb3489c531645fcecbff7645130358134f3c9fc235d"
+    },
+    "Bianchi32/FreeChainBase.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "a67b3096f0735f052ec773fcb20ab0d9e30ed2fab1c80aa8396bed87cd8670d3"
+    },
+    "Bianchi32/FreeCrossing.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "42f7a212c0ad5a9710f8998ff68c7274ab818ad93995d9398c5b2b5b462cf875"
+    },
+    "Bianchi32/FreeCurve.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "e954c6ce88654805b163fb698e3b08fa16d8d07a851600be37e40f40f2e4b495"
+    },
+    "Bianchi32/FreeDifferential.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "96dc5695203d3989d75ed00b4c56156443373af8bdd2ac65551f5db9669b3547"
+    },
+    "Bianchi32/FreeDuration.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "5e2b03d60081146c74fbcf17ab581f9024665b847991e6703b4debf6691fdc84"
+    },
+    "Bianchi32/FreeEncounter.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "4c33cdf97dbde785e2941b2de66be123e691c9093685eeed2c86605d2aa9d160"
+    },
+    "Bianchi32/FreeEntry.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "07f14bab234d870d7097fc4822fca25232a8aacdbfdfbb01f3b14fa9d472e33f"
+    },
+    "Bianchi32/FreeField.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "db88a8cc2e3d0594b3812bb24bf4b551c87d5b2eaf042434704da9297e6850b6"
+    },
+    "Bianchi32/FreeGlue.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "112bccfa4def82a4126b92045f65dbfea598303bd6243fd584f1384734bbb0c3"
+    },
+    "Bianchi32/FreeGlueBase.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "4caa64282c7f53456d2b8d645ecdf565e4116d5a976e8e3f898078f4171db800"
+    },
+    "Bianchi32/FreeGlueNear.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "d3e457e54f075dcee3aba6b89a969aca07fe2645c156f19dc76466712e25a6dd"
+    },
+    "Bianchi32/FreeIdentify.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "380e04c153f069c84cbfaeb17797ff580031da3f1963b3b47a455d48986dc36d"
+    },
+    "Bianchi32/FreeImplicit.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "92e552d386a6d6e451622646db236823f96d29733e2e18e06df186567b912faf"
+    },
+    "Bianchi32/FreeJet.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "495fad6e0c9a8f8f2f8b6e20f802881afd4cff0f8a66a7a18e7ffc561e07f5a7"
+    },
+    "Bianchi32/FreeJetBase.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "7d43b300e1459bbfbc1286015c35c6a802b430ba03d75386f4f1a95260852f6e"
+    },
+    "Bianchi32/FreeJetRates.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "f9dc4cb895b1a96a1d2906a9df1e28a98742290cac53edb7d06cd7d9a6897350"
+    },
+    "Bianchi32/FreeJetStop.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "ca4ba579d998db7821427dd368ea7608c4401ef235f8c126668a32bb1408bd4d"
+    },
+    "Bianchi32/FreeLimit.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "49b0f6ddab2e92685d5934fe7a6f11ccc5a15be07454266ad825ddf622002d5f"
+    },
+    "Bianchi32/FreeLipField.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "c0fff0515949492b2d1925474a46045432c51b91a2ccee84683773a681c17669"
+    },
+    "Bianchi32/FreeMap.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "0862bea47d06a617a9a006dad3f2524a9f982ddca1c533dad16a9bdf40134c47"
+    },
+    "Bianchi32/FreeMargins.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "d92c9a6f6d9b47971b89fd15cb57c79d92a8a961ace2ac099b17e0765660d55a"
+    },
+    "Bianchi32/FreeMotion.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "be2f259d8b4e0dfcafb29209ec77e457813d62f0b90c20dc3564059cd250dfd9"
+    },
+    "Bianchi32/FreeRates.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "f93be6780ce218c3e949d325fa1191f2d444c2b5936c7e27b45a788da46a03b8"
+    },
+    "Bianchi32/FreeRobust.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "85433759afc4f093870005a5450230dce5d18b79e27da170d0870d16905cbf1c"
+    },
+    "Bianchi32/FreeScaled.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "73f877b32eb0e47aeb7ae57e9eae3ddc470c4aa1ae9ba222fd77e26bc7bd9f13"
+    },
+    "Bianchi32/FreeScatter.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "75cf48c464a756e0558ceb45f48ed75f7205e7b6c2019ea6a9674509d5733307"
+    },
+    "Bianchi32/FreeSection.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "f42e3763c8ba92dd4f8abe3c8eb1d219d9d1fb588ff6340e04beeac6be418cff"
+    },
+    "Bianchi32/FreeStability.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "36f62669daa67867e87140455e3049c3df28ec6cc75318a0f9c4d4c1d89d8499"
+    },
+    "Bianchi32/FreeStable.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "681979121455eec6b0e094257a409f83afd419bc526152b25edae67bb2264538"
+    },
+    "Bianchi32/FreeUnit.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "cb589056e880ca1e132ac3c73ee720155522ae04c489677cafbdebd5f2d6b343"
+    },
+    "Bianchi32/FreeUnitAngle.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "8ec4176f0d461669ea905df8dfd5c0a9a5fe806d075c7d65b94758db0b259bb8"
+    },
+    "Bianchi32/FreeUnitBase.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "3534f686e029ca8ed5e307abcfd1a5d769b01fcef6f03075edee8e3dec39503c"
+    },
+    "Bianchi32/FreeUnitLip.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "924b2116568a44c7b299221574089e9343c44d1d603e224ee7cb58bfe0132a81"
+    },
+    "Bianchi32/Growth.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "c1de1efe4760287ad281b845e358f35f76e5863011d72f6a5ee4db73efe96f4f"
+    },
+    "Bianchi32/GrowthCorrection.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "94d5546ebc328a9b7aebc9298e91a7dd143f151245b2545c6aeb6d714015f144"
+    },
+    "Bianchi32/GrowthEnergy.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "c8c850b9af9e996024f10fdb9e49adbb3846c831c3c9e14b079e154ec126d904"
+    },
+    "Bianchi32/GrowthTiny.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "a2a2d78c58da41093f96d5ff6ed5c85d9dc1a3375ee9d153ed66f9760b22bf37"
+    },
+    "Bianchi32/Interval.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "b3f4b645f1577ea4aaba98d6a696ddc2fc713f78c776da909101f3ca3262d44b"
+    },
+    "Bianchi32/JacBase.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "cc0b2a7abb0ca0105059b40d33712834d2c218ad41134f9e09a294e9a33cac20"
+    },
+    "Bianchi32/JacEquation.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "10ae00c62c752e31fea3681bcf9d70d1cc476e21a2dc6e239c78f45a0853bc96"
+    },
+    "Bianchi32/JacEstimate.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "88f7d7087d9effa829c33b7644058ca29fb75d608c94191f3ab531f854fb99f0"
+    },
+    "Bianchi32/JacFlow.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "3479574e01746bc20d9e5a61b0b8b1dd17701668407e44484d681b28cd586ab5"
+    },
+    "Bianchi32/JacGlobal.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "8c9a7a3d3499280784e625d38b9ff4f96c562dd57386069f666e20900cbf79c6"
+    },
+    "Bianchi32/JacLocal.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "7ffdd5be8d7e8ae741857492f3b81bd1ea8db1a47867bf309870568fdab0fbf6"
+    },
+    "Bianchi32/JacTangent.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "628f2b7f23eca509caefaf65243bcbc900dcc7b635e988a9ce0891f14a4e5ee1"
+    },
+    "Bianchi32/LogVol.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "6c6305ae07d28eacfb6d01cf72b61e9eeee111c73e1456cf1497a9277cf329dd"
+    },
+    "Bianchi32/LogVolCoords.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "9a8d6174229738bff0c6174c9a6c05ba181300bbead03a778d923612ab713c99"
+    },
+    "Bianchi32/LogVolDerivative.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "6a0fbc2b281e6ad0c8b5b7f2ce9d548ef88ca5ede945675cec56e16cb3f462e7"
+    },
+    "Bianchi32/LogVolDet.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "0105e38042430f63491070c4c966fa501ccee3d58149ab4c4dbd9e7d41e17ae1"
+    },
+    "Bianchi32/LogVolScale.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "58c74d091a4b019c19098030f52225fdd64ca2cf81094c4bbf382eaf427027af"
+    },
+    "Bianchi32/LogWalls.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "482301452baea92ad962040f439015e4fbb658aa8620d92f44a07d13397adad3"
+    },
+    "Bianchi32/Lorentz.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "d01125e0efc7b189f75cc889f640fdd5ff75ee1bda4253a6757fb95f52fe89c3"
+    },
+    "Bianchi32/Main.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "cedb6424d76c47f82db1eb1b7d1479e075960abd432df072b1211e39d4c7c0d5"
+    },
+    "Bianchi32/Measure.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "a6ce8a2670ea79a00173b90f973c921cef2ec344fc3c08274b4ed523a6f11f22"
+    },
+    "Bianchi32/MeasureBands.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "9d469371fabd567a2cca128ad894f21c7c7ea373dc28ad114ac2e010fa435baa"
+    },
+    "Bianchi32/MeasureEvents.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "8e5c7072cb1c63dd848faa960295bae5241fc6e974222d8d9d150addb2e2d2d5"
+    },
+    "Bianchi32/MeasureLimits.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "ed8155a2fac4b6f232e1b8eb321b5e9814e3084d14be315ae03c71e080552720"
+    },
+    "Bianchi32/MeasureSeparation.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "b1edd8ff37aa39b490718b1fadf535151839a2c575415ae9257912efa2648da1"
+    },
+    "Bianchi32/OccBoxes.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "6139d9637c68ab1a2a9b77b1c37bf52bccd717907a20cbf4fb4a181067bba3ce"
+    },
+    "Bianchi32/OccClock.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "4d84963c497cb30d56f9bf538f744adec2e614e43cb6bf3eb5c959c072aab7dc"
+    },
+    "Bianchi32/OccCusp.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "7cbfdb81f22a5a15b9ec27547f8bbc42dc1973434e6ce4699db2990670e9b01d"
+    },
+    "Bianchi32/OccCuspAngle.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "0cd2d4a425872c1d66ecda787f8f397f700003474b4d10135a21f0b21a187702"
+    },
+    "Bianchi32/OccCuspCompact.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "aed6fc32d6bc556014787439398adc2b4f219390395692012010dc1a8ecd7cd4"
+    },
+    "Bianchi32/OccCuspLine.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "3bcf85c559a7c935f1711787702bb4f79b7ec72a2e3a534e349f630473666eea"
+    },
+    "Bianchi32/OccCuspTerminal.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "6939c4e87422be7454031c373eb07557b4dcfa8113e89ddef0c6fa171e00f22f"
+    },
+    "Bianchi32/OccGrid.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "edeb20352c9e8f27569ceb35a9c4d7d4c345f32b54bf4b40b9e391597887ce62"
+    },
+    "Bianchi32/OccHit.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "be10786d9a2cc91647201796b1be6f3de476c42637e1c1bf3f789b8474336418"
+    },
+    "Bianchi32/OccHitBoxes.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "ab9129f97cdca0774f74c7e77acb193a1be1cccfdcb7576ab10032a7cbf0d08c"
+    },
+    "Bianchi32/OccHitGrid.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "ae4c8c4960e2ae89d9c90172fff2ad1ed373501190585b84c1e57e80bce72b05"
+    },
+    "Bianchi32/OccHitNet.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "3af38477cab6fd59963da7e0163fb9b8201992da299c67cd09d5656a9ee692d9"
+    },
+    "Bianchi32/OccHitTests.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "9952e14e747bb29a99cab32571a6bdf2c767c3a70bc5fb7667f4a5381c45d670"
+    },
+    "Bianchi32/OccInteger.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "84e66ad8af5750cacc4f6a86ad0ad5a1f49ced90e5cf52b67f3bf0f0815bcfd3"
+    },
+    "Bianchi32/OccPick.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "14bfd8f49d4004c8961bf04e2e1112e5c9b5b7f026ad40aa0c6bca505504f37a"
+    },
+    "Bianchi32/OccSeries.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "1853f1fdf07009272d6fb996d8069a53963535f92a40b7b431b514d02ef1974f"
+    },
+    "Bianchi32/OccSublevel.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "a87fa265b772b28ccfdbc7f30ffdf2a3aec92d4933a605c80a7226882129fd29"
+    },
+    "Bianchi32/OccTaper.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "d2541dc82fb520f1e6f37512c9d6a34419e060c3c14927b1faca4c04dd54e2c4"
+    },
+    "Bianchi32/OccUniform.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "e425686d820e65886c2da8ccc2a7d3d58c6c7ac0d6d91fa2df703eb3e52950c8"
+    },
+    "Bianchi32/OrbitWall.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "344ef3af5b202ed6a5ed8eeaab158ec37ea588c413dc05bad3b79d44011f327c"
+    },
+    "Bianchi32/PathLimit.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "77cb95880a4b473776ad29d057a783eaeb1b9fe328fda3f57c5e74a97f85e6a0"
+    },
+    "Bianchi32/PencilLimit.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "451c0d18f6585b60795f144857adb3c29695692c7a658eeb26d78aa16009c546"
+    },
+    "Bianchi32/Propagate.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "fe92f74c0ad963fb00ce9d95aa9001a1bbb0ea06e4a67e4587369eb7d9e0a3f2"
+    },
+    "Bianchi32/QuantAllowance.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "369d2a9227a25461a43df7090bbed29d213fe1dd47653c6e81e24859e6f13630"
+    },
+    "Bianchi32/QuantArc.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "fc879aea2d54472624116d0adeff30de07e15bfe671646f9ebe02c718b2b11e1"
+    },
+    "Bianchi32/QuantBase.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "f1327601dd8c090861652e3e2ec073d032d8cba87c6f4896b46219122c70f44f"
+    },
+    "Bianchi32/QuantBeam.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "0a7249e24ffa00496687962e67ccfa2009d287e3f8978055417960bff98db6a8"
+    },
+    "Bianchi32/QuantBlock.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "2789b4a0896e27161fd0c4919aa6ad16bd7750fb2e2b03c6aaeda573a7584f83"
+    },
+    "Bianchi32/QuantCompare.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "39208180fb7d5e11bff7624271139776d1d7e32ef0c422f62c130ea6e3435fd0"
+    },
+    "Bianchi32/QuantControl.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "a8b7b01ca78a1be9620dad477b5bc72e0fcd22b846bc4dead1cab3ad85766445"
+    },
+    "Bianchi32/QuantDirect.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "fb7eedc9f36eb3d982a1dc53e7ab4742efe8f5368816d129cc712e343fc30db3"
+    },
+    "Bianchi32/QuantError.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "578e4acaae4fe834baddb3732fb30db5b3496f15769b7f1e9b65866fa8949c56"
+    },
+    "Bianchi32/QuantFixed.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "8dba8ebc13bf3e67fa4103a9cc4a5850428b6dd945d86aaf572fcf55750d196c"
+    },
+    "Bianchi32/QuantJet.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "44ee91172dadd4a7167b0e90fbd2bbc291e4974efdc18e487e87501dece3f36c"
+    },
+    "Bianchi32/QuantJoin.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "28488c0177ee44257553af67c787b36d5eddd932a17f49015a1b2ba69badda8c"
+    },
+    "Bianchi32/QuantModel.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "57805213947b776e9a434a1afb8cad1d845db756cc84162ddff182f24562270c"
+    },
+    "Bianchi32/QuantNode.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "57fbb26f726cccc47199aeeb988499436343348b53ad2e64ffc489f35a0991dd"
+    },
+    "Bianchi32/QuantNormalize.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "abba7d803824ced2a17814115b3f6133a82f2aaafd31b56dd3cfc7acc627fa12"
+    },
+    "Bianchi32/QuantOrient.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "59488ff7861ce5d77eb7326f67faf4cc7ff7d206ee4efa99f0cba50e254f37e6"
+    },
+    "Bianchi32/QuantPair.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "6294ff4db6395f5fb72ada7b3b35b037c622f1b46fb8e4399d843f3c99796bba"
+    },
+    "Bianchi32/QuantPlan.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "c644290f421a8f0d386997fd04c7a49d0731afeac4f6052dbaac79518d8ca2fd"
+    },
+    "Bianchi32/QuantRange.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "67f6487048813780cba2e472de3c63e121f4e811416590ea36dd7af7354bc1f0"
+    },
+    "Bianchi32/QuantSchedule.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "a9dbcf017a66e251f6d02de1b5d0d7935a907d33c3953c2f4eef2314fd69dc1a"
+    },
+    "Bianchi32/QuantSection.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "0325c93baf785f67bfcada439f6b72cc5d573ffeb87c1244a16676c5c2dc5170"
+    },
+    "Bianchi32/QuantSeed.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "e2b4e896bde08c3c30644ad6aa85290d68d04a411cbd9cb9e1cd809be22375da"
+    },
+    "Bianchi32/QuantStep.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "2b9c289f8a379f108c5f5d94af0b5cb917fd6bcfd64508986db177323e925350"
+    },
+    "Bianchi32/QuantStop.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "c1eaf8c46d15626eb41f114553bcedf11f87775d22b10f06fd810bf5178213a8"
+    },
+    "Bianchi32/QuantTerminal.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "9c8adc95f47eb16d63dc431674ec1cbee1659f1e06feb3f42ccb1737651ebb85"
+    },
+    "Bianchi32/QuantTrace.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "3ead6a28966541e4a3e53b3df026b254f5610fdfe079112e4c8d280d430b92e8"
+    },
+    "Bianchi32/QuantUnits.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "6ec93598f67bc9dbc86ca1b72ac548daed0d4ed180dbfe1f6efd99b43d62a1f6"
+    },
+    "Bianchi32/ReflectionError.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "6849c59e294f6024910ec08c8a0cee8ac9d5531d6c4cdf7a0477328db3e24108"
+    },
+    "Bianchi32/Residual.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "1bb7886234e75bf7c200f8ada7086b06b05ad7b6639b0c54c31018c587bcd68e"
+    },
+    "Bianchi32/Return.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "38ff810d87c304aa47e5c67cc4bd3cb455564e900fd9636ae9eb8dd029075a21"
+    },
+    "Bianchi32/Sampling.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "7c636473fb7b28f446b770d37bca9d9a1b91db619a54050be69860ffc7fbaba8"
+    },
+    "Bianchi32/Scatter.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "f7eb3ab86827ae5b348309b1ed3a773302eedad744b4bf798205e1e8090b5aea"
+    },
+    "Bianchi32/ScatterBounds.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "e55b38a1e47dc5ace11d9ecd25117f97041efd9a887834090e37ef929d403d2b"
+    },
+    "Bianchi32/ScatterClock.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "9b0071fef71367a319b825892a0a3662113ecf46d0b80fe450f1ec2dbaf3b8d4"
+    },
+    "Bianchi32/ScatterCriteria.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "3219b6454e1fdd09d73a9217d9bdf1f993970c4c513fd034a7a5f0ac87891adb"
+    },
+    "Bianchi32/ScatterDifferential.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "1abf6a6c213e8aca0c9b774b44cf68d505740f2dee250290f012faa65ceede12"
+    },
+    "Bianchi32/ScatterEnvelope.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "0aff85ac02efbbd4ad66b0f269f5b28cf8563ced08a847407edcd1c75e54b29e"
+    },
+    "Bianchi32/ScatterExit.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "95d36abb3bf360b45894cd553df000fc02c5bf8718c73af803f61b433b982e74"
+    },
+    "Bianchi32/ScatterGap.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "e9f24d2988057c10ecb47b81b936dc0fa20d0ec444ee175feb0380615576fcf8"
+    },
+    "Bianchi32/ScatterHyper.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "d848d6ba4b7e1ef031a56fab4ec4daff22b1c96a382ba53d472d4eeb980d6d8e"
+    },
+    "Bianchi32/ScatterIncrements.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "3bb1f0abd1e2a72012eb43a4773f5e8929f032687b6a5e4a87d9e1cdfdec71a2"
+    },
+    "Bianchi32/ScatterInitial.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "ea544123aedc417697b35018b5de1680aff3e1072f977087ee907199b647604d"
+    },
+    "Bianchi32/ScatterJet.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "599bcfe5256e9c37d9349953a4d199c715ca8d5a8d11935ab9524c68d8817120"
+    },
+    "Bianchi32/ScatterJetBounds.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "4092a558ebdf1bc2958615776c9d072c9c65b799fbcc2bb19562b23a6a1b1af1"
+    },
+    "Bianchi32/ScatterModel.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "6a7354540c650231edf7efd1d72d44569542f3091bfdc441cbe1cbb8cbc538ce"
+    },
+    "Bianchi32/ScatterNormal.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "816ad08293b5da00ddd74c3f5e55ce838ca25ee27a66d3d84d95b48753f2072d"
+    },
+    "Bianchi32/ScatterPair.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "bbca8d167f1ebd8a25712968b786c7833b25a02873236d444f5824dd3b9c6d88"
+    },
+    "Bianchi32/ScatterPhase.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "06a62562edc60762a99615e5b397c2600cd091a799e2edb5646356ef45841091"
+    },
+    "Bianchi32/ScatterReflection.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "5f23f5198f57447adc07136e3a6d1946a693c90d5cd2c561b86f508334033873"
+    },
+    "Bianchi32/ScatterRemote.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "61726538f024d7e7971d38c47d160c82ed8b960b245c3ed2b9a63e8d6c8bec20"
+    },
+    "Bianchi32/ScatterSection.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "648fc8e1fac4ac160c70de397c64e17d32efd3f525711b0541ea06e86dcae7f9"
+    },
+    "Bianchi32/ScatterSectionBase.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "72302252db414ec3637ec41bbac6e1d81ee93ab0a832a97477b2aa7ebb7d996b"
+    },
+    "Bianchi32/ScatterSectionJet.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "3482fb89d9563453f5e4353396a17ae2f8d8bb8a886b62556752e8a935fc62e7"
+    },
+    "Bianchi32/ScatterStability.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "a66c319e7e4b829e303585393af83cca1bb39f5382bd42a5a6e3d10b96ab7a83"
+    },
+    "Bianchi32/ScatterUnit.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "0adddf9e2a62f999e64738c817145e6320d0626ce108ae7bc2f768ef03563af4"
+    },
+    "Bianchi32/ScatterUnitInputs.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "41d79cc180a85250d08b262a88ae086c5ea8e475cbe790c56dc8ae2f88ffa0e6"
+    },
+    "Bianchi32/ScatterUnitPair.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "72e9b22841de7406df653e3922319f5111e0b3425fc2d53f9c5a324f5b20e010"
+    },
+    "Bianchi32/ScatterUnitReflect.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "f586b3b6693febefe443adc392818bcdee3dc79df06b49f3fe18dcb251718885"
+    },
+    "Bianchi32/ScatterVelocity.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "c18cd04416dcf69fc95bf2dd4c5094d78af8237c487b969cb8b5b6a6c139711c"
+    },
+    "Bianchi32/ScatterWindow.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "51036d9ee7dc884c7310a3f7590d10aa7de8d203e317e179e75788889da11dbc"
+    },
+    "Bianchi32/Segments.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "cff4b603994a3250e9852791da464bd33ae6219533dcd103cf4bee031659b69a"
+    },
+    "Bianchi32/Selection.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "2379589138313696d9df0b6b9e750e03fca1b5bdf4d25333d14d1adb92df1115"
+    },
+    "Bianchi32/Statement.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "2b81766e171f2928b3e46210785cc56ccda93c97a9a58328892492699ef92a97"
+    },
+    "Bianchi32/Support.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "a42565c6ee7fca4d588eaeaf7592db261baaee12d790a01c475936814cf3cb64"
+    },
+    "Bianchi32/Transport.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "6d1a3cc7a2b868481fd86b6620112545ef3b898e228324bf3a4bd117041266f7"
+    },
+    "Bianchi32/TrueCurve.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "f0c80fa04ddcc197b39c9ea74dc8e6834bba26bf271a24890890b93d08539578"
+    },
+    "Bianchi32/TrueCurveField.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "af6e06d05a4737043cb8bbd5f359d51d2caf6b6b991e056a4ab72b40f42eda14"
+    },
+    "Bianchi32/TrueCurveGeometry.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "a685a2e51dfbebe90e5e0142f333739a11cca642a6dc0e46a03355100c8b26f6"
+    },
+    "Bianchi32/TrueCurveRate.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "74077475cbfd5978d07173b81a74a904f522a8103ab743c4ba2f136d526798a0"
+    },
+    "Bianchi32/TrueCurveTravel.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "5776c2521e7201a5a3a7342193dfc6abddfa1100f786ccfd540ba21ae04ea2b7"
+    },
+    "Bianchi32/TrueFrame.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "7f5f184472b23cfd016b4a98c572ec0fba9a3c5430cd6dca5ab0491d1999a82a"
+    },
+    "Bianchi32/TrueFrameClock.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "347e7479a5d7f8ce9d6d8b67b9128876d99c2b36f8aa9b97d7c455e3f8434209"
+    },
+    "Bianchi32/TrueFrameField.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "fa4eefee3730bfd8202d20baca0c472bbad38e13ddf9b9fc2a9b7b24bb6b1642"
+    },
+    "Bianchi32/TrueFrameScale.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "de8fe3bb704bd5cc1ed067c22efa730d98f17f1d9accdf1a8347b4adde663af0"
+    },
+    "Bianchi32/TrueFrameTravel.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "617e040d12cef4b002b4dba9c4b6992a4f9622b02ed48578d71c1274c619c5eb"
+    },
+    "Bianchi32/VolumeFlow.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "0bb60b9951a517e4978f86564ff28187098c246868d61db2ccc7035db59dcc50"
+    },
+    "Bianchi32/VolumeFlowDet.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "3019b4cecba8ea2c477ce19e80f7669e3278376f9ae92d9070624710d798e479"
+    },
+    "Bianchi51.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "25cb7debfb290965c8bdb68bb61872e8dab5827af11b4282fb2ad90786e5fda4"
+    },
+    "Bianchi51/Cao.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "0f17e4cc6c22d080a6b64d72af9241bfbc25d04b7a530490b9f90100b16cf6fd"
+    },
+    "Bianchi51/Chords.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "f1dd7edba7e0426b90a0925cab5e047a6fbad7161a80a6f8f5a16cde278ec788"
+    },
+    "Bianchi51/ChordsGeometry.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "015b19113e74d4aff1553e6c7f2ff63a44598187a9576169a70fe3e64399336f"
+    },
+    "Bianchi51/Common.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "3e21ee1d9c64640e63a6f3ad9d19b9c696b3ccf1f0b331419a3737e98dc57037"
+    },
+    "Bianchi51/Contact.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "5aeb31b19852be4ffc472638af891880b12f521ee25292880fde1be6bb691278"
+    },
+    "Bianchi51/Density.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "07732d4ba828ed8f170e6b47a9606610c53c9fa58563b1e20d49732ff7a280d7"
+    },
+    "Bianchi51/Essential.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "553079c7be69dd76d1465f38349da1549ee7d7d515eeab032b50975e798a0d0f"
+    },
+    "Bianchi51/Frames.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "beaeda6f41c7cc637aa86088823302f06812f8061e878325229008f109edef02"
+    },
+    "Bianchi51/HHW.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "36ce33772e1b87828e2980f96e1c37f2d5be5f98019ba253243a7a2f9dd55ba7"
+    },
+    "Bianchi51/Launch.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "55f69555f80abaa85d4bd0811ce4afc5fe6c128beaa1bd703d39b6854d8fcfdc"
+    },
+    "Bianchi51/Magnify.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "116e6081c841e8711b7bdd7d356a747e725f1a454c3a597691311c13965964a5"
+    },
+    "Bianchi51/Main.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "91224ef5ae86e5719e8f63581e4a40a0be9e7e0a0ec7c2087fe13b6dcccdd3e5"
+    },
+    "Bianchi51/Minimal.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "3c4d51b55c849bf41b1446d69f3c80940413f2f42b1de55397b8598e115d3f71"
+    },
+    "Bianchi51/Passage.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "b8b2e1db5836884a790cf8a8ab41783c2a6891496558daac6f207158e1ea21f1"
+    },
+    "Bianchi51/PassageField.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "8e1afac34bc9b5086dc9a3d74bfd30adf35d875452d0d99ea33ad9d125a80391"
+    },
+    "Bianchi51/PassageLimit.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "1308727c832b880850c777f38c59f4a8befe676c0a336b925b44bc1872d08315"
+    },
+    "Bianchi51/PassageTravel.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "cd5564f584e5d2364240228f9881e91b7a1094151e3cc3137de1238bd9889087"
+    },
+    "Bianchi51/Root.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "0aa77378bde780a147df72ee0d7777e2be3639de78b7ce9e19954330fd867cc1"
+    },
+    "Bianchi51/Route.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "19209a070e94ac91f627377b705f8cde1df35a50ccc14e2dc5546ba4728b168d"
+    },
+    "Bianchi51/Sample.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "685c5728660d2b253a699abc6f0b0a1cdf6dacf24ac74e75e8466643c97d0c8f"
+    },
+    "Bianchi51/Slices.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "d396068a84b787b918534e3bf201e45fb37224fdd6218fb5ec4cd66675584c54"
+    },
+    "Bianchi51/Standard.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "c65c3beb1d5e671cf1d012a19b6797c991675897a0281d9fc48762eff5a94db5"
+    },
+    "Bianchi51/Steer.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "ed8107703eb3d5428c5306d2d0755aff22f2e0ac56d70a315fa34377d28ef11a"
+    },
+    "Bianchi51/Target.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "8fdabd4fc548aeda842c48ab18fff660b292770a695a2fe75bbbaab630e03db4"
+    },
+    "Bianchi51/Ties.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "22dbd7ac0e7a4ba642dace052761b53d95b9508a62998e68fd747c3eec2082c0"
+    },
+    "Bianchi51/Vacuum.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "10b75594ecbefb92f31c1012b44ba23d995709f8a106750435e4a4b267c6f214"
+    },
+    "BianchiAttractor.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "1dcb42eafffaaac4bb0b6d1184eaaa6155f962fda3f4e6887fb86a3ae64c7c95"
+    },
+    "BianchiAttractor/Barrier.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "d4963e9896d68af0fe24bd3f7a66bc327c225e7b2d0913e59444de2d0cf62223"
+    },
+    "BianchiAttractor/Bounds.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "19a93e8dce540a4c210767a3482790051ef72c6d50f6e860eed958913e2746c6"
+    },
+    "BianchiAttractor/Conjecture.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "cc44be940afb4673c6aef37068bab2b3f7ed3672b4b94d828103e2bedad8ac56"
+    },
+    "BianchiAttractor/Determinant.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "c4e21123a042640d0e649bea7ca9fb4c61c8c9c370f485fccf6a80fffeeb170b"
+    },
+    "BianchiAttractor/Divergence.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "d7a739010506e7e29f2e57fa864d544948aa3cd54b3a721035bff7144c4bf8aa"
+    },
+    "BianchiAttractor/Escape.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "8b16596f1e5527b92db63b5da877ae2685e437cec481404da331394f00fa8dfd"
+    },
+    "BianchiAttractor/Euler.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "e3069505cd80e0ad67b9a89fbe2e76271fd15fc93a586fca73e94b7d11a75691"
+    },
+    "BianchiAttractor/Expansion.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "63cd9fc55b09afd6656d8f03347e2c4ddd5bcceee8cec702cabf466b30e08e9c"
+    },
+    "BianchiAttractor/Formulation.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "2b5d84c15ade92de39a2840da9b808f8c5fb9af74357dc3af506e102e8d135e9"
+    },
+    "BianchiAttractor/Generic.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "9fcf03d9af5e9996cf0d04bd2a2ead430f23266e2856ad7d1a0f751feeb73f58"
+    },
+    "BianchiAttractor/Lift.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "87ec80da7eb602101b8894c411b4e5c121f45fde43fb6e7968597a2f0db666a3"
+    },
+    "BianchiAttractor/Main.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "2b49fe9879cddec07e3550695f5eac47fe424e60d28ba15bd074bb34b50ebf44"
+    },
+    "BianchiAttractor/Null.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "179d5db35c67c676f2f519b09a0e77dcd5244e2a187850c2c0fafb6b03b74a52"
+    },
+    "BianchiAttractor/Power.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "eaa80c76ddb2cfcbbac35dea0d2a51a4ff5c8b1ec7ce97aad34150324b46960b"
+    },
+    "BianchiAttractor/Ratios.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "fd3bd9c694d55341d363cbb0c6f4048d34c7a67053de6000f0fbe09c6bb21d31"
+    },
+    "BianchiAttractor/Sector.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "90e7f7b56cfa28fb2b3d27dd040d2a7de3777908d0f86cbe52e05b61cba8c733"
+    },
+    "BianchiAttractor/Sign.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "cb6e9dbd9878a3c2432b7d68f41327bc619dc701b6353660faa32b6d043b5fbd"
+    },
+    "BianchiAttractor/Trapping.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "220347b11ae72c5fded0a8fed86234c835457c2e7c4890cd08ac481f3999aaa1"
+    },
+    "BianchiPast/Coordinates.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "135e7b70c1c3bb8be5002a45253082e6856e5f8744e3add1e569d1d1dce3778f"
+    },
+    "BianchiPast/Path.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "b5372825b46f161995686d0de9a8573ac27e444293bd95726f077434d1105f92"
+    },
+    "BianchiZero/Basic.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "deb18e8f90231e7d83ab9082addb3cf156839eebf2ccbf8319b12ccd988d49c6"
+    },
+    "BianchiZero/Continuation.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "2408ef52e100524c8972576207bfe3ac8e6c626da68b1df4c3855bf0684e6541"
+    },
+    "BianchiZero/State.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "7ccaf8ff42f06138f0529718050e28b5f47194a663c62bf2818f35a85efea084"
+    },
+    "Nonlinear.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "fb3b81e57a97f41d6a0ac405d3ca489682b4ada230df7de45bd1b10d8b6128de"
+    },
+    "Nonlinear/Asymptotic.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "2b25d79c2a74057ff38dba26e00edfaa39deee42f4d5354013d25ebef1ae5332"
+    },
+    "Nonlinear/Avoid.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "831bb2fa4f54480a73d9b093c05f63a525ddccc6ba6e7e37a206ed1d9c18f592"
+    },
+    "Nonlinear/Ban.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "9e6cdcbab0db1a5ea65a4b42745633b86a01962b18d87c652a33a128cf677f7a"
+    },
+    "Nonlinear/BanDefs.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "bd74ed3b68dbf541515ccb14c18bb228679d7ea589dc581b54633b34097ae2b3"
+    },
+    "Nonlinear/Beam.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "aa63e17035c32f8268d743bfac4038b399d546cbc561be1f67fd6182466d1495"
+    },
+    "Nonlinear/Capture.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "9c3ca0f4d938866522f91073e1f67b2ce6fe3c85250e0e3d98dac803ffebefff"
+    },
+    "Nonlinear/Colors.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "47264b18f36b642a4abec4d002ea2cf5df7a9e816c1e166a831de2999dc524ed"
+    },
+    "Nonlinear/Density.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "1455c394d3213526a5ff24cf8c8276f51f1bb0194d4c92fd9d8203e5deda57aa"
+    },
+    "Nonlinear/Dynamics.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "acc7d76d0c56adad3cb12ca355c458b83f798e7f680af06b969eb47bd9880aaf"
+    },
+    "Nonlinear/Ehlers.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "e703b1166708853dc297f0985f6ead53ba18efa2b08bc9e3f6bdeb7c4e56d770"
+    },
+    "Nonlinear/EhlersMobius.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "d84696904ba0c256a5f91fea8e54cc86cdc573c30ce694da17967d5845920a6d"
+    },
+    "Nonlinear/EhlersSpin.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "6efd840e18d7479a1a7813cb1a5c7b1fcbb176c99d13e3c957c26f229b6958a6"
+    },
+    "Nonlinear/Focus.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "4356c652c0e5285d997b6caa8466f37f26cea20e5510690366cb19fbd0191093"
+    },
+    "Nonlinear/Initial.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "3b54ea4b93b0c56220dbd70d16ace805563f9689f888bd8dba8330c5ae248d0a"
+    },
+    "Nonlinear/InitialCompact.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "d1db4adbeb6ebfe0577fcdcd6d99d298b2b14b4dd03cc3349b8b0927ccb74a97"
+    },
+    "Nonlinear/InitialSmooth.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "9deb9ef7adf65ca8cafe607514874d19e483e69a57bae26f5e796b723bf62fdd"
+    },
+    "Nonlinear/Joint.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "f2f4c2cadef927bdd7c1eb73a0feb87db34866c14a559b199506cf8078fc7906"
+    },
+    "Nonlinear/JointBase.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "36ac1a4ad7bfac4e9cedf79a70e98f7f3d8ba7b73b26a43d54de24b161cdd006"
+    },
+    "Nonlinear/JointBound.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "9987f0d822c6cf72ca69adc9c81aa0aa801a7d09ddb76912464750b4d9eb6d94"
+    },
+    "Nonlinear/JointInvariant.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "56838bf0b8892e2c83aebd9b24ba175ef149c17524df556f30930d5671d5bee1"
+    },
+    "Nonlinear/JointMixed.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "c570cf8456babcbbfcfd72453305daf1f3df17bfc72deeb79ab4dcd282744d1a"
+    },
+    "Nonlinear/JointResidual.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "03fd71267e71dc61dab9b77e55e7d1955dafe6dd1921da823deaa71b0fc72ebf"
+    },
+    "Nonlinear/Kasner.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "37f68e1b3c46774919e85ce9bc9baabcde0fdd20f66d06b6fde11680b03af2ca"
+    },
+    "Nonlinear/Land.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "7a26ea55e57ae4e0b6bcd28a65d9b68472a3ce1808db7f4597419f20c6843da5"
+    },
+    "Nonlinear/LandRay.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "cbf9a7368f4c0763176bcfa6cde5f74621bf5177d404532b470714a71781e4b9"
+    },
+    "Nonlinear/LandTarget.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "dcf8a8a50060b6bf3fbc7e1b9f18adc67f468d6779253d0ca5a1a9a073173b1d"
+    },
+    "Nonlinear/Launch.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "64727ac8b20128de583c4c6b1bdc6ad0fb3af791e579caf961892dcd2e4a90fd"
+    },
+    "Nonlinear/Layer.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "9fbf25c5deef010bbfb04f6d7beaa97aa03382c5fbc2395811634c2e8c05b686"
+    },
+    "Nonlinear/LayerAngle.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "9e326a7574fd4da97d961318a707eab9defdfdb6357aa01482c28e9dfa8fb872"
+    },
+    "Nonlinear/LayerBase.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "8369e63aa0457d58813032a2e1a762e5530ae3b86ef31ad3feff83ecabd5c44c"
+    },
+    "Nonlinear/LayerIntegral.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "521892ebe7e82ed1478ddd1796bf8ef71ca648456cf71dd366d0a5be990deaa2"
+    },
+    "Nonlinear/LayerKernel.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "a1eda314c686e483da7bb1010edbd8ed082838aa2eb4a37d15421984549bc052"
+    },
+    "Nonlinear/LayerLaw.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "6e426323f3c33fd3838bccfaa9239f74aaa9784c541652d956284c2c0389b712"
+    },
+    "Nonlinear/LayerLift.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "aad08dc68f61bfe1670048087959596936ecd1f0e3454d1e6020f226d46c8f2a"
+    },
+    "Nonlinear/LayerPhase.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "e3bc2a6aded4b08ef412f6457a8c244daf0a15586f47d9d969f2a0a9fa8a604d"
+    },
+    "Nonlinear/LayerProjection.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "faa2c80b93bc6330ea3dac62b22e6aaa54878bf498db28d9377be960e17e9f56"
+    },
+    "Nonlinear/LayerRoots.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "f28ac05736e860b2974875c1db541be34ab7a461d526830631d48ae2e4931d97"
+    },
+    "Nonlinear/LayerTrajectory.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "58a74f5a1f82a8f1fd847a82c9bb3870313c80c910745c095d0649e844a4aa63"
+    },
+    "Nonlinear/LayerWidth.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "f58fdc2654dd25c15662860c85176a3e23653a4e47e7a9612be667ebe4808ef9"
+    },
+    "Nonlinear/Main.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "33069144027a2404e7589cb52ec20a8d47c27915996e7e21b0b8524eef8961d3"
+    },
+    "Nonlinear/Physical.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "a583e5ad9edd503f7435d095ad7a59c5943ed8d3b33910ca1480e16d029208b7"
+    },
+    "Nonlinear/Potential.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "81433391493f045a581527fccb934537b91d295d7494e9882bf5f3512492c7c8"
+    },
+    "Nonlinear/Routing.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "d9517a436993331d4d07847e5e2b6423cd09be49820a8a65f7d5b87bfab9c3cd"
+    },
+    "Nonlinear/Seed.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "1faf2f9d0da33a05b89120fdd6c8fdc8ecbf20cf221cc45ae24c36aee1d9dc3b"
+    },
+    "Nonlinear/SeedClock.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "1869548aba6ddd97a872f5cd61d3462244e6a94e46c816369c66a9cc0cdf0380"
+    },
+    "Nonlinear/SeedFields.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "57eac557e5bb3097be4d9b4897443bc2628a20b52de6851bf6c1c78883121c9e"
+    },
+    "Nonlinear/SeedJet.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "3c1f780899f0e990990bd8b643d49baf8106a28944bfbef161ddaa821899f276"
+    },
+    "Nonlinear/Signs.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "abb37aaeb616101cbe964fab7c7de659e283e0a21cab30a5a5bac99afa15b723"
+    },
+    "Nonlinear/Tensor.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "f0a914e09aa3fb11acf2a57e0f87b9dde6f9fe3d90c29bcac8c22c06aee36ff5"
+    },
+    "Nonlinear/Tidal.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "59a3fa8934e6517299a6d0eccb5bbfe35c91d56cddb930db2725c9626fa10f48"
+    },
+    "Nonlinear/TidalBase.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "994f8d0536180f7f0ed62bff32ee9199a4189d695ea7e7bac36fd6bb881da096"
+    },
+    "Nonlinear/Trap.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "32448369323b2cd63f6940342118e28894576d40cc44035768b9cc2697c67006"
+    },
+    "Nonlinear/TrapBase.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "79a2a07e67e1c5a0055185c2eec86d383432e5341a907e485ed138a3d49b6ae3"
+    },
+    "Nonlinear/TrapCapture.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "2b1c34f84b94b1bcd70d9147a4ba4f962293c3987c5c706ee5ec5995c0c50260"
+    },
+    "Nonlinear/TrapExit.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "dbd20d2e70b316ceec8f0cb64028f43213b6238e2759121f575ab751328f53ec"
+    },
+    "Nonlinear/TrapInterval.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "15ec4c468c57dea3b43eeaee6e21b7f4a2dbe55d9015b6284485a7cc1d938252"
+    },
+    "Nonlinear/TrapLimit.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "85451f5b038cdd2f3a5daccc42aee587c979264cc1cfe5675dcbc474069d0f7d"
+    },
+    "Nonlinear/TrapPoint.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "6a57c28ac18e7c92b1030d854ac320a72f24282fd6f2c86a67ff30ffbd69d427"
+    },
+    "Nonlinear/TrapRates.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "ce27d81cd153da46947590f46a27f62be86f3333ec188a3930a31e4c9184469a"
+    },
+    "Nonlinear/Typical.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "312353afc54866a334eae5d135beafa8fff50b6a4ffef858eb674430ab14871f"
+    },
+    "Nonlinear/Wedge.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "1add6391c805efb07289a2274ac12cd17ead9a3fc3cc7944eb6436fad1de8faf"
+    },
+    "Nonlinear/WedgeBase.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "e78d9717804190e9c44fdcc7981287196a0336a009a48565cf27da68957eab42"
+    },
+    "Nonlinear/WedgeJet.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "885342752347a743f4fc80339d810253afb723e9e2b78e6aa3044162dad67a82"
+    },
+    "Nonlinear/WedgeMotion.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "a2f5414fdbd1eefe432e047e926f89dfcec9933c789d5e696d9cfec987c71db9"
+    },
+    "Nonlinear/WedgeOrbit.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "88be1eae478bcf8058164a51da134032a06c994e35ff2e8d767d8981f789ccb0"
+    },
+    "Nonlinear/WedgePlane.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "081b29b332cfa4b1cc994ff8bf5d03d0a5c068eb92830e95941bc1d5746bda18"
+    },
+    "Nonlinear/WedgeRaw.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "f258792746c685074e5fe5adaaec2316e31f8b13844bb156db6d8207edb4eaa2"
+    },
+    "Nonlinear/WedgeSpin.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "de6a8b2a8f4194a84e2823dcbcdf25176bced531719b9272a16b29bc1934f5df"
+    },
+    "Nonlinear/WedgeValues.lean": {
+      "sources": [
+        "CD"
+      ],
+      "sha256": "315d6ed7b999a6d32b092c950d1165337dd1eb8c8246f304e4a687db63ca440c"
+    },
+    "Repeated.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "4ba941679d8d581e5113e40776eebc99decfc639b835db77dc4cc4fc9c74e615"
+    },
+    "Repeated/Action.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "3e73eb68fcef8c1fbd83c87127ce943cc56b9e12c354f0147adfe4e7f6ecfcb4"
+    },
+    "Repeated/Augmented.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "ec016bf89de0ae4f4efb26c33493a1512867d251adb25f53cbaa0b730ff579c1"
+    },
+    "Repeated/Base.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "997b896e5fd5a67c6a24f6667fce95616d4b339e0c6c5bdc8d130fc55f64538d"
+    },
+    "Repeated/Cocycle.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "95e65351dcedfd8047a36da009ffdb10551df2e5adb6241943a8d05057ed617f"
+    },
+    "Repeated/Continuous.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "5d03a5fd8d7f233bbf23baae48d6608ca54d929218ed3b3b1d27a6fbea045b37"
+    },
+    "Repeated/Crossings.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "53b973397b05af4851a17eb0b13fa37ca2c312fe57515fb742aed854699ed04f"
+    },
+    "Repeated/Direction.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "24f8d04eec3c9aa4f56edbfcfe16656bf43fe4dd479b1e222a06614d6bd82dc3"
+    },
+    "Repeated/Event.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "90efa15ca2a179d7ba78a1a777059a065302a34255486a6108bff08aa2da3f1d"
+    },
+    "Repeated/FixedPair.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "db049200d3fc51c05c7def2e02d47d14527ddee20999f71ab318e74f96f1a89e"
+    },
+    "Repeated/Growth.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "365c239b255f7d03c528877eed43daadd1a9b2e5172bf5216e89402c62560ac3"
+    },
+    "Repeated/Horizon.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "3e44eae3794138d58699305bd00f16e8c04b588769369840379f44dd33bf9a81"
+    },
+    "Repeated/HorizonSample.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "5279fc2125418f7031b14dba183ffe0882a092eefcbdd7ea975d661a1c1dae58"
+    },
+    "Repeated/Instability.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "fe42cf607a55c5d93df2d37623a64e106f7e4872462452b6512487c9a007ae6d"
+    },
+    "Repeated/Jets.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "743675846e7a88c24103bfe3f6d9349e6837e51d9a960f2d8d34047d0bd60d02"
+    },
+    "Repeated/Lapse.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "1ceaa1109001dd2dc0b8511cdd0f42a7a0cf3ce1b91b2bd7ea4f76055abe97f0"
+    },
+    "Repeated/Late.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "fdb6c9d159c55590513b1ced25e856c56509ab9cdae5afa7bc6233df758b967d"
+    },
+    "Repeated/Line.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "daa88eecdc6687ee6737ca9b70b97593b979eecce312e56614f4baaf29bcd5b2"
+    },
+    "Repeated/Liouville.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "6b25259fd7410717453e3960f924ac0fec31bf730a05965e20d2807f8da14f7c"
+    },
+    "Repeated/Main.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "77f2fe066809ce57066ae51c90c6652869789030d3afd5b178944cc9e09763b7"
+    },
+    "Repeated/Minor.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "bcd90c0022eb91ad3688306f0781173c1202e242fea4eb43280e2aa07fd887b1"
+    },
+    "Repeated/Optics.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "e303e4473764629a2eb3892dbcdc63bc5fee0d3906cc2eb0abb3e9fb2d9394e5"
+    },
+    "Repeated/Orbit.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "55c974f3a31ae79647872a04b68d8d1cb4f3337d28aee3aa751069b2bc8baa52"
+    },
+    "Repeated/Param.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "238e15686c7796bc652921b5816bd8a359aa983e2f2012b876ce4147e596ba17"
+    },
+    "Repeated/Partition.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "9d80a8bce4191a8d19c34f811b38e105e6cad92b3d1c0effaa869e91660074b3"
+    },
+    "Repeated/Phase.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "e2c1ab114e795fb7ac4971e8c2b1a02a692ff46158335c2bbbb88c91c4af0ee9"
+    },
+    "Repeated/Physical.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "b178dd2aa63af03d0ba8d588a4085f3f3b50e0143e5fde7980f83727f77ef81e"
+    },
+    "Repeated/PointEstimate.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "b9481ca64bab41358a02b18f50735bfcccd1fe67a186bd0a69d52bd72653d7e3"
+    },
+    "Repeated/PointGrowth.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "73bea74e2507ecb77a07152ae4897f7d8dc6ee897540e898ea9f32d6a77e54fb"
+    },
+    "Repeated/PointSlice.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "217cc4e8a340099e6e019fa0787ba524b31d604ff04754e894acd4b7e46a9545"
+    },
+    "Repeated/PointTypical.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "5ecef1c05475c0add4ed7aaacd41565356207d5ac16177fb0c8e16b7668fd71b"
+    },
+    "Repeated/Propagator.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "d949dd7274990cc390e44706d8eb8664e5803db7e4a4ae07ae1e82121920e345"
+    },
+    "Repeated/Readout.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "321d071ce179c7b5f16f9ae07d8bcf53912be95c4a1cfcbee80b1835327cdd86"
+    },
+    "Repeated/RealBase.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "85db2372c88b83738489054219e66000de0c9f0679f219e68fa9ddba9c42772a"
+    },
+    "Repeated/Reconstruct.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "09ef7d1f373d2134bc1bb01024f476117c87d4fb6eb14c8daefd511773fbf6ad"
+    },
+    "Repeated/Regular.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "d13030a072de44fab59b792991bc119bfffe8092ee01b315c41efa581c591dc5"
+    },
+    "Repeated/RegularTransfer.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "9a981b6f1efe5ad5109ac5df23d018e3d95641e77f163b40eec474c2d2b208c9"
+    },
+    "Repeated/Restore.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "be93cc67a1c244117e18ff77bca02843eb854542cb073db9df89c6326777b5b7"
+    },
+    "Repeated/Sharp.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "37d3e15f45ddbd282d9d27adcac12f3992042a2e3ae92c4e48c1fb6d2a155a0b"
+    },
+    "Repeated/Slab.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "84852577ed8d712cc2f069eca1edbb5b86ebb3325b7014cd590297896d451010"
+    },
+    "Repeated/Trace.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "b03ae120d56fd9fc3c7115da24fb653401111b893bc8aa6c32ffb813305689f1"
+    },
+    "Repeated/Transfer.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "5982334eff9b6b95676fa1b2c7992bb70695dabfc158f2d2b18dc3876e1b5eb4"
+    },
+    "Repeated/Typical.lean": {
+      "sources": [
+        "B"
+      ],
+      "sha256": "0de25c04e7f1d384f7d5c18d02f6cad4c667ab2115e66c9b3f6789d2e54ec54b"
+    },
+    "Repeated/Visits.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "42d56431729ca2063539a5e95e316f5fec39c6c8fd434bdfdeceec3671e6b533"
+    },
+    "Repeated/Weight.lean": {
+      "sources": [
+        "B",
+        "CD"
+      ],
+      "sha256": "2f5e220566b4851c423a8992b65753a52421c0da4d4e6fff1e8232b476c99b10"
+    },
+    "Transition.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "9aeb9a58a4b13021c87f6141a2822de6e7ae45bf9e06de5070ad9a9df83a8e5b"
+    },
+    "Transition/Areal.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "a2d9a497b3d7775419cee82cb6f5c2c72096c3d15f760d6acbe40b7d77f318bd"
+    },
+    "Transition/ArealBridge.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "12438122ebb56956f384c96f1ef743dc6fb12237618d9e31139bc3bd709092a5"
+    },
+    "Transition/ArealIW.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "d91666969b48359a716d52947beedfe5884d91c3bc3cb2eab8b272d8fd8adfb9"
+    },
+    "Transition/ArealRadius.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "bacb7e05d0cc8980738c8bceedc2cb4715b52d017855a93cd8859fdf488dac16"
+    },
+    "Transition/Background.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "0b3be2c5c417aba1bdd380eaa4153b7b7fc39b1bbe89cca232a5c5c9213783a2"
+    },
+    "Transition/BackgroundField.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "49fcb2c254a20530c1863fc983d12111552be01438ed4996d1e26f529b107a84"
+    },
+    "Transition/BackgroundTaub.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "eca8b97d1ecc1a2b1615e5df074598fe326e9154f751e0812e28250cf604c2bb"
+    },
+    "Transition/BackgroundTube.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "bf3400ab728ced1d498e9fadaf1184393ed8f2e586586eab3e00bb45437ef624"
+    },
+    "Transition/Centered.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "b0e2cebc64ee341f7410f92b2743b9adc30115e38e216c016739d9d1d513839e"
+    },
+    "Transition/CenteredBackground.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "c4d229493fc0fe8590856c5158e51b84f84a5019b96ee4ac062c348431c453ef"
+    },
+    "Transition/CenteredTube.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "c92f1931a50d2d9af2a4cb3ca642912d5fa4e83337717ef554eb8e15f1ac9e80"
+    },
+    "Transition/Clock.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "5b252fa881307ea4d68f65c6a89957d077856b77467b87b14f64b1c27580f482"
+    },
+    "Transition/ClockForward.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "a1f94c102a95fc9ce684bad2525fe22936c671d488c72cc9169fba4d834e80dc"
+    },
+    "Transition/ClockInverse.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "59755026bd91dd952064afce881d7f3a0ded59ee99a1983c37282f399e627782"
+    },
+    "Transition/ClockRadius.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "b6c21fc0fc306ef56d744ff93275da7219531c5dc244d5cc8bffc4a70f76ff95"
+    },
+    "Transition/ClockUniform.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "275e8a02ef2fedc75a2d566340836afec65e601315d1ac0e9b2803836872535b"
+    },
+    "Transition/Counterfactual.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "adad68a7e8f9d1b3d6d60b443aad1fd3c6dddfc0d6fe8f6d00ed76366fc29513"
+    },
+    "Transition/Crest.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "92f7d95fac5b95611a7cf4b2c6d9b9fc35f2135cdb39e08fb3e6f93cbca31fe3"
+    },
+    "Transition/Crossover.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "0c8c8142acc833dadfc4f6061e4449ee420f143bbe52edfd796dcab262bc7d02"
+    },
+    "Transition/CrossoverAffine.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "f7331ee8927777e4dca2c88ec3bb336fdbcf8e2a6699438131da69659a6ac020"
+    },
+    "Transition/CrossoverBase.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "64d5fe4db30103e990ac90d43e559dd5e4da5cd0fb4311071a1d715221319b96"
+    },
+    "Transition/CrossoverBasis.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "a62cc617b5acf4b1d0682dde5ea4177381c8d58e50c22d22426d967e1418ea3b"
+    },
+    "Transition/CrossoverEdge.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "bb6a6e8c4daf36b6ecc60f1f0c5c585d328acddb637e3ed7fc6987da89054a7d"
+    },
+    "Transition/CrossoverJump.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "40d3da7eeaa8e3e0b59b04819e399da0343a59e5e27131551c2130e027821b12"
+    },
+    "Transition/CrossoverLimit.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "c4a66c68eae04850c0c459cbaaa384dfc28c815f95dc80ea41ddc70dc7dd68a4"
+    },
+    "Transition/CrossoverMatrix.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "476e8ed5acf35e6a64c309283d103953f726f3bd49f04761f1afc47abac26c16"
+    },
+    "Transition/CrossoverRatio.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "2bdf0c8e8da317f8b90afd58429d8a90968f848ed4f1f2642fa6c37feb06da1f"
+    },
+    "Transition/CrossoverScalar.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "892f84c73cd155ef40d5e681444a3542221057d643aa6671c578f98d5074600c"
+    },
+    "Transition/Curved.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "a57aa01952f21f34ebc48d4cda3cdcf5136a542bfd5c07196dc624998879a0c1"
+    },
+    "Transition/CurvedBase.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "c3d8eeb63a4404feaf18303043e66bd4c6aed314478f8489f2892682de425080"
+    },
+    "Transition/CurvedContinuity.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "5429d03edd7d63e02574fd878465f6b684471daae4829d71cf9c24820c0a7701"
+    },
+    "Transition/CurvedCuts.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "3ef15b0d6b3af211129204a8f9469cb65fefe6bd7872efc270b288f3496a0855"
+    },
+    "Transition/CurvedDiagonal.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "67f27edd823076b504c3852b521f9820bd2c59aa21fff8798e76074e2431774a"
+    },
+    "Transition/CurvedForms.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "6aceac87a85d0fd03fb719354bbc4d70c87615d5a5cb41b5affad6eae75ccfaa"
+    },
+    "Transition/CurvedFormsMatrix.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "ec74be0416cf031a2ec76d2d3958086f5b8315eed7bb977d4b29355189a45875"
+    },
+    "Transition/CurvedGauss.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "af8fd86904bdf6f537bf512f5ea3d4c75cd77f9ccf19ddc5555ec9e2b1891767"
+    },
+    "Transition/CurvedGaussBase.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "14f7196ef37e85a1335a7db76642c5756e354a7f457ce266d9bad08ad37ca4d5"
+    },
+    "Transition/CurvedGaussFrame.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "bfc818f51e5fce7ad7f785b06ce48d7ae8c3c59188be691baf6c2d85f6e902d5"
+    },
+    "Transition/CurvedGeometry.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "658b300b1ef5a1b216650511009b2db547f7edb8a3e194f373de3ec6c13903aa"
+    },
+    "Transition/CurvedLimits.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "6e838670cccde4621edf95329903ee84ad54f0415ed4517e74820d15e41c7026"
+    },
+    "Transition/CurvedMatch.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "a9ed8de6f428f6169ed82bcf1b0e98279360de304694c833735badc30a331742"
+    },
+    "Transition/CurvedMotion.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "d429bd46e44923d2e53d68b89c139f1f87f213a10b4f4df09dd0e2175203acff"
+    },
+    "Transition/CurvedObserve.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "ca3f08357e30db07472afce8e410d490030a3eafd6124a8f941b501b5eaf586b"
+    },
+    "Transition/CurvedReference.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "21ca919422c134fa77803ed6b362f003f87b86ffad874ff3dae59960c868ebc1"
+    },
+    "Transition/CurvedTidal.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "f58ae66a6ac22760abd563338f896954f0a7c3c68c3a65c548315145142a41f3"
+    },
+    "Transition/CurvedWave.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "aa3cd7b84b47c58b207867d81767c1d6b01fe8ad01c8243f35ef3fe0f0793cf3"
+    },
+    "Transition/CurvedWaveEntry.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "54ed4007be2772308f179bfed98a08c5691f13c7a5a90184cc441f8ef1ac4931"
+    },
+    "Transition/CurvedWindow.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "f80891a847aa53f3be0b05de78522cc7a2f7bf4d10c7ce19c9f042c9bd9b4c6c"
+    },
+    "Transition/CutGain.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "fa55549eb5ebc5c68672fe389c66ce79c2f9b09852a8bac177f44dafc12bc54b"
+    },
+    "Transition/CutGainBase.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "411731bc8a286b01a171d33291280649ff0ca05687c9a95ae9a1fab414397762"
+    },
+    "Transition/CutGainError.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "47b8b8ca9b566bf5f1312a7da259541c95577e8a2ae230c51901bf69f52c6777"
+    },
+    "Transition/ExistBackground.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "27aded1030e0d09634301728289bfde2b7049446dff24e3cb17252b5e040e37f"
+    },
+    "Transition/ExistBackgroundClip.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "aac171012c61151182e2aaa27f34f93eccd18fed6bc84035fe5cba279de21471"
+    },
+    "Transition/ExistBackgroundRadius.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "eb974a2dd06573a6bf8027390d41bb58aaa6c4aaf48a4896723a033f7a589b1c"
+    },
+    "Transition/ExistBackgroundTilt.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "ee3cf7635202c35b55d2147f2b58dbcf871b5e747a9a2c9bde779ac45cbd5d8a"
+    },
+    "Transition/Frozen.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "49f74b80de032aa3da96b87bb10a9ffc1be1f61e199f32c717e76b43d1e601d3"
+    },
+    "Transition/Gain.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "7ef5a63bbcf9dce83cde8400c0fcc42a32a4d4426df1f3c24e3a845b916c2fe7"
+    },
+    "Transition/Instance.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "84b2b7d7afdd0ef69f12e1947e6d91f616425e31043886af4fc32c3882552bc0"
+    },
+    "Transition/InstanceBase.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "f482afafadaa5bf0997b9467a52a3c36fe94e50fbc57c41d21c3addb7b1746a6"
+    },
+    "Transition/Interface.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "d0e7627167747eb7b9646fada94177e3527e3d61c7da9805e176c64cb2611ee2"
+    },
+    "Transition/InterfaceExist.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "53f7e6b86f4bc19f4b0fc2c67c35ccab006eb9b6b570af7917ba1e70a47588e7"
+    },
+    "Transition/InteriorSeed.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "993e2973f1ef3abffb5abd15a4112cf6441fc682c75f46fa87acd799f5ee52c2"
+    },
+    "Transition/InteriorSeedBase.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "91300d1221b1b7bae0cadc8d08bec0ff4d16cdc1a4aa026d126dda193d218e44"
+    },
+    "Transition/InteriorSeedReturn.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "db05ff422adc1dd1ff67ace64c6f46db74739f1a755ee3ed051003368626c0e5"
+    },
+    "Transition/Joint.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "2a77320d06a88695ed28f9a75f219cbf322fd3f118ef9519aa618a0efbf5fee4"
+    },
+    "Transition/JointBase.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "9ec4c9a30f8f9bf98fd90b69f5a5c3a234a6dc7f52e1b15e5f2dcd026e5ca6fe"
+    },
+    "Transition/JointCompact.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "63f8aeb151291cfc9303adac28d62d93722100b3d526b1f17c75e3de37b6b1db"
+    },
+    "Transition/JointFinite.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "bc0613ddc5145dceeefd272c352e44a60102eccf9f562c67b41317a5c85279af"
+    },
+    "Transition/JointLarge.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "0da12cf21e7fc9bee089e30e40395e42b5782b03576a1612ebcd629fd2240b8f"
+    },
+    "Transition/JointRanges.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "2c3dbd2523bc0d6fbd8c88ce47082c783adedc5297de9de1a9f7dc2f93debddc"
+    },
+    "Transition/JointSmall.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "4a37db46fd634e7aed3b5eaaec98da442e7e83041f967660a5bfbc3af0fc330c"
+    },
+    "Transition/JointSpectral.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "05051f21f5ea80256eb3e76b295966061ce38a8c1e01e7f58d66b4cec26a2520"
+    },
+    "Transition/JointWeight.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "ba44b61e5878e31b9def59f44c25c72e9a2c6cf69797f88b70cc79dae21b06cd"
+    },
+    "Transition/JointZero.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "6408e1b53e7929834b7675b5820965b846f3198e5dec477d2e294aa84ad31c23"
+    },
+    "Transition/Leading.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "e2b15261926bf6e225965b3de255770c9e96b31e5a76c6a4f1b5b37c736c3a62"
+    },
+    "Transition/Lift.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "8c53595f275d519c456cc18277c376ff7315134355d2f6b80f240d3247aabcbd"
+    },
+    "Transition/LiftAlgebra.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "f716835120fb70449110be55ce281536460c0d02b401e8e82ca42d8a7ed1dc3a"
+    },
+    "Transition/LiftDynamics.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "69503951313c56b7357c5906efb8bbedc5df161e368de3104aaf10dd8c3ca5ee"
+    },
+    "Transition/LiftLine.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "97b0e76938e78bae0df8180ec02a3e03d1ec083768b5dfc9e6f0f88d5f3e47ee"
+    },
+    "Transition/LiftPhase.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "34ffa8470e3feee93fb0a9a2c3e02599c56f4f1b7641a20deb69b7e466724a9d"
+    },
+    "Transition/LiftRead.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "9a1f05767771d9152842cf2b5c91ec4344437e1cd0adbe950fb51eb829e0071f"
+    },
+    "Transition/Longitudinal.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "5ecb7dace5e8e0d174a2a50dc6663eb64edbff820d19d937e49dcbcd3f995563"
+    },
+    "Transition/Measured.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "c28022e50a25e4b88c3b694b63e8edf29f0a06f5cc06b8a4d101aeead0bca393"
+    },
+    "Transition/Normalization.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "0e85d856b203adbaa59de63e5d46a01b5660804c7c6b52f08e5212818c8663c3"
+    },
+    "Transition/OnShell.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "9f91a54b45b763fafe9af45535c176e97831a4ab43091755f6aa899a430463f8"
+    },
+    "Transition/Passage.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "2a3ca6d46094775229ad79cdc572e53efcc66bcec916c22eb755f1cdadbf9754"
+    },
+    "Transition/PassageBackground.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "63a857e44c5f36d2997be44e09994dad0fc1ab9ae26b05df2d51612681add1b8"
+    },
+    "Transition/PassageBase.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "eb3f3e95fa2a7ea8fc33139281658c41e7444dd7268af23b5658b4fdb8154301"
+    },
+    "Transition/PassageConverge.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "d3d59ec304edeee60c2ba028cc18300a4a8e92823b1d10318cd723f4bf43fa8d"
+    },
+    "Transition/PassageCounter.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "fea9700a18022a6dc3287905c6ed7682566a38bfa500db97c503b2c4a469f88d"
+    },
+    "Transition/PassageEnter.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "9bdbf9506f6523e6c43059d205a82e231c8520798b45a0fa7da27fda51eb7ec4"
+    },
+    "Transition/PassageEstimate.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "4b03567352e244095df459f3a7644fbbf696f3acf546a8f913a457c6e04bad6b"
+    },
+    "Transition/PassageLeave.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "e102570124c766d4c650c965e4d78c714399a97169a6d6096d24ee68d85ac1ec"
+    },
+    "Transition/PassageLimit.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "64d49a473cc0a597a4a1989608389523da51ba8032e879a8628fc4bf8ce939ef"
+    },
+    "Transition/PassageModel.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "71596d8738c49f224d033cf9bedbba4a79b4c01a30f6e66bfd6dffce2ce135ea"
+    },
+    "Transition/PassageModelWave.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "087d4081d3a224fa8e82ede0a442f2860734e7e1d8e95be7ca066eab0c92adbb"
+    },
+    "Transition/PassagePhysical.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "c1c617ff46b5b30bc1ce7ef91594e78e0481e61ffb11f820de6b0b43efea3997"
+    },
+    "Transition/PassagePreserve.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "c508e93d902aec7eec291888828f3425f429140f9b1b0857183ebbe073fc0772"
+    },
+    "Transition/PassagePreserveBase.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "34d6273cf7502b68ec39b2e2830fb7a8a815353be4b3546810d341defaf230fd"
+    },
+    "Transition/PassagePreservePath.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "7f118f931fd1a745cca2ec187049b2c7109aac57340e1756d2cf533c5447006b"
+    },
+    "Transition/PassagePreserveRates.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "3aecaf70dcacefca662ee782287881c12582fe051ab35b04d3a7026169d3d399"
+    },
+    "Transition/PassageShift.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "0d2322e3b71a106721ba400ecefa6642751924256084fcc1aba61e61128ee713"
+    },
+    "Transition/PassageTable.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "26615bd08f0e1a67363c6b385fde08ef7635b0de62ca34ef6146aa1212e6248f"
+    },
+    "Transition/PassageThird.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "926604112521855079325ec51181a03cce82d4b6cb8e7afc8ad544efef9a4003"
+    },
+    "Transition/PassageTrial.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "2c8971aa352b2c7b511438f8699980e240c694bd8c834fe68f7a1e5b9ef6c520"
+    },
+    "Transition/PassageUniform.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "3a5b36d850e6bfb0658028658674aed799736a729169ca1b8ba933e56db0535d"
+    },
+    "Transition/PhysicalGain.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "83798dea499f371a8ba01f5f268859f14c906a3295016287f0c9835336295af3"
+    },
+    "Transition/PhysicalGainBase.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "f22831bd617c65bfc12352f29cfeb249b5f7dfbca4be462b8dbc493713f9d1d6"
+    },
+    "Transition/PhysicalGainReadout.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "e99d4f3339d42f1c68b6e5cc70ef0e44b8871b789a478f9f3bfc9c8c36b8285f"
+    },
+    "Transition/Propagate.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "54cd413b3f0bd738410ff450b981adc546d46324bd559559cb66f34c28eb13bf"
+    },
+    "Transition/Radiation.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "bc880d28ac7646e2c512b03e2b921c331e2db149cec963e1f40f883f05bf52d3"
+    },
+    "Transition/RadiationBase.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "cfe0a13b8b2f8a88b205b3af9fa7f178416ed11c1548f27045712e3fcbfff153"
+    },
+    "Transition/RadiationChange.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "c2a304d8e46fca03e2e30fbb1148a648ef8c6d32dcdac8a8b8c83e2af6349e10"
+    },
+    "Transition/RadiationEnergy.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "f09bb4cea64556736be9ffd4bb517d478c27892057d5751be89cd653ca4bc793"
+    },
+    "Transition/Readout.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "f15daf72fbf269bd45d7464bbf36dc88f39308300b62d0ab07fa87bba347c2e9"
+    },
+    "Transition/ReturnGain.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "0fd8ebcae9d37ca2f487f039f18e5d5ecb27159f71563b4abcab9ed03f763fb2"
+    },
+    "Transition/Scattering.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "3f3f0668c94bf0a7df83f90ed61f1d5b49d005149da11ac0f8ae82e8260c4e46"
+    },
+    "Transition/Shear.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "bdca8f381b9afe2faed1927a94ad2fd52c30a9a2fdf2fa1e08e75b6acdb58e12"
+    },
+    "Transition/ShearBase.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "72e79de2783dd58a7e403ff2dcbd99cd871de3411a47e758d155d3465889f0a0"
+    },
+    "Transition/ShearIn.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "fe80700f57ceb389ecec99d00b4384de9b56e59c9a195e90ccebf1897254e192"
+    },
+    "Transition/ShearMatrix.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "1ff240224139da9c44090af5565326ad8cd587a7993e27f6541df77bfb52622e"
+    },
+    "Transition/ShearOut.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "f5d610a16940696a250eb33627e18c8512beaccdccc897dc6241881759d63668"
+    },
+    "Transition/ShearPhysical.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "b15098dcda8fdf066c3659c04febf4200e610793e3bb111e6659f3724a876742"
+    },
+    "Transition/ShearScalar.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "d915317c358e89675140602097fb28f014298805ccacf7f8739ac3a476ab5bac"
+    },
+    "Transition/Tilt.lean": {
+      "sources": [
+        "A",
+        "B",
+        "CD"
+      ],
+      "sha256": "44bd36c44f1c8c82e1d2872d2c8f0be64aa2fd1c877d5379bd34084ff0a80f55"
+    },
+    "Transition/TiltAugment.lean": {
+      "sources": [
+        "A",
+        "B",
+        "CD"
+      ],
+      "sha256": "a1e4b45409f84d1c29c55e7852677419c8d241c4fb55663ea1687391e39db692"
+    },
+    "Transition/TiltBackground.lean": {
+      "sources": [
+        "A",
+        "B",
+        "CD"
+      ],
+      "sha256": "e8b7b1a261b93f03c987e56cd364a8b7ef22793f69bc955975eec48a1fe57c58"
+    },
+    "Transition/TiltBase.lean": {
+      "sources": [
+        "A",
+        "B",
+        "CD"
+      ],
+      "sha256": "dead9208f3f80ef0a31f7523930d72b4cb27822459604b3f33443b371200020b"
+    },
+    "Transition/TiltChart.lean": {
+      "sources": [
+        "A",
+        "B",
+        "CD"
+      ],
+      "sha256": "ec4a0cd4d66b7daf0206fd25bedd43afe618883df8b79cdf7d18fb6a2cf2eab9"
+    },
+    "Transition/TiltGauge.lean": {
+      "sources": [
+        "A",
+        "B",
+        "CD"
+      ],
+      "sha256": "bddc32cb6940ca7ae2ca4c068564d2c4f8c6fecec066a607a27e345734e0c265"
+    },
+    "Transition/TiltInfrared.lean": {
+      "sources": [
+        "A",
+        "B",
+        "CD"
+      ],
+      "sha256": "e50beab5437cee21fdda2a56c528e32fb8bc9f91f72df8775656d85b127c3d80"
+    },
+    "Transition/TiltInterface.lean": {
+      "sources": [
+        "A",
+        "B",
+        "CD"
+      ],
+      "sha256": "2c180df6c77ceab6e41b961e1cde37862280325cd8ce208fc2ed6c39e9609d22"
+    },
+    "Transition/TiltMode.lean": {
+      "sources": [
+        "A",
+        "B",
+        "CD"
+      ],
+      "sha256": "5ec4f5ca6cc3a62f6ac8b957f47821fc9db543594c814d5b52b201ceea7b1b39"
+    },
+    "Transition/TiltPhase.lean": {
+      "sources": [
+        "A",
+        "B",
+        "CD"
+      ],
+      "sha256": "13f9de3a808e5a08c86741fcbb4a94c8cf7f71d59c38ff354748142d96c589a6"
+    },
+    "Transition/TiltRecover.lean": {
+      "sources": [
+        "A",
+        "B",
+        "CD"
+      ],
+      "sha256": "a8eb3da49a41c7b0fc3c5e347586b5e4c7e6efce2ae0d8afc1faf467b0aeba51"
+    },
+    "Transition/TiltVI.lean": {
+      "sources": [
+        "A",
+        "B",
+        "CD"
+      ],
+      "sha256": "c69ab9b8ef9edf61292ce223cce98ebe9cce316c7f6ed76b18536461588895b6"
+    },
+    "Transition/Transverse.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "e06f88c57922c950d916f6d0897931989194a357088696962ddb39d638a9a536"
+    },
+    "Transition/Uniform.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "9211fce1c41dc039291f9fcd6320f8b78d3d71b6426789706312452cde1b6a46"
+    },
+    "Transition/UniformBound.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "09c972a9f8011062a6aa003fb983e47573082b9344d572f613af84e8788a6488"
+    },
+    "Transition/UniformCenter.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "ef6559bb1e0955210596236fa882a25a54faadf0449309a0704fd93f2d3d303e"
+    },
+    "Transition/UniformSmooth.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "e656664d7ac6ee92c4a0f0765d8a87b79c83bf0f868dfbcc8190101e04a2158d"
+    },
+    "Transition/UniformSpace.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "d7f9c4f59d94331df68ef4637161bc20b5f165c7ddd665070e8397fd20f18dd7"
+    },
+    "Transition/Visits.lean": {
+      "sources": [
+        "A"
+      ],
+      "sha256": "88ae9ae8e88e54cc6d0b2a13fe5c218dc3ed74e81def10789e2578bc5f98abad"
+    },
+    "Transition/Wall.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "766620039f8875ccef9db837ef71573f7db1ed3984aae8339112d2c2fc2702ec"
+    },
+    "Transition/WallBasic.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "1c1a3350f4c712dc2417df98ec896bb6535af2b8b2db8018e57392aa95b96cfe"
+    },
+    "Transition/WallExistence.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "8fccfaedd5b15f704a2d213dc54420583e7294822a803ed234230c6d908438a2"
+    },
+    "Transition/WallFrame.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "b42d5041caf0eb536a3570a99bb2526ed7e5ed9dc78869479eac3be6ebdbbe15"
+    },
+    "Transition/WallMatrix.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "fe7139dd453cb4186c567a724ff1e15dbe20485c0506db978766c3a15f5e1b0f"
+    },
+    "Transition/WallODE.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "230d7c8e2f2312382a3ffc9b41d902bc477b9cd9f322c9bf5c47515ae3b42a0e"
+    },
+    "Transition/WallProfile.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "e0a9b02062b644fa02f645e0fcbe378110da7ffc80a8d4b811d533b54d1c27c5"
+    },
+    "Transition/WallSolutions.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "fcb74dbd550722201c95dd0b640923e3d9a15583c0486b6f1b3450bd17e2c6db"
+    },
+    "Transition/Wave.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "88d01386ae41e1a3b5ae102a0360a535a1f8efedc25849375f570abe7f794092"
+    },
+    "Transition/Weyl.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "b9e20be8cb12af95c943085a0460be811783aaa1486f84fec979d43f7d3f091f"
+    },
+    "Transition/WeylBasic.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "e91b9142bf098ab7b4b8fdf35eeb04ded4517daec0620d106e0934df9a014f08"
+    },
+    "Transition/WeylContinuous.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "7f73508d874152a11f96bd3df020003f1651102805d778b1f3f2740bc8c03965"
+    },
+    "Transition/WeylDerivatives.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "f81de3e960044be98fe585340ab8cf0546d33e3d0c7072acc72b61f58f0dcc38"
+    },
+    "Transition/WeylEndpoint.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "6316586150fe79240e657af382716cba2475da1d095eda9a7e331d05bc477b0c"
+    },
+    "Transition/WeylLimits.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "017e6033919f315b667dcadec73e0f740cdae6973e17898173a6929cd041a8a9"
+    },
+    "Transition/WeylLocal.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "a523517905a0fc3de2fcf95a62e85a28d57c5ef19af9222b0186ff21ed1ef209"
+    },
+    "Transition/WeylMode.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "784e23d07f1bb16874c5693f0943e3a66bdfade737a3cbf57700b0beb70bc21a"
+    },
+    "Transition/WeylProfile.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "4fc0a7c12eb7160c80558881deeee0852e360faa3cfdfcff1e6495a3bc7e2ed7"
+    },
+    "Transition/WeylRatio.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "072829ab1010eeebcb84b42e66374e91fa3cd0f1f1ec7c44e3d1b80d817b2236"
+    },
+    "Transition/WeylTail.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "de27b25a2a4661095adf85e1b65e902046a7a7021689d372eeb6df6ba728d7dc"
+    },
+    "Transition/WeylTransfer.lean": {
+      "sources": [
+        "A",
+        "CD"
+      ],
+      "sha256": "916654b4d6a3563d462adfdf9bc854c11ac6402c968fa5d940df9137eeae4d1b"
+    }
+  }
+}

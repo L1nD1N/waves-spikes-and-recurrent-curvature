@@ -1,0 +1,562 @@
+entry\tdependency\tedges\tshortest_project_path
+Repeated.pointwise_instability	Bianchi51.typical_attractor	5	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.visits_quantitative -> Bianchi51.typical_attractor
+Repeated.pointwise_instability	Bianchi32.Occ.pick_time	7	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.sampled_ae -> Repeated.Horizon.sampled_compact -> Repeated.Horizon.sampled_window -> Bianchi32.Occ.pick_time
+Repeated.pointwise_instability	Repeated.D_ne	4	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.weight_ne -> Repeated.D_ne
+Repeated.pointwise_instability	Repeated.E_ne	4	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.weight_ne -> Repeated.E_ne
+Repeated.pointwise_instability	Repeated.Expands.lower	3	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Expands.real_point -> Repeated.Expands.lower
+Repeated.pointwise_instability	Repeated.Expands.real_point	2	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Expands.real_point
+Repeated.pointwise_instability	Repeated.Expands.typical	4	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Expands.typical
+Repeated.pointwise_instability	Repeated.Grows.congr	4	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Grows.congr
+Repeated.pointwise_instability	Repeated.Horizon.log_clock_mono	6	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.tail -> _private.Repeated.Horizon.0.Repeated.Horizon.block -> Repeated.Horizon.log_clock_mono
+Repeated.pointwise_instability	Repeated.Horizon.sampled_ae	4	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.sampled_ae
+Repeated.pointwise_instability	Repeated.Horizon.sampled_compact	5	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.sampled_ae -> Repeated.Horizon.sampled_compact
+Repeated.pointwise_instability	Repeated.Horizon.sampled_window	6	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.sampled_ae -> Repeated.Horizon.sampled_compact -> Repeated.Horizon.sampled_window
+Repeated.pointwise_instability	Repeated.Horizon.tail	4	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.tail
+Repeated.pointwise_instability	Repeated.Interior.c	3	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Interior.c
+Repeated.pointwise_instability	Repeated.Interior.constraint	3	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Interior.constraint
+Repeated.pointwise_instability	Repeated.Interior.d	4	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Interior.c -> Repeated.Interior.d
+Repeated.pointwise_instability	Repeated.Interior.delta	4	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.weight_ne -> Repeated.Interior.delta
+Repeated.pointwise_instability	Repeated.Interior.e	3	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Interior.e
+Repeated.pointwise_instability	Repeated.Interior.strength	8	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.state_N -> Repeated.N_deriv -> Repeated.Interior.strength
+Repeated.pointwise_instability	Repeated.Interior.tilt_eq	4	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Interior.constraint -> Repeated.Interior.tilt_eq
+Repeated.pointwise_instability	Repeated.M_cast	4	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.regular -> Repeated.regular_center -> Repeated.M_cast
+Repeated.pointwise_instability	Repeated.N_deriv	7	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.state_N -> Repeated.N_deriv
+Repeated.pointwise_instability	Repeated.Physical.decoded_eq	3	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq
+Repeated.pointwise_instability	Repeated.Physical.event	2	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Physical.event
+Repeated.pointwise_instability	Repeated.Physical.fixed	4	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed
+Repeated.pointwise_instability	Repeated.Physical.pair	3	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Physical.event -> Repeated.Physical.pair
+Repeated.pointwise_instability	Repeated.Returns.at_events	1	Repeated.pointwise_instability -> Repeated.Returns.at_events
+Repeated.pointwise_instability	Repeated.Returns.augmented	2	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented
+Repeated.pointwise_instability	Repeated.Returns.expand	3	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.Returns.expand
+Repeated.pointwise_instability	Repeated.Returns.measured	4	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured
+Repeated.pointwise_instability	Repeated.Returns.regular	2	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.regular
+Repeated.pointwise_instability	Repeated.Returns.relational	2	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational
+Repeated.pointwise_instability	Repeated.Returns.signals	3	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals
+Repeated.pointwise_instability	Repeated.a_deriv	7	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_c -> Repeated.a_deriv
+Repeated.pointwise_instability	Repeated.ae_all_fourth_pow	5	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_all_fourth_pow
+Repeated.pointwise_instability	Repeated.ae_eventually_det_pow	6	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_tendsto_mulVec -> Repeated.ae_eventually_det_pow
+Repeated.pointwise_instability	Repeated.ae_fourth_pow	6	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_all_fourth_pow -> Repeated.ae_fourth_pow
+Repeated.pointwise_instability	Repeated.ae_fourth_weight	7	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_all_fourth_pow -> Repeated.ae_fourth_pow -> Repeated.ae_fourth_weight
+Repeated.pointwise_instability	Repeated.ae_point_fourth	3	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Expands.real_point -> Repeated.ae_point_fourth
+Repeated.pointwise_instability	Repeated.ae_tendsto_mulVec	5	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_tendsto_mulVec
+Repeated.pointwise_instability	Repeated.boundary_late	5	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.boundary_late
+Repeated.pointwise_instability	Repeated.clock_lower_ae	4	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.clock_lower_ae
+Repeated.pointwise_instability	Repeated.crossing_near	4	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.crossing_near
+Repeated.pointwise_instability	Repeated.crossings_quantitative	3	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.returns -> Repeated.crossings_quantitative
+Repeated.pointwise_instability	Repeated.d_deriv	7	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_c -> Repeated.d_deriv
+Repeated.pointwise_instability	Repeated.delta_deriv	7	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv -> _private.Repeated.Phase.0.Repeated.unphase_deriv -> Repeated.delta_deriv
+Repeated.pointwise_instability	Repeated.delta_prime	8	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.delta_prime
+Repeated.pointwise_instability	Repeated.deriv_realSignal	5	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.jetDecode_realSignal -> Repeated.deriv_realSignal
+Repeated.pointwise_instability	Repeated.derivative_volume	5	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume
+Repeated.pointwise_instability	Repeated.det_deriv	6	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.det_deriv
+Repeated.pointwise_instability	Repeated.event_det	2	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.event_det
+Repeated.pointwise_instability	Repeated.evolution_continuous	6	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.travel_deriv -> Repeated.evolution_continuous
+Repeated.pointwise_instability	Repeated.fixedReadout_eq	5	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.fixedReadout_eq
+Repeated.pointwise_instability	Repeated.fixedReadout_lift	6	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.fixedReadout_eq -> Repeated.fixedReadout_lift
+Repeated.pointwise_instability	Repeated.fixedReadout_relabel	6	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.fixedReadout_eq -> Repeated.fixedReadout_relabel
+Repeated.pointwise_instability	Repeated.fixedTilt_eq	7	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.fixedReadout_eq -> Repeated.fixedReadout_lift -> Repeated.fixedTilt_eq
+Repeated.pointwise_instability	Repeated.freq_ne	3	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.freq_ne
+Repeated.pointwise_instability	Repeated.fund_deriv	6	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.travel_deriv -> Repeated.fund_deriv
+Repeated.pointwise_instability	Repeated.fund_self	6	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.travel_self -> Repeated.fund_self
+Repeated.pointwise_instability	Repeated.fundamental	5	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.relMeasured -> Repeated.travel -> Repeated.fund -> Repeated.fundamental
+Repeated.pointwise_instability	Repeated.generator_action	6	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv -> Repeated.generator_action
+Repeated.pointwise_instability	Repeated.generator_trace	8	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system -> Repeated.generator_trace
+Repeated.pointwise_instability	Repeated.horizon	2	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.horizon
+Repeated.pointwise_instability	Repeated.horizon_decay	3	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.horizon -> Repeated.horizon_decay
+Repeated.pointwise_instability	Repeated.interior	3	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.interior
+Repeated.pointwise_instability	Repeated.jetDecode_realSignal	4	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.jetDecode_realSignal
+Repeated.pointwise_instability	Repeated.lapse_deriv	6	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.lapse_deriv
+Repeated.pointwise_instability	Repeated.large_minor	4	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Expands.real_point -> Repeated.point_volume -> Repeated.large_minor
+Repeated.pointwise_instability	Repeated.measured_volume	5	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume
+Repeated.pointwise_instability	Repeated.obs_det	7	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.screen_weight -> Repeated.obs_det
+Repeated.pointwise_instability	Repeated.observation_apply	3	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.observation_apply
+Repeated.pointwise_instability	Repeated.pairReadout_eq	4	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Physical.event -> Repeated.Physical.pair -> Repeated.pairReadout_eq
+Repeated.pointwise_instability	Repeated.pairReadout_relabel	5	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Physical.event -> Repeated.Physical.pair -> Repeated.pairReadout_eq -> Repeated.pairReadout_relabel
+Repeated.pointwise_instability	Repeated.pairShift_relabel	6	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Physical.event -> Repeated.Physical.pair -> Repeated.pairReadout_eq -> Repeated.pairReadout_relabel -> Repeated.pairShift_relabel
+Repeated.pointwise_instability	Repeated.param_volume	4	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Expands.real_point -> Repeated.point_volume -> Repeated.param_volume
+Repeated.pointwise_instability	Repeated.point_growth	3	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Expands.real_point -> Repeated.point_growth
+Repeated.pointwise_instability	Repeated.point_param	5	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Expands.real_point -> Repeated.point_volume -> Repeated.point_sublevel -> Repeated.point_param
+Repeated.pointwise_instability	Repeated.point_sublevel	4	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Expands.real_point -> Repeated.point_volume -> Repeated.point_sublevel
+Repeated.pointwise_instability	Repeated.point_volume	3	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Expands.real_point -> Repeated.point_volume
+Repeated.pointwise_instability	Repeated.pointwise_instability	0	Repeated.pointwise_instability
+Repeated.pointwise_instability	Repeated.primitive_deriv	5	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.primitive_deriv
+Repeated.pointwise_instability	Repeated.primitive_relabel	6	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Physical.event -> Repeated.Physical.pair -> Repeated.pairReadout_eq -> Repeated.pairReadout_relabel -> Repeated.primitive_relabel
+Repeated.pointwise_instability	Repeated.r_deriv	8	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.state_N -> Repeated.N_deriv -> Repeated.r_deriv
+Repeated.pointwise_instability	Repeated.raw_deriv	5	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv
+Repeated.pointwise_instability	Repeated.raw_self	5	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_self
+Repeated.pointwise_instability	Repeated.realWeight_deriv	7	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv
+Repeated.pointwise_instability	Repeated.realization	4	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization
+Repeated.pointwise_instability	Repeated.regular_center	3	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.regular -> Repeated.regular_center
+Repeated.pointwise_instability	Repeated.regular_continuous	3	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.regular -> Repeated.regular_continuous
+Repeated.pointwise_instability	Repeated.relBoundary_late	3	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.regular -> Repeated.relBoundary_late
+Repeated.pointwise_instability	Repeated.relMeasured_volume	3	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume
+Repeated.pointwise_instability	Repeated.relScreen_weight	4	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.relScreen_weight
+Repeated.pointwise_instability	Repeated.relational_apply	4	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Physical.event -> Repeated.Physical.pair -> Repeated.relational_apply
+Repeated.pointwise_instability	Repeated.relational_det	5	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.relScreen_weight -> Repeated.relational_det
+Repeated.pointwise_instability	Repeated.repeated_instability	1	Repeated.pointwise_instability -> Repeated.repeated_instability
+Repeated.pointwise_instability	Repeated.restored	5	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored
+Repeated.pointwise_instability	Repeated.returns	2	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.returns
+Repeated.pointwise_instability	Repeated.screen_weight	6	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.screen_weight
+Repeated.pointwise_instability	Repeated.shape_deriv	5	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.shape_deriv
+Repeated.pointwise_instability	Repeated.shift_relabel	7	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.fixedReadout_eq -> Repeated.fixedReadout_relabel -> Repeated.shift_relabel
+Repeated.pointwise_instability	Repeated.slab_volume	4	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Expands.real_point -> Repeated.point_volume -> Repeated.slab_volume
+Repeated.pointwise_instability	Repeated.snd_le_param	5	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Expands.real_point -> Repeated.point_volume -> Repeated.point_sublevel -> Repeated.snd_le_param
+Repeated.pointwise_instability	Repeated.solution_apply	6	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv -> Repeated.solution_apply
+Repeated.pointwise_instability	Repeated.state_N	6	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.state_N
+Repeated.pointwise_instability	Repeated.state_U	6	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_U
+Repeated.pointwise_instability	Repeated.state_Z	4	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Physical.event -> Repeated.Physical.pair -> Repeated.state_Z
+Repeated.pointwise_instability	Repeated.state_c	6	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_c
+Repeated.pointwise_instability	Repeated.state_h	4	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Physical.event -> Repeated.Physical.pair -> Repeated.state_h
+Repeated.pointwise_instability	Repeated.state_line	6	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.state_line
+Repeated.pointwise_instability	Repeated.trace_system	7	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system
+Repeated.pointwise_instability	Repeated.travel_deriv	5	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.travel_deriv
+Repeated.pointwise_instability	Repeated.travel_self	5	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.travel_self
+Repeated.pointwise_instability	Repeated.travel_volume	4	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume
+Repeated.pointwise_instability	Repeated.twistRatio_deriv	7	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv
+Repeated.pointwise_instability	Repeated.unphase_norm	3	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.event_det -> Repeated.unphase_norm
+Repeated.pointwise_instability	Repeated.visitCenter_mem	6	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.visits_quantitative -> _private.Repeated.Visits.0.Repeated.signed_visit -> Repeated.visitCenter_mem
+Repeated.pointwise_instability	Repeated.visitCenter_transverse	5	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.crossing_near -> Repeated.visitCenter_transverse
+Repeated.pointwise_instability	Repeated.visits_quantitative	4	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.visits_quantitative
+Repeated.pointwise_instability	Repeated.volume_preimage	7	Repeated.pointwise_instability -> Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_tendsto_mulVec -> Repeated.ae_eventually_det_pow -> Repeated.volume_preimage
+Repeated.pointwise_instability	Repeated.weight_deriv	6	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv
+Repeated.pointwise_instability	Repeated.weight_ne	3	Repeated.pointwise_instability -> Repeated.Returns.at_events -> Repeated.Returns.relational -> Repeated.weight_ne
+Repeated.repeated_instability	Bianchi51.typical_attractor	4	Repeated.repeated_instability -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.visits_quantitative -> Bianchi51.typical_attractor
+Repeated.repeated_instability	Bianchi32.Occ.pick_time	6	Repeated.repeated_instability -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.sampled_ae -> Repeated.Horizon.sampled_compact -> Repeated.Horizon.sampled_window -> Bianchi32.Occ.pick_time
+Repeated.repeated_instability	Repeated.D_ne	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.weight_ne -> Repeated.D_ne
+Repeated.repeated_instability	Repeated.E_ne	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.weight_ne -> Repeated.E_ne
+Repeated.repeated_instability	Repeated.Expands.lower	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.Expands.lower
+Repeated.repeated_instability	Repeated.Expands.typical	3	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Expands.typical
+Repeated.repeated_instability	Repeated.Grows.congr	3	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Grows.congr
+Repeated.repeated_instability	Repeated.Horizon.log_clock_mono	5	Repeated.repeated_instability -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.tail -> _private.Repeated.Horizon.0.Repeated.Horizon.block -> Repeated.Horizon.log_clock_mono
+Repeated.repeated_instability	Repeated.Horizon.sampled_ae	3	Repeated.repeated_instability -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.sampled_ae
+Repeated.repeated_instability	Repeated.Horizon.sampled_compact	4	Repeated.repeated_instability -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.sampled_ae -> Repeated.Horizon.sampled_compact
+Repeated.repeated_instability	Repeated.Horizon.sampled_window	5	Repeated.repeated_instability -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.sampled_ae -> Repeated.Horizon.sampled_compact -> Repeated.Horizon.sampled_window
+Repeated.repeated_instability	Repeated.Horizon.tail	3	Repeated.repeated_instability -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.tail
+Repeated.repeated_instability	Repeated.Interior.c	2	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Interior.c
+Repeated.repeated_instability	Repeated.Interior.constraint	2	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Interior.constraint
+Repeated.repeated_instability	Repeated.Interior.d	3	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Interior.c -> Repeated.Interior.d
+Repeated.repeated_instability	Repeated.Interior.delta	3	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Interior.e -> Repeated.Interior.delta
+Repeated.repeated_instability	Repeated.Interior.e	2	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Interior.e
+Repeated.repeated_instability	Repeated.Interior.strength	7	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.state_N -> Repeated.N_deriv -> Repeated.Interior.strength
+Repeated.repeated_instability	Repeated.Interior.tilt_eq	3	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Interior.constraint -> Repeated.Interior.tilt_eq
+Repeated.repeated_instability	Repeated.M_cast	3	Repeated.repeated_instability -> Repeated.Returns.regular -> Repeated.regular_center -> Repeated.M_cast
+Repeated.repeated_instability	Repeated.N_deriv	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.state_N -> Repeated.N_deriv
+Repeated.repeated_instability	Repeated.Physical.decoded_eq	2	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq
+Repeated.repeated_instability	Repeated.Physical.fixed	3	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed
+Repeated.repeated_instability	Repeated.Physical.pair	3	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Physical.pair
+Repeated.repeated_instability	Repeated.Returns.augmented	1	Repeated.repeated_instability -> Repeated.Returns.augmented
+Repeated.repeated_instability	Repeated.Returns.expand	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.Returns.expand
+Repeated.repeated_instability	Repeated.Returns.measured	3	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured
+Repeated.repeated_instability	Repeated.Returns.regular	1	Repeated.repeated_instability -> Repeated.Returns.regular
+Repeated.repeated_instability	Repeated.Returns.relational	3	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.relational
+Repeated.repeated_instability	Repeated.Returns.signals	2	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals
+Repeated.repeated_instability	Repeated.a_deriv	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_c -> Repeated.a_deriv
+Repeated.repeated_instability	Repeated.ae_all_fourth_pow	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_all_fourth_pow
+Repeated.repeated_instability	Repeated.ae_eventually_det_pow	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_tendsto_mulVec -> Repeated.ae_eventually_det_pow
+Repeated.repeated_instability	Repeated.ae_fourth_pow	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_all_fourth_pow -> Repeated.ae_fourth_pow
+Repeated.repeated_instability	Repeated.ae_fourth_weight	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_all_fourth_pow -> Repeated.ae_fourth_pow -> Repeated.ae_fourth_weight
+Repeated.repeated_instability	Repeated.ae_tendsto_mulVec	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_tendsto_mulVec
+Repeated.repeated_instability	Repeated.boundary_late	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.boundary_late
+Repeated.repeated_instability	Repeated.clock_lower_ae	3	Repeated.repeated_instability -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.clock_lower_ae
+Repeated.repeated_instability	Repeated.crossing_near	3	Repeated.repeated_instability -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.crossing_near
+Repeated.repeated_instability	Repeated.crossings_quantitative	2	Repeated.repeated_instability -> Repeated.returns -> Repeated.crossings_quantitative
+Repeated.repeated_instability	Repeated.d_deriv	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_c -> Repeated.d_deriv
+Repeated.repeated_instability	Repeated.delta_deriv	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv -> _private.Repeated.Phase.0.Repeated.unphase_deriv -> Repeated.delta_deriv
+Repeated.repeated_instability	Repeated.delta_prime	9	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.delta_prime
+Repeated.repeated_instability	Repeated.deriv_realSignal	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.jetDecode_realSignal -> Repeated.deriv_realSignal
+Repeated.repeated_instability	Repeated.derivative_volume	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume
+Repeated.repeated_instability	Repeated.det_deriv	7	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.det_deriv
+Repeated.repeated_instability	Repeated.evolution_continuous	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv -> Repeated.travel_deriv -> Repeated.evolution_continuous
+Repeated.repeated_instability	Repeated.fixedReadout_eq	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.fixedReadout_eq
+Repeated.repeated_instability	Repeated.fixedReadout_lift	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.fixedReadout_eq -> Repeated.fixedReadout_lift
+Repeated.repeated_instability	Repeated.fixedReadout_relabel	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.fixedReadout_eq -> Repeated.fixedReadout_relabel
+Repeated.repeated_instability	Repeated.fixedTilt_eq	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.fixedReadout_eq -> Repeated.fixedReadout_lift -> Repeated.fixedTilt_eq
+Repeated.repeated_instability	Repeated.freq_ne	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.freq_ne
+Repeated.repeated_instability	Repeated.fund_deriv	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv -> Repeated.travel_deriv -> Repeated.fund_deriv
+Repeated.repeated_instability	Repeated.fund_self	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_self -> Repeated.travel_self -> Repeated.fund_self
+Repeated.repeated_instability	Repeated.fundamental	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.travel -> Repeated.fund -> Repeated.fundamental
+Repeated.repeated_instability	Repeated.generator_action	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv -> Repeated.generator_action
+Repeated.repeated_instability	Repeated.generator_trace	9	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system -> Repeated.generator_trace
+Repeated.repeated_instability	Repeated.horizon	1	Repeated.repeated_instability -> Repeated.horizon
+Repeated.repeated_instability	Repeated.horizon_decay	2	Repeated.repeated_instability -> Repeated.horizon -> Repeated.horizon_decay
+Repeated.repeated_instability	Repeated.interior	2	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.interior
+Repeated.repeated_instability	Repeated.jetDecode_realSignal	3	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.jetDecode_realSignal
+Repeated.repeated_instability	Repeated.lapse_deriv	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.lapse_deriv
+Repeated.repeated_instability	Repeated.measured_volume	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume
+Repeated.repeated_instability	Repeated.obs_det	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.screen_weight -> Repeated.obs_det
+Repeated.repeated_instability	Repeated.observation_apply	2	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.observation_apply
+Repeated.repeated_instability	Repeated.pairReadout_eq	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.pairReadout_eq
+Repeated.repeated_instability	Repeated.pairReadout_relabel	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.pairReadout_eq -> Repeated.pairReadout_relabel
+Repeated.repeated_instability	Repeated.pairShift_relabel	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.pairReadout_eq -> Repeated.pairReadout_relabel -> Repeated.pairShift_relabel
+Repeated.repeated_instability	Repeated.primitive_deriv	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.primitive_deriv
+Repeated.repeated_instability	Repeated.primitive_relabel	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.pairReadout_eq -> Repeated.pairReadout_relabel -> Repeated.primitive_relabel
+Repeated.repeated_instability	Repeated.r_deriv	7	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.state_N -> Repeated.N_deriv -> Repeated.r_deriv
+Repeated.repeated_instability	Repeated.raw_deriv	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv
+Repeated.repeated_instability	Repeated.raw_self	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_self
+Repeated.repeated_instability	Repeated.realWeight_deriv	8	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv
+Repeated.repeated_instability	Repeated.realization	3	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization
+Repeated.repeated_instability	Repeated.regular_center	2	Repeated.repeated_instability -> Repeated.Returns.regular -> Repeated.regular_center
+Repeated.repeated_instability	Repeated.regular_continuous	2	Repeated.repeated_instability -> Repeated.Returns.regular -> Repeated.regular_continuous
+Repeated.repeated_instability	Repeated.relBoundary_late	2	Repeated.repeated_instability -> Repeated.Returns.regular -> Repeated.relBoundary_late
+Repeated.repeated_instability	Repeated.relMeasured_volume	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.relational -> Repeated.relMeasured_volume
+Repeated.repeated_instability	Repeated.relScreen_weight	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.relScreen_weight
+Repeated.repeated_instability	Repeated.relational_apply	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.relational_apply
+Repeated.repeated_instability	Repeated.relational_det	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.relScreen_weight -> Repeated.relational_det
+Repeated.repeated_instability	Repeated.repeated_instability	0	Repeated.repeated_instability
+Repeated.repeated_instability	Repeated.restored	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored
+Repeated.repeated_instability	Repeated.returns	1	Repeated.repeated_instability -> Repeated.returns
+Repeated.repeated_instability	Repeated.screen_weight	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.screen_weight
+Repeated.repeated_instability	Repeated.shape_deriv	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.shape_deriv
+Repeated.repeated_instability	Repeated.shift_relabel	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.fixedReadout_eq -> Repeated.fixedReadout_relabel -> Repeated.shift_relabel
+Repeated.repeated_instability	Repeated.solution_apply	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv -> Repeated.solution_apply
+Repeated.repeated_instability	Repeated.state_N	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.state_N
+Repeated.repeated_instability	Repeated.state_U	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_U
+Repeated.repeated_instability	Repeated.state_Z	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.state_Z
+Repeated.repeated_instability	Repeated.state_c	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_c
+Repeated.repeated_instability	Repeated.state_h	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.state_h
+Repeated.repeated_instability	Repeated.state_line	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.state_line
+Repeated.repeated_instability	Repeated.trace_system	8	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system
+Repeated.repeated_instability	Repeated.travel_deriv	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv -> Repeated.travel_deriv
+Repeated.repeated_instability	Repeated.travel_self	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_self -> Repeated.travel_self
+Repeated.repeated_instability	Repeated.travel_volume	5	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume
+Repeated.repeated_instability	Repeated.twistRatio_deriv	8	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv
+Repeated.repeated_instability	Repeated.unphase_norm	3	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.unphase_norm
+Repeated.repeated_instability	Repeated.visitCenter_mem	5	Repeated.repeated_instability -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.visits_quantitative -> _private.Repeated.Visits.0.Repeated.signed_visit -> Repeated.visitCenter_mem
+Repeated.repeated_instability	Repeated.visitCenter_transverse	4	Repeated.repeated_instability -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.crossing_near -> Repeated.visitCenter_transverse
+Repeated.repeated_instability	Repeated.visits_quantitative	3	Repeated.repeated_instability -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.visits_quantitative
+Repeated.repeated_instability	Repeated.volume_preimage	6	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_tendsto_mulVec -> Repeated.ae_eventually_det_pow -> Repeated.volume_preimage
+Repeated.repeated_instability	Repeated.weight_deriv	7	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv
+Repeated.repeated_instability	Repeated.weight_ne	4	Repeated.repeated_instability -> Repeated.Returns.augmented -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.weight_ne
+Repeated.single_wave	Repeated.D_ne	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.weight_ne -> Repeated.D_ne
+Repeated.single_wave	Repeated.E_ne	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.weight_ne -> Repeated.E_ne
+Repeated.single_wave	Repeated.Expands.lower	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.Expands.lower
+Repeated.single_wave	Repeated.Expands.typical	2	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Expands.typical
+Repeated.single_wave	Repeated.Grows.congr	2	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Grows.congr
+Repeated.single_wave	Repeated.Horizon.log_clock_mono	5	Repeated.single_wave -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.tail -> _private.Repeated.Horizon.0.Repeated.Horizon.block -> Repeated.Horizon.log_clock_mono
+Repeated.single_wave	Repeated.Horizon.sampled_ae	3	Repeated.single_wave -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.sampled_ae
+Repeated.single_wave	Repeated.Horizon.sampled_compact	4	Repeated.single_wave -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.sampled_ae -> Repeated.Horizon.sampled_compact
+Repeated.single_wave	Repeated.Horizon.sampled_window	5	Repeated.single_wave -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.sampled_ae -> Repeated.Horizon.sampled_compact -> Repeated.Horizon.sampled_window
+Repeated.single_wave	Repeated.Horizon.tail	3	Repeated.single_wave -> Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.tail
+Repeated.single_wave	Repeated.Interior.c	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.Interior.c
+Repeated.single_wave	Repeated.Interior.constraint	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.Interior.constraint
+Repeated.single_wave	Repeated.Interior.d	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.Interior.c -> Repeated.Interior.d
+Repeated.single_wave	Repeated.Interior.delta	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.Interior.e -> Repeated.Interior.delta
+Repeated.single_wave	Repeated.Interior.e	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.Interior.e
+Repeated.single_wave	Repeated.Interior.strength	6	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.state_N -> Repeated.N_deriv -> Repeated.Interior.strength
+Repeated.single_wave	Repeated.Interior.tilt_eq	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.Interior.constraint -> Repeated.Interior.tilt_eq
+Repeated.single_wave	Repeated.M_cast	3	Repeated.single_wave -> Repeated.Returns.regular -> Repeated.regular_center -> Repeated.M_cast
+Repeated.single_wave	Repeated.N_deriv	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.state_N -> Repeated.N_deriv
+Repeated.single_wave	Repeated.Physical.decoded_eq	2	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.decoded_eq
+Repeated.single_wave	Repeated.Physical.fixed	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed
+Repeated.single_wave	Repeated.Physical.pair	2	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair
+Repeated.single_wave	Repeated.Returns.expand	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.Returns.expand
+Repeated.single_wave	Repeated.Returns.measured	2	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured
+Repeated.single_wave	Repeated.Returns.regular	1	Repeated.single_wave -> Repeated.Returns.regular
+Repeated.single_wave	Repeated.Returns.relational	2	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.relational
+Repeated.single_wave	Repeated.Returns.signals	1	Repeated.single_wave -> Repeated.Returns.signals
+Repeated.single_wave	Repeated.a_deriv	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_c -> Repeated.a_deriv
+Repeated.single_wave	Repeated.ae_all_fourth_pow	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_all_fourth_pow
+Repeated.single_wave	Repeated.ae_eventually_det_pow	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_tendsto_mulVec -> Repeated.ae_eventually_det_pow
+Repeated.single_wave	Repeated.ae_fourth_pow	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_all_fourth_pow -> Repeated.ae_fourth_pow
+Repeated.single_wave	Repeated.ae_fourth_weight	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_all_fourth_pow -> Repeated.ae_fourth_pow -> Repeated.ae_fourth_weight
+Repeated.single_wave	Repeated.ae_tendsto_mulVec	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_tendsto_mulVec
+Repeated.single_wave	Repeated.boundary_late	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.boundary_late
+Repeated.single_wave	Repeated.clock_lower_ae	3	Repeated.single_wave -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.clock_lower_ae
+Repeated.single_wave	Repeated.crossing_near	3	Repeated.single_wave -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.crossing_near
+Repeated.single_wave	Repeated.crossings_quantitative	2	Repeated.single_wave -> Repeated.returns -> Repeated.crossings_quantitative
+Repeated.single_wave	Repeated.d_deriv	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_c -> Repeated.d_deriv
+Repeated.single_wave	Repeated.delta_deriv	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv -> _private.Repeated.Phase.0.Repeated.unphase_deriv -> Repeated.delta_deriv
+Repeated.single_wave	Repeated.delta_prime	8	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.delta_prime
+Repeated.single_wave	Repeated.deriv_realSignal	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.decoded_eq -> Repeated.jetDecode_realSignal -> Repeated.deriv_realSignal
+Repeated.single_wave	Repeated.derivative_volume	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume
+Repeated.single_wave	Repeated.det_deriv	6	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.det_deriv
+Repeated.single_wave	Repeated.evolution_continuous	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv -> Repeated.travel_deriv -> Repeated.evolution_continuous
+Repeated.single_wave	Repeated.fixedReadout_eq	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.fixedReadout_eq
+Repeated.single_wave	Repeated.fixedReadout_lift	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.fixedReadout_eq -> Repeated.fixedReadout_lift
+Repeated.single_wave	Repeated.fixedReadout_relabel	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.fixedReadout_eq -> Repeated.fixedReadout_relabel
+Repeated.single_wave	Repeated.fixedTilt_eq	6	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.fixedReadout_eq -> Repeated.fixedReadout_lift -> Repeated.fixedTilt_eq
+Repeated.single_wave	Repeated.freq_ne	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.freq_ne
+Repeated.single_wave	Repeated.fund_deriv	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv -> Repeated.travel_deriv -> Repeated.fund_deriv
+Repeated.single_wave	Repeated.fund_self	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_self -> Repeated.travel_self -> Repeated.fund_self
+Repeated.single_wave	Repeated.fundamental	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.travel -> Repeated.fund -> Repeated.fundamental
+Repeated.single_wave	Repeated.generator_action	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv -> Repeated.generator_action
+Repeated.single_wave	Repeated.generator_trace	8	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system -> Repeated.generator_trace
+Repeated.single_wave	Repeated.horizon	1	Repeated.single_wave -> Repeated.horizon
+Repeated.single_wave	Repeated.horizon_decay	2	Repeated.single_wave -> Repeated.horizon -> Repeated.horizon_decay
+Repeated.single_wave	Repeated.interior	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.interior
+Repeated.single_wave	Repeated.jetDecode_realSignal	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.decoded_eq -> Repeated.jetDecode_realSignal
+Repeated.single_wave	Repeated.lapse_deriv	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.lapse_deriv
+Repeated.single_wave	Repeated.measured_volume	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume
+Repeated.single_wave	Repeated.obs_det	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.screen_weight -> Repeated.obs_det
+Repeated.single_wave	Repeated.observation_apply	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.observation_apply
+Repeated.single_wave	Repeated.pairReadout_eq	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.pairReadout_eq
+Repeated.single_wave	Repeated.pairReadout_relabel	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.pairReadout_eq -> Repeated.pairReadout_relabel
+Repeated.single_wave	Repeated.pairShift_relabel	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.pairReadout_eq -> Repeated.pairReadout_relabel -> Repeated.pairShift_relabel
+Repeated.single_wave	Repeated.primitive_deriv	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.primitive_deriv
+Repeated.single_wave	Repeated.primitive_relabel	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.pairReadout_eq -> Repeated.pairReadout_relabel -> Repeated.primitive_relabel
+Repeated.single_wave	Repeated.r_deriv	6	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.state_N -> Repeated.N_deriv -> Repeated.r_deriv
+Repeated.single_wave	Repeated.raw_deriv	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv
+Repeated.single_wave	Repeated.raw_self	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_self
+Repeated.single_wave	Repeated.realWeight_deriv	7	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv
+Repeated.single_wave	Repeated.realization	2	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization
+Repeated.single_wave	Repeated.regular_center	2	Repeated.single_wave -> Repeated.Returns.regular -> Repeated.regular_center
+Repeated.single_wave	Repeated.regular_continuous	2	Repeated.single_wave -> Repeated.Returns.regular -> Repeated.regular_continuous
+Repeated.single_wave	Repeated.relBoundary_late	2	Repeated.single_wave -> Repeated.Returns.regular -> Repeated.relBoundary_late
+Repeated.single_wave	Repeated.relMeasured_volume	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.relational -> Repeated.relMeasured_volume
+Repeated.single_wave	Repeated.relScreen_weight	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.relScreen_weight
+Repeated.single_wave	Repeated.relational_apply	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.relational_apply
+Repeated.single_wave	Repeated.relational_det	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.relScreen_weight -> Repeated.relational_det
+Repeated.single_wave	Repeated.restored	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored
+Repeated.single_wave	Repeated.returns	1	Repeated.single_wave -> Repeated.returns
+Repeated.single_wave	Repeated.screen_weight	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.screen_weight
+Repeated.single_wave	Repeated.shape_deriv	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.shape_deriv
+Repeated.single_wave	Repeated.shift_relabel	6	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.decoded_eq -> Repeated.Physical.fixed -> Repeated.fixedReadout_eq -> Repeated.fixedReadout_relabel -> Repeated.shift_relabel
+Repeated.single_wave	Repeated.single_wave	0	Repeated.single_wave
+Repeated.single_wave	Repeated.solution_apply	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv -> Repeated.solution_apply
+Repeated.single_wave	Repeated.state_N	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.state_N
+Repeated.single_wave	Repeated.state_U	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_U
+Repeated.single_wave	Repeated.state_Z	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.state_Z
+Repeated.single_wave	Repeated.state_c	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_c
+Repeated.single_wave	Repeated.state_h	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Physical.pair -> Repeated.state_h
+Repeated.single_wave	Repeated.state_line	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.restored -> Repeated.state_line
+Repeated.single_wave	Repeated.trace_system	7	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system
+Repeated.single_wave	Repeated.travel_deriv	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_deriv -> Repeated.travel_deriv
+Repeated.single_wave	Repeated.travel_self	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.realization -> Repeated.raw_self -> Repeated.travel_self
+Repeated.single_wave	Repeated.travel_volume	4	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume
+Repeated.single_wave	Repeated.twistRatio_deriv	7	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv
+Repeated.single_wave	Repeated.unphase_norm	2	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.unphase_norm
+Repeated.single_wave	Repeated.visitCenter_mem	5	Repeated.single_wave -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.visits_quantitative -> _private.Repeated.Visits.0.Repeated.signed_visit -> Repeated.visitCenter_mem
+Repeated.single_wave	Repeated.visitCenter_transverse	4	Repeated.single_wave -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.crossing_near -> Repeated.visitCenter_transverse
+Repeated.single_wave	Repeated.visits_quantitative	3	Repeated.single_wave -> Repeated.returns -> Repeated.crossings_quantitative -> Repeated.visits_quantitative
+Repeated.single_wave	Repeated.volume_preimage	5	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Expands.typical -> Repeated.ae_tendsto_mulVec -> Repeated.ae_eventually_det_pow -> Repeated.volume_preimage
+Repeated.single_wave	Repeated.weight_deriv	6	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv
+Repeated.single_wave	Repeated.weight_ne	3	Repeated.single_wave -> Repeated.Returns.signals -> Repeated.Returns.measured -> Repeated.weight_ne
+Repeated.Returns.one_channel	Repeated.D_ne	3	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.weight_ne -> Repeated.D_ne
+Repeated.Returns.one_channel	Repeated.E_ne	3	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.weight_ne -> Repeated.E_ne
+Repeated.Returns.one_channel	Repeated.Expands.channel	1	Repeated.Returns.one_channel -> Repeated.Expands.channel
+Repeated.Returns.one_channel	Repeated.Expands.lower	2	Repeated.Returns.one_channel -> Repeated.Expands.channel -> Repeated.Expands.lower
+Repeated.Returns.one_channel	Repeated.Interior.c	2	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.Interior.c
+Repeated.Returns.one_channel	Repeated.Interior.constraint	2	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.Interior.constraint
+Repeated.Returns.one_channel	Repeated.Interior.d	3	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.Interior.c -> Repeated.Interior.d
+Repeated.Returns.one_channel	Repeated.Interior.delta	3	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.Interior.e -> Repeated.Interior.delta
+Repeated.Returns.one_channel	Repeated.Interior.e	2	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.Interior.e
+Repeated.Returns.one_channel	Repeated.Interior.strength	5	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.restored -> Repeated.state_N -> Repeated.N_deriv -> Repeated.Interior.strength
+Repeated.Returns.one_channel	Repeated.Interior.tilt_eq	3	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.Interior.constraint -> Repeated.Interior.tilt_eq
+Repeated.Returns.one_channel	Repeated.M_cast	3	Repeated.Returns.one_channel -> Repeated.Returns.regular -> Repeated.regular_center -> Repeated.M_cast
+Repeated.Returns.one_channel	Repeated.N_deriv	4	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.restored -> Repeated.state_N -> Repeated.N_deriv
+Repeated.Returns.one_channel	Repeated.Physical.pair	1	Repeated.Returns.one_channel -> Repeated.Physical.pair
+Repeated.Returns.one_channel	Repeated.Returns.expand	2	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.Returns.expand
+Repeated.Returns.one_channel	Repeated.Returns.one_channel	0	Repeated.Returns.one_channel
+Repeated.Returns.one_channel	Repeated.Returns.regular	1	Repeated.Returns.one_channel -> Repeated.Returns.regular
+Repeated.Returns.one_channel	Repeated.Returns.relational	1	Repeated.Returns.one_channel -> Repeated.Returns.relational
+Repeated.Returns.one_channel	Repeated.a_deriv	4	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_c -> Repeated.a_deriv
+Repeated.Returns.one_channel	Repeated.d_deriv	4	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_c -> Repeated.d_deriv
+Repeated.Returns.one_channel	Repeated.delta_deriv	4	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.raw_deriv -> _private.Repeated.Phase.0.Repeated.unphase_deriv -> Repeated.delta_deriv
+Repeated.Returns.one_channel	Repeated.delta_prime	7	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.delta_prime
+Repeated.Returns.one_channel	Repeated.derivative_volume	4	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume
+Repeated.Returns.one_channel	Repeated.det_deriv	5	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.det_deriv
+Repeated.Returns.one_channel	Repeated.direction_fourth	3	Repeated.Returns.one_channel -> Repeated.Expands.channel -> Repeated.direction_row -> Repeated.direction_fourth
+Repeated.Returns.one_channel	Repeated.direction_row	2	Repeated.Returns.one_channel -> Repeated.Expands.channel -> Repeated.direction_row
+Repeated.Returns.one_channel	Repeated.evolution_continuous	4	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.raw_deriv -> Repeated.travel_deriv -> Repeated.evolution_continuous
+Repeated.Returns.one_channel	Repeated.freq_ne	2	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.freq_ne
+Repeated.Returns.one_channel	Repeated.fund_deriv	4	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.raw_deriv -> Repeated.travel_deriv -> Repeated.fund_deriv
+Repeated.Returns.one_channel	Repeated.fund_self	4	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.raw_self -> Repeated.travel_self -> Repeated.fund_self
+Repeated.Returns.one_channel	Repeated.fundamental	4	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.travel -> Repeated.fund -> Repeated.fundamental
+Repeated.Returns.one_channel	Repeated.generator_action	3	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.raw_deriv -> Repeated.generator_action
+Repeated.Returns.one_channel	Repeated.generator_trace	7	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system -> Repeated.generator_trace
+Repeated.Returns.one_channel	Repeated.interior	2	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.interior
+Repeated.Returns.one_channel	Repeated.lapse_deriv	3	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.restored -> Repeated.lapse_deriv
+Repeated.Returns.one_channel	Repeated.pairReadout_eq	2	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.pairReadout_eq
+Repeated.Returns.one_channel	Repeated.pairReadout_relabel	3	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.pairReadout_eq -> Repeated.pairReadout_relabel
+Repeated.Returns.one_channel	Repeated.pairShift_relabel	4	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.pairReadout_eq -> Repeated.pairReadout_relabel -> Repeated.pairShift_relabel
+Repeated.Returns.one_channel	Repeated.primitive_deriv	2	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.primitive_deriv
+Repeated.Returns.one_channel	Repeated.primitive_relabel	4	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.pairReadout_eq -> Repeated.pairReadout_relabel -> Repeated.primitive_relabel
+Repeated.Returns.one_channel	Repeated.r_deriv	5	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.restored -> Repeated.state_N -> Repeated.N_deriv -> Repeated.r_deriv
+Repeated.Returns.one_channel	Repeated.raw_deriv	2	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.raw_deriv
+Repeated.Returns.one_channel	Repeated.raw_self	2	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.raw_self
+Repeated.Returns.one_channel	Repeated.realWeight_deriv	6	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv
+Repeated.Returns.one_channel	Repeated.realization	1	Repeated.Returns.one_channel -> Repeated.realization
+Repeated.Returns.one_channel	Repeated.regular_center	2	Repeated.Returns.one_channel -> Repeated.Returns.regular -> Repeated.regular_center
+Repeated.Returns.one_channel	Repeated.regular_continuous	2	Repeated.Returns.one_channel -> Repeated.Returns.regular -> Repeated.regular_continuous
+Repeated.Returns.one_channel	Repeated.relBoundary_late	2	Repeated.Returns.one_channel -> Repeated.Returns.regular -> Repeated.relBoundary_late
+Repeated.Returns.one_channel	Repeated.relMeasured_volume	2	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.relMeasured_volume
+Repeated.Returns.one_channel	Repeated.relScreen_weight	3	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.relScreen_weight
+Repeated.Returns.one_channel	Repeated.relational_apply	2	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.relational_apply
+Repeated.Returns.one_channel	Repeated.relational_det	4	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.relScreen_weight -> Repeated.relational_det
+Repeated.Returns.one_channel	Repeated.restored	2	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.restored
+Repeated.Returns.one_channel	Repeated.shape_deriv	2	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.shape_deriv
+Repeated.Returns.one_channel	Repeated.solution_apply	3	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.raw_deriv -> Repeated.solution_apply
+Repeated.Returns.one_channel	Repeated.state_N	3	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.restored -> Repeated.state_N
+Repeated.Returns.one_channel	Repeated.state_U	3	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_U
+Repeated.Returns.one_channel	Repeated.state_Z	2	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.state_Z
+Repeated.Returns.one_channel	Repeated.state_c	3	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.primitive_deriv -> Repeated.state_c
+Repeated.Returns.one_channel	Repeated.state_h	2	Repeated.Returns.one_channel -> Repeated.Physical.pair -> Repeated.state_h
+Repeated.Returns.one_channel	Repeated.state_line	3	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.restored -> Repeated.state_line
+Repeated.Returns.one_channel	Repeated.trace_system	6	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system
+Repeated.Returns.one_channel	Repeated.travel_deriv	3	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.raw_deriv -> Repeated.travel_deriv
+Repeated.Returns.one_channel	Repeated.travel_self	3	Repeated.Returns.one_channel -> Repeated.realization -> Repeated.raw_self -> Repeated.travel_self
+Repeated.Returns.one_channel	Repeated.travel_volume	3	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume
+Repeated.Returns.one_channel	Repeated.twistRatio_deriv	6	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv
+Repeated.Returns.one_channel	Repeated.unphase_norm	1	Repeated.Returns.one_channel -> Repeated.unphase_norm
+Repeated.Returns.one_channel	Repeated.weight_deriv	5	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv
+Repeated.Returns.one_channel	Repeated.weight_ne	2	Repeated.Returns.one_channel -> Repeated.Returns.relational -> Repeated.weight_ne
+Repeated.two_passages	Repeated.D_ne	4	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.relScreen_ne -> Repeated.relScreen_weight -> Repeated.D_ne
+Repeated.two_passages	Repeated.E_ne	4	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.relScreen_ne -> Repeated.relScreen_weight -> Repeated.E_ne
+Repeated.two_passages	Repeated.Interior.c	4	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.relScreen_ne -> Repeated.relScreen_weight -> Repeated.Interior.c
+Repeated.two_passages	Repeated.Interior.constraint	4	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.relScreen_ne -> Repeated.relScreen_weight -> Repeated.Interior.constraint
+Repeated.two_passages	Repeated.Interior.d	4	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.evolution_continuous -> _private.Repeated.Continuous.0.Repeated.cont_system -> Repeated.Interior.d
+Repeated.two_passages	Repeated.Interior.delta	4	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.relScreen_ne -> Repeated.relBoundary_ne -> Repeated.Interior.delta
+Repeated.two_passages	Repeated.Interior.e	4	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.evolution_continuous -> _private.Repeated.Continuous.0.Repeated.cont_system -> Repeated.Interior.e
+Repeated.two_passages	Repeated.Interior.tilt_eq	5	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.evolution_continuous -> _private.Repeated.Continuous.0.Repeated.cont_system -> Repeated.Interior.e -> Repeated.Interior.tilt_eq
+Repeated.two_passages	Repeated.boundary_ne	3	Repeated.two_passages -> Repeated.transfer_mul -> Repeated.screen_ne -> Repeated.boundary_ne
+Repeated.two_passages	Repeated.evolution_continuous	2	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.evolution_continuous
+Repeated.two_passages	Repeated.freq_ne	3	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.relScreen_ne -> Repeated.freq_ne
+Repeated.two_passages	Repeated.fund_deriv	3	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.fund_mul -> Repeated.fund_deriv
+Repeated.two_passages	Repeated.fund_mul	2	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.fund_mul
+Repeated.two_passages	Repeated.fund_self	3	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.fund_mul -> Repeated.fund_self
+Repeated.two_passages	Repeated.fundamental	4	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.fund_mul -> Repeated.fund -> Repeated.fundamental
+Repeated.two_passages	Repeated.fundamental_unique	3	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.fund_mul -> Repeated.fundamental_unique
+Repeated.two_passages	Repeated.interior	3	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.evolution_continuous -> Repeated.interior
+Repeated.two_passages	Repeated.obs_det	4	Repeated.two_passages -> Repeated.transfer_mul -> Repeated.screen_ne -> Repeated.screen_weight -> Repeated.obs_det
+Repeated.two_passages	Repeated.relBoundary_late	4	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.relScreen_ne -> Repeated.relBoundary_ne -> Repeated.relBoundary_late
+Repeated.two_passages	Repeated.relBoundary_ne	3	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.relScreen_ne -> Repeated.relBoundary_ne
+Repeated.two_passages	Repeated.relScreen_ne	2	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.relScreen_ne
+Repeated.two_passages	Repeated.relScreen_weight	3	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.relScreen_ne -> Repeated.relScreen_weight
+Repeated.two_passages	Repeated.relTransfer_mul	1	Repeated.two_passages -> Repeated.relTransfer_mul
+Repeated.two_passages	Repeated.relational_apply	7	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.relScreen_ne -> Repeated.relScreen_weight -> Repeated.relational_det -> _private.Repeated.Regular.0.Repeated.convert -> _private.Repeated.Regular.0.Repeated.convert_apply -> Repeated.relational_apply
+Repeated.two_passages	Repeated.relational_det	4	Repeated.two_passages -> Repeated.relTransfer_mul -> Repeated.relScreen_ne -> Repeated.relScreen_weight -> Repeated.relational_det
+Repeated.two_passages	Repeated.screen_ne	2	Repeated.two_passages -> Repeated.transfer_mul -> Repeated.screen_ne
+Repeated.two_passages	Repeated.screen_weight	3	Repeated.two_passages -> Repeated.transfer_mul -> Repeated.screen_ne -> Repeated.screen_weight
+Repeated.two_passages	Repeated.transfer_mul	1	Repeated.two_passages -> Repeated.transfer_mul
+Repeated.two_passages	Repeated.two_passages	0	Repeated.two_passages
+Repeated.finite_passages	Repeated.D_ne	4	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_ne -> Repeated.D_ne
+Repeated.finite_passages	Repeated.E_ne	4	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_ne -> Repeated.E_ne
+Repeated.finite_passages	Repeated.Interior.c	4	Repeated.finite_passages -> Repeated.evolution_continuous -> _private.Repeated.Continuous.0.Repeated.cont_system -> Repeated.Interior.e -> Repeated.Interior.c
+Repeated.finite_passages	Repeated.Interior.constraint	5	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system -> Repeated.Interior.constraint
+Repeated.finite_passages	Repeated.Interior.d	3	Repeated.finite_passages -> Repeated.evolution_continuous -> _private.Repeated.Continuous.0.Repeated.cont_system -> Repeated.Interior.d
+Repeated.finite_passages	Repeated.Interior.delta	4	Repeated.finite_passages -> Repeated.evolution_continuous -> _private.Repeated.Continuous.0.Repeated.cont_system -> Repeated.Interior.e -> Repeated.Interior.delta
+Repeated.finite_passages	Repeated.Interior.e	3	Repeated.finite_passages -> Repeated.evolution_continuous -> _private.Repeated.Continuous.0.Repeated.cont_system -> Repeated.Interior.e
+Repeated.finite_passages	Repeated.Interior.strength	6	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv -> Repeated.N_deriv -> Repeated.Interior.strength
+Repeated.finite_passages	Repeated.Interior.tilt_eq	4	Repeated.finite_passages -> Repeated.evolution_continuous -> _private.Repeated.Continuous.0.Repeated.cont_system -> Repeated.Interior.e -> Repeated.Interior.tilt_eq
+Repeated.finite_passages	Repeated.M_cast	5	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system -> Repeated.M_cast
+Repeated.finite_passages	Repeated.N_deriv	5	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv -> Repeated.N_deriv
+Repeated.finite_passages	Repeated.a_deriv	5	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.a_deriv
+Repeated.finite_passages	Repeated.d_deriv	6	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.delta_deriv -> Repeated.d_deriv
+Repeated.finite_passages	Repeated.delta_deriv	5	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.delta_deriv
+Repeated.finite_passages	Repeated.delta_prime	5	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.delta_prime
+Repeated.finite_passages	Repeated.derivative_volume	2	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume
+Repeated.finite_passages	Repeated.det_deriv	3	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.det_deriv
+Repeated.finite_passages	Repeated.evolution_continuous	1	Repeated.finite_passages -> Repeated.evolution_continuous
+Repeated.finite_passages	Repeated.finite_passages	0	Repeated.finite_passages
+Repeated.finite_passages	Repeated.fund_deriv	3	Repeated.finite_passages -> Repeated.fund_prod -> Repeated.fund_mul -> Repeated.fund_deriv
+Repeated.finite_passages	Repeated.fund_mul	2	Repeated.finite_passages -> Repeated.fund_prod -> Repeated.fund_mul
+Repeated.finite_passages	Repeated.fund_prod	1	Repeated.finite_passages -> Repeated.fund_prod
+Repeated.finite_passages	Repeated.fund_self	2	Repeated.finite_passages -> Repeated.fund_prod -> Repeated.fund_self
+Repeated.finite_passages	Repeated.fundamental	3	Repeated.finite_passages -> Repeated.fund_prod -> Repeated.fund -> Repeated.fundamental
+Repeated.finite_passages	Repeated.fundamental_unique	3	Repeated.finite_passages -> Repeated.fund_prod -> Repeated.fund_mul -> Repeated.fundamental_unique
+Repeated.finite_passages	Repeated.generator_trace	5	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system -> Repeated.generator_trace
+Repeated.finite_passages	Repeated.interior	2	Repeated.finite_passages -> Repeated.evolution_continuous -> Repeated.interior
+Repeated.finite_passages	Repeated.r_deriv	6	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv -> Repeated.N_deriv -> Repeated.r_deriv
+Repeated.finite_passages	Repeated.realWeight_deriv	4	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv
+Repeated.finite_passages	Repeated.trace_system	4	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system
+Repeated.finite_passages	Repeated.travel_deriv	2	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.travel_deriv
+Repeated.finite_passages	Repeated.travel_self	2	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.travel_self
+Repeated.finite_passages	Repeated.travel_volume	1	Repeated.finite_passages -> Repeated.travel_volume
+Repeated.finite_passages	Repeated.twistRatio_deriv	4	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv
+Repeated.finite_passages	Repeated.weight_deriv	3	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv
+Repeated.finite_passages	Repeated.weight_ne	3	Repeated.finite_passages -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_ne
+Repeated.partition_chi	Repeated.D_ne	3	Repeated.partition_chi -> Repeated.screen_ne -> Repeated.screen_weight -> Repeated.D_ne
+Repeated.partition_chi	Repeated.E_ne	3	Repeated.partition_chi -> Repeated.screen_ne -> Repeated.screen_weight -> Repeated.E_ne
+Repeated.partition_chi	Repeated.Interior.c	3	Repeated.partition_chi -> Repeated.screen_ne -> Repeated.screen_weight -> Repeated.Interior.c
+Repeated.partition_chi	Repeated.Interior.constraint	7	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system -> Repeated.Interior.constraint
+Repeated.partition_chi	Repeated.Interior.d	3	Repeated.partition_chi -> Repeated.screen_ne -> Repeated.boundary_ne -> Repeated.Interior.d
+Repeated.partition_chi	Repeated.Interior.delta	3	Repeated.partition_chi -> Repeated.screen_ne -> Repeated.boundary_ne -> Repeated.Interior.delta
+Repeated.partition_chi	Repeated.Interior.e	4	Repeated.partition_chi -> Repeated.transfer_mul -> Repeated.evolution_continuous -> _private.Repeated.Continuous.0.Repeated.cont_system -> Repeated.Interior.e
+Repeated.partition_chi	Repeated.Interior.strength	8	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv -> Repeated.N_deriv -> Repeated.Interior.strength
+Repeated.partition_chi	Repeated.Interior.tilt_eq	5	Repeated.partition_chi -> Repeated.transfer_mul -> Repeated.evolution_continuous -> _private.Repeated.Continuous.0.Repeated.cont_system -> Repeated.Interior.e -> Repeated.Interior.tilt_eq
+Repeated.partition_chi	Repeated.M_cast	7	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system -> Repeated.M_cast
+Repeated.partition_chi	Repeated.N_deriv	7	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv -> Repeated.N_deriv
+Repeated.partition_chi	Repeated.a_deriv	7	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.a_deriv
+Repeated.partition_chi	Repeated.boundary_ne	2	Repeated.partition_chi -> Repeated.screen_ne -> Repeated.boundary_ne
+Repeated.partition_chi	Repeated.d_deriv	8	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.delta_deriv -> Repeated.d_deriv
+Repeated.partition_chi	Repeated.delta_deriv	7	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.delta_deriv
+Repeated.partition_chi	Repeated.delta_prime	7	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.delta_prime
+Repeated.partition_chi	Repeated.derivative_volume	4	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume
+Repeated.partition_chi	Repeated.det_deriv	5	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.det_deriv
+Repeated.partition_chi	Repeated.evolution_continuous	2	Repeated.partition_chi -> Repeated.transfer_mul -> Repeated.evolution_continuous
+Repeated.partition_chi	Repeated.freq_ne	2	Repeated.partition_chi -> Repeated.screen_ne -> Repeated.freq_ne
+Repeated.partition_chi	Repeated.fund_deriv	3	Repeated.partition_chi -> Repeated.transfer_mul -> Repeated.fund_mul -> Repeated.fund_deriv
+Repeated.partition_chi	Repeated.fund_mul	2	Repeated.partition_chi -> Repeated.transfer_mul -> Repeated.fund_mul
+Repeated.partition_chi	Repeated.fund_self	2	Repeated.partition_chi -> Repeated.travel_self -> Repeated.fund_self
+Repeated.partition_chi	Repeated.fundamental	3	Repeated.partition_chi -> Repeated.travel -> Repeated.fund -> Repeated.fundamental
+Repeated.partition_chi	Repeated.fundamental_unique	3	Repeated.partition_chi -> Repeated.transfer_mul -> Repeated.fund_mul -> Repeated.fundamental_unique
+Repeated.partition_chi	Repeated.generator_trace	7	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system -> Repeated.generator_trace
+Repeated.partition_chi	Repeated.interior	3	Repeated.partition_chi -> Repeated.screen_ne -> Repeated.boundary_ne -> Repeated.interior
+Repeated.partition_chi	Repeated.measured_volume	2	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume
+Repeated.partition_chi	Repeated.obs_det	3	Repeated.partition_chi -> Repeated.screen_ne -> Repeated.screen_weight -> Repeated.obs_det
+Repeated.partition_chi	Repeated.partition_chi	0	Repeated.partition_chi
+Repeated.partition_chi	Repeated.r_deriv	8	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv -> Repeated.N_deriv -> Repeated.r_deriv
+Repeated.partition_chi	Repeated.realWeight_deriv	6	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv
+Repeated.partition_chi	Repeated.screen_ne	1	Repeated.partition_chi -> Repeated.screen_ne
+Repeated.partition_chi	Repeated.screen_weight	2	Repeated.partition_chi -> Repeated.screen_ne -> Repeated.screen_weight
+Repeated.partition_chi	Repeated.trace_system	6	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system
+Repeated.partition_chi	Repeated.transfer_mul	1	Repeated.partition_chi -> Repeated.transfer_mul
+Repeated.partition_chi	Repeated.transfer_volume	1	Repeated.partition_chi -> Repeated.transfer_volume
+Repeated.partition_chi	Repeated.travel_deriv	4	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.travel_deriv
+Repeated.partition_chi	Repeated.travel_self	1	Repeated.partition_chi -> Repeated.travel_self
+Repeated.partition_chi	Repeated.travel_volume	3	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume
+Repeated.partition_chi	Repeated.twistRatio_deriv	6	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv
+Repeated.partition_chi	Repeated.weight_deriv	5	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.measured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv
+Repeated.partition_chi	Repeated.weight_ne	2	Repeated.partition_chi -> Repeated.transfer_volume -> Repeated.weight_ne
+Repeated.partition_pair	Repeated.D_ne	3	Repeated.partition_pair -> Repeated.relScreen_ne -> Repeated.relScreen_weight -> Repeated.D_ne
+Repeated.partition_pair	Repeated.E_ne	3	Repeated.partition_pair -> Repeated.relScreen_ne -> Repeated.relScreen_weight -> Repeated.E_ne
+Repeated.partition_pair	Repeated.Interior.c	3	Repeated.partition_pair -> Repeated.relScreen_ne -> Repeated.relScreen_weight -> Repeated.Interior.c
+Repeated.partition_pair	Repeated.Interior.constraint	3	Repeated.partition_pair -> Repeated.relScreen_ne -> Repeated.relScreen_weight -> Repeated.Interior.constraint
+Repeated.partition_pair	Repeated.Interior.d	3	Repeated.partition_pair -> Repeated.relScreen_ne -> Repeated.relBoundary_ne -> Repeated.Interior.d
+Repeated.partition_pair	Repeated.Interior.delta	3	Repeated.partition_pair -> Repeated.relScreen_ne -> Repeated.relBoundary_ne -> Repeated.Interior.delta
+Repeated.partition_pair	Repeated.Interior.e	3	Repeated.partition_pair -> Repeated.relScreen_ne -> Repeated.relScreen_weight -> Repeated.Interior.e
+Repeated.partition_pair	Repeated.Interior.strength	8	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv -> Repeated.N_deriv -> Repeated.Interior.strength
+Repeated.partition_pair	Repeated.Interior.tilt_eq	4	Repeated.partition_pair -> Repeated.relScreen_ne -> Repeated.relScreen_weight -> Repeated.Interior.constraint -> Repeated.Interior.tilt_eq
+Repeated.partition_pair	Repeated.M_cast	7	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system -> Repeated.M_cast
+Repeated.partition_pair	Repeated.N_deriv	7	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv -> Repeated.N_deriv
+Repeated.partition_pair	Repeated.a_deriv	7	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.a_deriv
+Repeated.partition_pair	Repeated.d_deriv	8	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.delta_deriv -> Repeated.d_deriv
+Repeated.partition_pair	Repeated.delta_deriv	7	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.delta_deriv
+Repeated.partition_pair	Repeated.delta_prime	7	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv -> Repeated.delta_prime
+Repeated.partition_pair	Repeated.derivative_volume	4	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume
+Repeated.partition_pair	Repeated.det_deriv	5	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.det_deriv
+Repeated.partition_pair	Repeated.evolution_continuous	2	Repeated.partition_pair -> Repeated.relTransfer_mul -> Repeated.evolution_continuous
+Repeated.partition_pair	Repeated.freq_ne	2	Repeated.partition_pair -> Repeated.relScreen_ne -> Repeated.freq_ne
+Repeated.partition_pair	Repeated.fund_deriv	3	Repeated.partition_pair -> Repeated.relTransfer_mul -> Repeated.fund_mul -> Repeated.fund_deriv
+Repeated.partition_pair	Repeated.fund_mul	2	Repeated.partition_pair -> Repeated.relTransfer_mul -> Repeated.fund_mul
+Repeated.partition_pair	Repeated.fund_self	2	Repeated.partition_pair -> Repeated.travel_self -> Repeated.fund_self
+Repeated.partition_pair	Repeated.fundamental	3	Repeated.partition_pair -> Repeated.travel -> Repeated.fund -> Repeated.fundamental
+Repeated.partition_pair	Repeated.fundamental_unique	3	Repeated.partition_pair -> Repeated.relTransfer_mul -> Repeated.fund_mul -> Repeated.fundamental_unique
+Repeated.partition_pair	Repeated.generator_trace	7	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system -> Repeated.generator_trace
+Repeated.partition_pair	Repeated.interior	3	Repeated.partition_pair -> Repeated.relScreen_ne -> Repeated.relBoundary_ne -> Repeated.interior
+Repeated.partition_pair	Repeated.partition_pair	0	Repeated.partition_pair
+Repeated.partition_pair	Repeated.r_deriv	8	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv -> Repeated.N_deriv -> Repeated.r_deriv
+Repeated.partition_pair	Repeated.realWeight_deriv	6	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.realWeight_deriv
+Repeated.partition_pair	Repeated.relBoundary_late	3	Repeated.partition_pair -> Repeated.relScreen_ne -> Repeated.relBoundary_ne -> Repeated.relBoundary_late
+Repeated.partition_pair	Repeated.relBoundary_ne	2	Repeated.partition_pair -> Repeated.relScreen_ne -> Repeated.relBoundary_ne
+Repeated.partition_pair	Repeated.relMeasured_volume	2	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume
+Repeated.partition_pair	Repeated.relScreen_ne	1	Repeated.partition_pair -> Repeated.relScreen_ne
+Repeated.partition_pair	Repeated.relScreen_weight	2	Repeated.partition_pair -> Repeated.relScreen_ne -> Repeated.relScreen_weight
+Repeated.partition_pair	Repeated.relTransfer_mul	1	Repeated.partition_pair -> Repeated.relTransfer_mul
+Repeated.partition_pair	Repeated.relTransfer_volume	1	Repeated.partition_pair -> Repeated.relTransfer_volume
+Repeated.partition_pair	Repeated.relational_apply	6	Repeated.partition_pair -> Repeated.relScreen_ne -> Repeated.relScreen_weight -> Repeated.relational_det -> _private.Repeated.Regular.0.Repeated.convert -> _private.Repeated.Regular.0.Repeated.convert_apply -> Repeated.relational_apply
+Repeated.partition_pair	Repeated.relational_det	3	Repeated.partition_pair -> Repeated.relScreen_ne -> Repeated.relScreen_weight -> Repeated.relational_det
+Repeated.partition_pair	Repeated.trace_system	6	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.trace_system
+Repeated.partition_pair	Repeated.travel_deriv	4	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.travel_deriv
+Repeated.partition_pair	Repeated.travel_self	1	Repeated.partition_pair -> Repeated.travel_self
+Repeated.partition_pair	Repeated.travel_volume	3	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume
+Repeated.partition_pair	Repeated.twistRatio_deriv	6	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv -> Repeated.twistRatio_deriv
+Repeated.partition_pair	Repeated.weight_deriv	5	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.relMeasured_volume -> Repeated.travel_volume -> Repeated.derivative_volume -> Repeated.weight_deriv
+Repeated.partition_pair	Repeated.weight_ne	2	Repeated.partition_pair -> Repeated.relTransfer_volume -> Repeated.weight_ne
+Repeated.horizon	Repeated.Horizon.log_clock_mono	4	Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.tail -> _private.Repeated.Horizon.0.Repeated.Horizon.block -> Repeated.Horizon.log_clock_mono
+Repeated.horizon	Repeated.Horizon.sampled_ae	2	Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.sampled_ae
+Repeated.horizon	Repeated.Horizon.sampled_compact	3	Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.sampled_ae -> Repeated.Horizon.sampled_compact
+Repeated.horizon	Repeated.Horizon.sampled_window	4	Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.sampled_ae -> Repeated.Horizon.sampled_compact -> Repeated.Horizon.sampled_window
+Repeated.horizon	Repeated.Horizon.tail	2	Repeated.horizon -> Repeated.horizon_decay -> Repeated.Horizon.tail
+Repeated.horizon	Repeated.horizon	0	Repeated.horizon
+Repeated.horizon	Repeated.horizon_decay	1	Repeated.horizon -> Repeated.horizon_decay

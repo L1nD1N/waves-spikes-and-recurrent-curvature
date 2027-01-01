@@ -1,0 +1,13 @@
+/Proof/
+/local/
+/book/overview.aux
+/book/overview.log
+/book/overview.out
+/book/overview.pdf
+*.pyc
+__pycache__/
+*.ndjson
+*.zip
+*.zip.sha256
+/report-zh.md
+/.venv/

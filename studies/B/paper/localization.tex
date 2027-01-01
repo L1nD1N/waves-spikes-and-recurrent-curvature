@@ -1,0 +1,149 @@
+\section{Physical interpretation and localization}\label{sec:local}
+
+The results in this section concern the metric interpretation of the
+modal theorem. We give analytic arguments and distinguish them from
+the Lean statements in Section~\ref{sec:verification}.
+
+\subsection{Regularity with a marked pair}
+
+For $F_*=(P,X,W,\chi)$ write $\Dq F_*$ for \eqref{eq:matched}.
+Keep the Killing pair fixed in the variation. With $h_g=\delta g$,
+take component norms in a homogeneous orthonormal tetrad with its time leg normal to
+the homogeneous slices.
+At all sufficiently late selected returns one has, uniformly in the
+point on the slice,
+\begin{equation}\label{eq:metricbound}
+       |\Dq F_*|\ \le C\big(|h_g|+\HH^{-1}|\nabla h_g|\big).
+\end{equation}
+Here $\nabla$ is the background connection. To see the normalization,
+apply the same constant triangular change of pair
+$K'_1=A K_1$, $K'_2=B_0 K_1+C_0 K_2$, $AC_0\ne0$, and the same
+constant metric change $g'=\Lambda^2g$ to the whole family. Then
+\[
+ s'=s-\log|AC_0|-2\log\Lambda,\quad
+ P'=P+\log|A/C_0|,\quad Q'=(B_0+C_0Q)/A,\quad
+ \chi'=\chi-2\log\Lambda .
+\]
+The primes in this display denote transformed fields. $X$ is unchanged
+and $W$ changes at most by a sign. Corresponding matched variations
+therefore agree up to orientation.
+
+At each background event choose the constant $\Lambda=\HH$ evaluated
+there and make the transformed Gram matrix the identity by such a
+triangular change. Hold these choices fixed in taking derivatives and
+variations. The normalized norm squared of $\dd s$ with sign reversed
+is $\Delta$, bounded above and bounded away from zero. The relative speed
+between the homogeneous and area frames is $\sigma=a/d\to0$, so their
+Lorentz factor $(1-\sigma^2)^{-1/2}$ stays bounded. The normalized first covariant derivatives of the two
+unit generators are bounded at the event. Indeed the plane translations
+commute with the homogeneous tetrad, whose coefficients are independent
+of both translation coordinates. Thus
+$\nabla_{e_\alpha}K'_i=\nabla_{K'_i}e_\alpha$ in this tetrad.
+The connection coefficients divided by $\HH$ are bounded by the
+normalized brackets, second fundamental form and frame rotation in
+\cite{spacetime}. The variations of the Gram matrix and its first
+derivatives are consequently bounded by the right side of
+\eqref{eq:metricbound}. The definitions of $s,P,Q,D,E$ give the
+same control for $\delta s,\delta P,e^P\delta Q,\delta X,\delta W,\delta\chi$ in these
+units. The background vectors $DF_*,EF_*$ stay bounded by
+\eqref{eq:background} and $|W|$ stays bounded below. Equation
+\eqref{eq:matched} proves \eqref{eq:metricbound}. This is a lower
+bound on the size of the marked metric perturbation and its first
+derivatives together when the measurement is large.
+
+The marking is essential. For instance pull back the metric alone by
+the constant fiber shear $y\mapsto y+\varepsilon b_0 v$ in
+\eqref{eq:metric} while keeping the original coordinate pair.
+Then $\delta Q=b_0$, $\delta s=0$ and $\delta F_*=0$ at the original
+base coordinates. Matching gives
+$\Dq F_*=\sigma e^P b_0(X+4,B_X,B_W,A_\chi)/W$.
+This change of rulers can produce a large reading at one event.
+It falls outside the pure nonzero harmonic sector. Transporting the
+pair with the metric instead leaves the marked geometry unchanged.
+In particular \eqref{eq:metricbound} does not establish a lower bound
+modulo arbitrary changes of the marking.
+
+\subsection{One compact perturbation for all the measurements}
+
+\begin{corollary}[Localization on the quotient line]\label{cor:local}
+Fix a background of Theorem~\ref{th:main} and a launch time $\tau_0$
+with $W(\tau_0)\ne0$. Fix $k\ne0$ and a bounded closed group interval $I$.
+For each incident vector there are smooth real linearized vacuum data
+supported in a compact interval of the initial quotient line.
+Their evolution agrees with the real wave near $I$ for
+every finite $\tau\ge\tau_0$. These data are tangent to a smooth family
+of exact constrained data equal to the background outside one compact
+interval. In particular \eqref{eq:real} applies to any prescribed
+sequence of points in $I$ with the same almost-everywhere qualification.
+\end{corollary}
+\begin{proof}
+First work on the initial tilted graph, keeping $c$ fixed at its
+background value there. Prescribe $P,Q,X,\mu$ and put
+\[
+   Z=c(P_\theta-X-1),\qquad W=c(e^P Q_\theta-Y),\qquad
+   \mathcal B=c\mu_\theta-cM+(XZ+YW)/2 .
+\]
+All spatial derivatives are on the graph. The exact constraints amount
+to these reconstructions and $\mathcal B=0$. Differentiation at fixed
+free data gives $W_Y=-c$, $M_Y=-(Y-cW)/2$ and hence
+$\mathcal B_Y=(1-c^2)W/2$. Equivalently, direct completion of squares gives
+\[
+ 4c\mathcal B=c^2\big((P_\theta-1)^2+e^{2P} Q_\theta^2+
+               4\mu_\theta-4-N\big)-(1-c^2)(Z^2+W^2).
+\]
+Choose the square root for $W$ with the initial sign and set
+$Y=e^P Q_\theta-W/c$. At the background the radicand is the positive
+constant $W(\tau_0)^2$. Uniform smallness on a compact support suffices
+for this construction.
+
+Take a smooth real cutoff $\eta_0$, equal to one on the buffered interval
+specified below. Add to the four free fields the parameter $\varepsilon$
+times
+\[
+  \eta_0(\xi)\,\re\!\left[
+    e^{w\theta}(\kbp,e^{-P_{\rm bg}}\kbq,(v_0)_X,\kb)\right]
+\]
+with all amplitudes from the initial lift. These variations have $l=0$
+initially. On the plateau the unique derivative of the constraint
+solution gives exactly the original variations of $Y,Z,W$ by
+\eqref{eq:full}--\eqref{eq:shapes}. Outside the support one recovers
+the background. In the collar the derivatives of the cutoff enter
+the constraints. In particular we have avoided cutting off the
+constrained fields independently. Use the same initial connection
+functions as for the background by choosing the fiber origins.
+The graph remains spacelike since $c$ is fixed there.
+
+For the domain of dependence, the $J$ eigenvalue $j_0=\pm1$ gives
+characteristic speed $-cj_0/(1+cj_0)$ in $(u,\theta)$. The remaining
+evolution rows have speed zero. Passing to $\xi=\theta-\Phi$ and
+time $\tau$ gives speeds $-j_0 a$ and $-a^2/d$, respectively. All have
+modulus at most $a$. Set $R_*=\int_{\tau_0}^\infty a\,\dd\tau<\infty$.
+Take the plateau to contain the closed $R_*+1$ neighborhood of $I$ in
+$\xi$. On each compact characteristic cone in a finite past slab these
+diagonal transport equations with smooth linear coupling have a unique
+solution, by integration along characteristics and Gronwall's inequality.
+Exhaust the line by such domains and use uniqueness on overlaps. Differences vanish on the
+domain of dependence of the plateau. The argument includes the primitive
+and connection equations. This proves the claimed agreement for a single
+choice of initial data.
+\end{proof}
+
+For either local instrument on a fixed interval of positive length,
+the real profile $L^2(I)$ norm controls its harmonic coefficient norm up to a constant depending on $I,k$.
+The Gram matrix of $\cos(k\xi)$ and $\sin(k\xi)$ on $I$ is positive
+definite, and a common phase rotates these two functions. Thus the
+observation profile has a localized interpretation. We make no global
+Fourier projection of the compact solution. Support here is
+only in the quotient direction.
+
+The local Cauchy construction in \cite{wave} applies to the exact data
+above on each prescribed finite comparison domain. In a constant
+eigenbasis of $J$ the system is diagonal in its transport terms, with
+smooth speeds and sources on $c>0$, $c<1$. On a buffered compact slab the
+background stays a positive distance from the boundary of this set.
+Local existence and differentiation with respect to the initial parameter
+follow by the characteristic iteration there, as detailed in
+\cite[Local data and their tangents]{wave}. Finitely many such domains
+suffice for any fixed comparison time. The allowed parameter interval
+may shrink with that time. The common buffer in the corollary is a
+linear propagation statement and yields no uniform nonlinear lifetime.

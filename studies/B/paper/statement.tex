@@ -1,0 +1,101 @@
+\subsection{The result}
+
+Write $\tau$ for Hubble time increasing to the past and
+$(x,z_H,r,b_H,n,a)$ for the normalized state. The signed spatial
+curvature variable is $n$. We use Lebesgue measure in
+\[
+        (z_H/a,b_H/a,n/a,r/a)\in\R^3\times[0,\infty)
+        \qquad(a>0)
+\]
+at $\tau=0$. The face $r=0$ has zero measure. The equations
+and the inverse chart are given in Section~\ref{sec:system}. Define
+\begin{equation}\label{eq:S}
+ S(t)=2\int_0^t(n^2+a^2)\,\dd\tau,\qquad
+ z_\pm=(-1,2/25,0,0,\pm12\sqrt3/25,0).
+\end{equation}
+A return is an actual crossing of $x=-1$ with $x'>0$. The two targets
+are centers of the same curvature profile of strength $3/2$ with opposite
+orientations.
+
+Let $G$ denote the Gram matrix of the marked plane. The two event labels
+are $s=-\log\sqrt{\det G}$ and $Q=G_{12}/G_{11}$. At each background
+point hold its own pair of values $(s,Q)$ fixed in the variation.
+Let $P=\log G_{11}+s$. On the quotient, $D$ is the area normal with
+$Ds=1$, and $E$ the oriented spacelike tangent to $s=\mathrm{const}$
+of the same absolute length. Put $X=DP-1$, $W=e^P EQ$,
+$\chi=\log[-g^{-1}(\dd s,\dd s)]$ and $2\mu=P+3s-\chi+2\log|K|$,
+where $K\ne0$ is the second twist. Our main real measurement is
+\begin{equation}\label{eq:Rintro}
+      \mathcal R=\delta_{s,Q}(P,X,W,\mu).
+\end{equation}
+The last entry can equivalently be replaced with $\delta_{s,Q}\chi$
+by a constant invertible row operation. The matching is local since its
+normalized Jacobian is $W$, which tends to $\pm3/2$ at the selected
+returns. The complex coefficient of \eqref{eq:Rintro} is denoted by
+$\widehat{\mathcal R}$. Section~\ref{sec:obs} defines a second instrument
+$\mathcal L$ on a level of $\chi$.
+
+\begin{theorem}[One disturbance at prescribed events]\label{th:main}
+For almost every background in this chart, $\int_0^\infty a\,\dd\tau$
+is finite. There is a strictly increasing sequence of returns
+$T_j\to\infty$ approaching one of $z_+,z_-$, with
+$S(T_j)\ge j$ and $e^{S(T_j)}\ge c_0T_j$ for some $c_0>0$.
+Both instruments are regular eventually.
+
+Fix any real $k\ne0$, any initial time $\tau_0\in\R$, and any sequence
+$\xi_j$ of observation points in the group coordinate. For Lebesgue almost
+every incident vector $v_0\in\C^4$ the same constrained solution, defined
+for every finite $\tau\in\R$, satisfies
+\begin{align}
+ \norm{\mathcal R(T_j,\xi_j)}&\longrightarrow\infty,&
+ \norm{\mathcal R(T_j,\xi_j)}&\ge C\,\frac{\sqrt{T_j}}{j^p}
+       &&(p>1/4),\label{eq:real}\\
+ Y_j&\longrightarrow\infty,&
+ Y_j&\ge C'\,\frac{\sqrt{T_j}}{j^p}
+       &&(p>1/8).\label{eq:complex}
+\end{align}
+Here $Y_j$ may be any of the norms of $\widehat{\mathcal R}$,
+$\widehat{\mathcal L}$ or the augmented quotient state $(f,\kb,\kbp)$
+at $T_j$. Each inequality holds eventually for each indicated $p$, with
+positive constants independent of $j,p$. For the level instrument one
+may recover the complex coefficient from two real spatial derivatives
+at any point on the level.
+
+In addition, for each $k,\tau_0$, there are a common subsequence
+$T_{j_\ell}$, one fixed component $i$ and a nonzero complex linear
+functional $L$ on the incident space such that for every $L(v_0)\ne0$,
+\begin{equation}\label{eq:one}
+    |\widehat{\mathcal R}_i(T_{j_\ell})|
+       \ge C(v_0)\sqrt{T_{j_\ell}}\qquad\text{eventually}.
+\end{equation}
+\end{theorem}
+
+The sequence $T_j$ depends only on the background. The incident exceptional
+set in \eqref{eq:real} may depend on $k,\tau_0$ and the prescribed points.
+In \eqref{eq:complex} it can be chosen independently of the points.
+All norms in finite dimensions may be taken to be maximum norms.
+The input $v_0$ is a vector of free derivative amplitudes, subject to the
+lift specified below. Both real quadratures of an incident wave are allowed.
+The measure on incident vectors is eight-dimensional. We impose no
+probability distribution on a space of arbitrary perturbation profiles.
+
+\subsection{What changes after a single passage}
+
+The earlier calculation \cite{wave} compares a wave near one transition
+to a model evolution. Its large responses allow a new incident vector
+at each visit. The fixed-group-frequency comparison there still starts
+at the entrance of each window. Here one initial vector determines the
+entire history, including passages far from the model. The main new
+calculation is an exact signed volume identity
+(Theorem~\ref{th:transport}). It bypasses the need to sum comparison
+errors. A volume argument then excludes repeated cancellation for almost
+every input, even at prescribed points. Section~\ref{sec:local} treats launches with
+$W(\tau_0)\ne0$. Given a bounded group interval, a single compactly
+supported initial perturbation reproduces the wave on that interval
+at all finite $\tau\ge\tau_0$.
+
+The result concerns the linearized equations with a marked plane.
+A group wavelength grows in local Hubble units along the chosen returns.
+The estimates do not determine the behavior of an unmarked curvature
+invariant, nonlinear persistence, or a spatial gradient measured across one
+Hubble radius.

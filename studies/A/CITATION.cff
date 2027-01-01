@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript and proof together. The contribution record identifies the roles of the AI systems."
+title: "Spatial waves through a curvature transition in exceptional vacuum Bianchi VI(-1/9)"
+authors:
+  - name: "L1nD1N"
+  - name: "OpenAI Codex (AI co-author)"
+abstract: >-
+  We derive the transfer of constrained local vacuum perturbations through
+  one curvature transition on an exceptional Bianchi background. A matched
+  clock and two retained constraint variables give uniform control in spatial
+  frequency. Two invariant Weyl contrasts respond differently to the same mode.
+keywords:
+  - general relativity
+  - spatially homogeneous cosmology
+  - linearized gravity
+  - curvature invariants
+  - scattering
+  - Lean 4
+license:
+  - MIT
+  - CC-BY-4.0

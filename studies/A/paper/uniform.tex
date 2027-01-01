@@ -1,0 +1,139 @@
+\section{Uniform comparison and a low-frequency obstruction}\label{sec:uniform}
+Introduce one more representative variable, the shape amplitude $p$ in
+\eqref{eq:lift} when $l=0$. The augmented state and constraints are
+\begin{equation}\label{eq:aug}
+ \begin{split}
+ \mathbf v&=(f,b,p)\in\C^6,\quad \norm{\mathbf v}^2=|f|^2+|b|^2+|p|^2,\\
+ (2\omega c-\sigma N)b&=-(JU+\sigma U)\cdot f,\qquad
+ \omega c p=f_Z+\sigma f_X .
+ \end{split}
+\end{equation}
+Only four components are independent. Differentiating the second constraint
+with \eqref{eq:red} and using $\sigma_u=\lambda\sigma$ gives
+\[
+  (f_Z+\sigma f_X)_u
+     =\omega c f_X+\lambda(f_Z+\sigma f_X)
+                 +Nb Z(1-\lambda\alpha_\omega).
+\]
+Since $1-\lambda\alpha_\omega=\omega/D_\omega$ and
+$Z=-\sigma(X+4)$, the primitive evolves by
+\begin{equation}\label{eq:primitive}
+                       p_u=f_X-\alpha_\omega N(X+4)b .
+\end{equation}
+This is the step that uses the actual homogeneous geometry beyond the
+statement that the coefficients depend on $u$. In particular
+$|\alpha_\omega|\le2$ by $|\lambda|\ge1/2$.
+
+Now multiply \emph{all} amplitudes by $e^{\omega\Phi}$ and use $t$ as in
+\eqref{eq:clock}. This is the change from $\theta$ to $\zeta$ in the
+spatial phase. We suppress hats after this change. The principal part
+of $f_u$ before the change is
+$\omega c(J-\sigma I_4)/(1-\sigma^2)$. The change cancels its scalar
+piece exactly. On the other two components the phase terms can be written
+using the two constraints. They are
+\begin{equation}\label{eq:phase}
+ \begin{split}
+ \omega\Phi_u b&=\frac{\sigma}{1-\sigma^2}
+       \left[\frac{\sigma N b}2-\frac{(JU+\sigma U)\cdot f}2\right],\\
+ \omega\Phi_u p&=\frac{\sigma}{1-\sigma^2}(f_Z+\sigma f_X).
+ \end{split}
+\end{equation}
+Use the right sides of \eqref{eq:phase} also off the constraint space
+to define the ambient equation
+\begin{equation}\label{eq:ambient}
+ \partial_t\mathbf v=\left[\ii z\,\diag(J,0,0)+\mathcal R(t,\kappa)\right]\mathbf v .
+\end{equation}
+The remaining rows of $\mathcal R$ are obtained by dividing the lower
+order parts in \eqref{eq:red}, \eqref{eq:primitive} and \eqref{eq:phase}
+by $t_u$, with $(I_4+\sigma J)^{-1}$ applied to the first row of
+\eqref{eq:red}. Constrained solutions arise from the full lift by
+uniqueness. The extension to the ambient space only facilitates estimates.
+
+\begin{proposition}[Uniform energy comparison]\label{prop:augmented}
+Let $P,P_*$ denote the ambient propagators in \eqref{eq:ambient}
+on an interior return and on \eqref{eq:taub}, respectively. For any
+$\kappa>0$ and $t_1,t_2\in[-L,L]$,
+\begin{equation}\label{eq:energy}
+ \norm{P(t_2,t_1)}+\norm{P_*(t_2,t_1)}\le2e^{C|t_2-t_1|},
+ \qquad
+ \norm{P(t_2,t_1)-P_*(t_2,t_1)}\le C\delta e^{CL}.
+\end{equation}
+The same holds for the propagators restricted to the constraint spaces
+after unitary identification at each end. The bounds hold with the
+same Sobolev exponent on input and output packets in $\zeta$.
+\end{proposition}
+
+\begin{proof}
+The lower order matrix at the reference is independent of
+$\alpha_\omega$. On the whole interval $\mathcal R$ is a smooth function
+of $U,\sigma,N,1/t_u,\alpha_\omega$ on a compact domain separated from
+$|\sigma|=1$. Hold $\alpha_\omega$ fixed at its actual value when
+estimating its difference from the reference. Lemma~\ref{lem:bg}
+then gives $\norm{\mathcal R-\mathcal R_*}\le C\delta e^{CL}$ and
+$\norm{\mathcal R}+\norm{\mathcal R_*}\le C$ uniformly.
+The principal part is skew-Hermitian. Differentiating the squared norm
+gives the first bound in either direction of time. Integrating the
+difference equation with the first bound proves the second one.
+
+For the restricted statement divide the two rows of \eqref{eq:aug} by
+$1+z$ and call the resulting constraint matrix $D$. Its distance to
+$D_*$ is $\mathcal E_L$ since
+$\kappa |c-e^{-t}|/(1+z)\le |ce^t-1|$. For $z\ge1$ the minor on $b,p$
+of $D_*$ is bounded away from zero. For $z\le1$ use the minor on
+$f_Y,f_Z$ with modulus $mS/(1+z)^2$. Hence $\norm{(D_*D_*^\dagger)^{-1}}$
+is at most $Ce^{CL}$. By the inverse identity the same holds for $D$ and
+the two orthogonal projections
+$I-D^\dagger(DD^\dagger)^{-1}D$ differ by $\mathcal E_L$.
+Let $\Pi,\Pi_*$ be these projections. Put
+$A_t=\Pi|_{\ker D_*}$ and $V_t=A_t(A_t^\dagger A_t)^{-1/2}$.
+For a unit vector $v\in\ker D_*$,
+$1-\|A_t v\|^2=\|(I-\Pi)v\|^2\le\|\Pi-\Pi_*\|^2$.
+The spectral theorem gives a unitary $V_t$ onto $\ker D$ within
+$\mathcal E_L$ of inclusion, and similarly for its inverse.
+Compare $V_{t_2}^\dagger P(t_2,t_1)V_{t_1}$ with $P_*(t_2,t_1)$
+on the reference kernels. Unitarity preserves the first bound.
+The triangle inequality in the ambient space gives the second.
+Finally all operations are Fourier multipliers. Integrate their pointwise
+estimates with weight $(1+\kappa^2)^s$ using Plancherel, initially for
+smooth packets with compact frequency support away from zero and then by
+density. This is a norm on the constrained variables. The subsystem $(f,b)$
+already closes and admits the same ambient estimate. Retaining $p$
+as well gives a regular cut chart below. Recovering a metric
+primitive such as $w_1$ from \eqref{eq:lift} can cost inverse frequencies.
+\end{proof}
+
+\subsection{Why the norm matters}
+Eliminate $b$ in \eqref{eq:red} and retain $f$ alone. The extra term in
+the matched generator acting on $f$ is
+\begin{equation}\label{eq:rankone}
+ -\frac{N}{t_u(2\ii\kappa c-\sigma N)}
+ \big[(I_4+\sigma J)^{-1}U-\alpha_\omega B\big]
+ (JU+\sigma U)^{\mathsf T}.
+\end{equation}
+This expression need not vanish uniformly in the derivative norm.
+\begin{proposition}[Sharp cutoff on fixed intervals]\label{prop:floor}
+Fix a compact time neighborhood of zero and take a sequence of interior
+returns to the same $m$ with $\delta\to0$. Let $N_0=N(0)$ and allow $\kappa_{\min}>0$ to
+depend on the return. For equal input $f$, the matched propagators in the $f$ variables
+converge to the Taub propagators uniformly on all subintervals for
+$\kappa\ge\kappa_{\min}$ precisely in the regime
+$N_0/\kappa_{\min}\to0$.
+\end{proposition}
+\begin{proof}
+On this interval $N/N_0\to e^{2M_*t}$ uniformly, with $M_*=1-m^2/4$.
+Sufficiency follows by estimating \eqref{eq:rankone} by $C N_0/\kappa$
+and using the common principal part. If the ratio does not tend to zero,
+pass to a subsequence and choose $\kappa=\nu_0 N_0\ge\kappa_{\min}$
+for some fixed $\nu_0>0$. Pass further so $h/N_0\to r_*\in[0,\infty]$.
+Then $\alpha_\omega\to a_*=r_*/(\ii\nu_0-r_*)$ with value $-1$ at
+infinity. The extra limiting lower order term is
+\[
+  \frac{\ii e^{(3-m^2/2)t}}{2\nu_0}
+       \big(U_*-a_*\partial_t U_*\big)(JU_*)^{\mathsf T}.
+\]
+Its $Y$ to $W$ entry at zero is $\ii m^2/(2\nu_0)$. Both generators have
+uniform limits on the fixed interval, and their limiting propagators have
+different derivatives starting at zero. They differ on some subinterval.
+The vector $f=e_Y$ used in this test forces $|b|\asymp1/N_0$ at the
+center. Thus it is large in the norm of Proposition~\ref{prop:augmented}.
+\end{proof}

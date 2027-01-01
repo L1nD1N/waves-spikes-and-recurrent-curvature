@@ -1,0 +1,114 @@
+{
+  "scope": "Separate source extractions on one host. Shared pinned external packages. No project build products shared.",
+  "builds": [
+    {
+      "start_utc": "2026-12-31T19:10:20.959765+00:00",
+      "threads": 3,
+      "project_build_initially_absent": true,
+      "command": "lake --no-ansi build Transition",
+      "exit": 0,
+      "end_utc": "2026-12-31T19:15:08.416349+00:00"
+    },
+    {
+      "start_utc": "2026-12-31T19:18:14.186575+00:00",
+      "threads": 3,
+      "project_build_initially_absent": true,
+      "command": "lake --no-ansi build Transition",
+      "exit": 0,
+      "end_utc": "2026-12-31T19:23:00.792560+00:00"
+    }
+  ],
+  "formal_inputs_identical": 173,
+  "drivers_identical": [
+    "build",
+    "modules",
+    "roots",
+    "verify",
+    "paths",
+    "checks"
+  ],
+  "named_theorems_identical": 1190,
+  "external_export": {
+    "bytes": 414318019,
+    "sha256": "2b5f6a497adba006202002b67359f571ddcb1b19920db131cc20010d772121e1",
+    "entry_points": 130,
+    "theorem_records_verified": 1190
+  },
+  "evidence_identical": {
+    "pins.json": "7f853bad270e42318f48d572f90a4c9d184770fb7560fbfa63fb41c73eb93ee9",
+    "version.log": "e4cf4bdb1b3f0e23893e26fe7858c82292ade6b9466e70a80dd4e994436d1407",
+    "contract.log": "ddb3e115ef2b1ae6bed31470202b8d6615b8283d49d53cf2566273a2397c3722",
+    "axioms.log": "95ab0b1bfd529f417830b8a5deabc4e296a68066fd7914a3a231bbbff2bc1b12",
+    "replay.log": "89d5fc4a55ee0c3ac89c3a302b87a91ba0bd345d2d0ae202dd6d33d8817114f9",
+    "modules.dot": "960e4e95473b15d9f17913df9486764d1d811f9b5f4e40b5ca7260b90311746d",
+    "direct-uses.tsv": "767100211237eb919452a33f90740564990d20a74c74aa0264c2708f73b9244d",
+    "entry-points.tsv": "7f5ae3f90016f8a69e69d95738f1c708f678d2d70da4ca958d54511ed45f21e0",
+    "proof-paths.tsv": "9ccf9b251b174090d3ab01235c59f24cfb9dbe478c5eadbb3ca84ccdd943a22e",
+    "reachability.json": "040865cdf0a4067884b20188bbd9ddb2ad7b885ec0a8ddc6111f343ff8f0fa8e",
+    "nanoda.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "derive_curvature.log": "019f51e040d0a4514f26b3b9cf8d614a4fda11787c35bb0a092af62ee8ee29db",
+    "check_interior.log": "bc1086894a74b945470196bb268d8c4fa5681420e7aebaacfb4f3414a2aaedd8",
+    "check_weyl_metric.log": "c88422224c8e2f51707769bf2d7e5972fc42b5412b8c534f3e0235bda48c30c0"
+  },
+  "repeat_verification": {
+    "dependency_pins_verified": true,
+    "version": {
+      "exit": 0,
+      "seconds": 0.078,
+      "sha256": "e4cf4bdb1b3f0e23893e26fe7858c82292ade6b9466e70a80dd4e994436d1407"
+    },
+    "contract": {
+      "exit": 0,
+      "seconds": 4.984,
+      "sha256": "ddb3e115ef2b1ae6bed31470202b8d6615b8283d49d53cf2566273a2397c3722"
+    },
+    "axioms": {
+      "exit": 0,
+      "seconds": 4.875,
+      "sha256": "95ab0b1bfd529f417830b8a5deabc4e296a68066fd7914a3a231bbbff2bc1b12"
+    },
+    "replay": {
+      "exit": 0,
+      "seconds": 113.125,
+      "sha256": "89d5fc4a55ee0c3ac89c3a302b87a91ba0bd345d2d0ae202dd6d33d8817114f9"
+    },
+    "export": {
+      "bytes": 414318019,
+      "sha256": "2b5f6a497adba006202002b67359f571ddcb1b19920db131cc20010d772121e1",
+      "entry_points": 130,
+      "theorem_records_verified": 1190
+    },
+    "nanoda": {
+      "exit": 0,
+      "seconds": 47.235,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "repeat_experiments": {
+    "python": "3.10.0",
+    "dependencies": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "mpmath": "1.3.0",
+      "sympy": "1.14.0"
+    },
+    "derive_curvature": {
+      "seconds": 0.938,
+      "exit": 0,
+      "source_sha256": "7c0ae048f18ae6238c426b96fb3b12e09df7328dc3368f7eeb5f891322854714",
+      "log_sha256": "019f51e040d0a4514f26b3b9cf8d614a4fda11787c35bb0a092af62ee8ee29db"
+    },
+    "check_interior": {
+      "seconds": 8.234,
+      "exit": 0,
+      "source_sha256": "fc407f411ee570ab5838e46c9ee0cb51102a30a8cee1bc0e088034a76577111a",
+      "log_sha256": "bc1086894a74b945470196bb268d8c4fa5681420e7aebaacfb4f3414a2aaedd8"
+    },
+    "check_weyl_metric": {
+      "seconds": 8.843,
+      "exit": 0,
+      "source_sha256": "8538d8786fe416cad33440574aa9339211c7f2052d044e746aa56eb6df87dfda",
+      "log_sha256": "c88422224c8e2f51707769bf2d7e5972fc42b5412b8c534f3e0235bda48c30c0"
+    }
+  }
+}

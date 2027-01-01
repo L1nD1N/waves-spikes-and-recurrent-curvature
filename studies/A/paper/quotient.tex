@@ -1,0 +1,196 @@
+\section{Physical modes on tilted slices}\label{sec:quotient}
+\subsection{Local data and their tangents}
+The parameter $h$ in \eqref{eq:chart} is held fixed when varying the
+metric. On a buffered compact interval of $u=u_0$, take smooth free data
+$U,c$ with $c>0$ and $|hc|<1$.
+Choose anchors for $\mu,P,Q$ and integrate
+\begin{equation}\label{eq:graph}
+ \partial_\theta|_u
+ \begin{pmatrix}\mu\\ P\\ Q\end{pmatrix}
+ =
+ \begin{pmatrix}
+ hM-U\cdot JU/(4c)\\ Z/c+h(X+1)\\ e^{-P}(W/c+hY)
+ \end{pmatrix}.
+\end{equation}
+This enforces precisely the momentum and reconstruction constraints.
+For $K\ne0$, the first equation becomes a linear equation for $Y_0=e^{-2\mu}$,
+\[
+ \partial_\theta|_u Y_0 =
+   \left[-2h(1-|U|^2/4)+\frac{U\cdot JU}{2c}\right]Y_0-h/2.
+\]
+We need positivity on a finite interval, which holds for data sufficiently
+close to the given background on a slightly larger interval. Fix both
+connection components on the initial graph by fiber translations.
+
+Here are details on existence and the scope of this procedure. In
+$(u,\theta)$ the differential part of the $U$ equation is
+$(I_4+hcJ)U_u-cJU_\theta$. Diagonalize by a constant orthogonal matrix.
+The four transport speeds on the right are $\pm c/(1\pm hc)$ and the
+equations for $\log c,\mu,P,Q,G,H_c$ have speed zero. All sources are
+smooth on $c>0,\ |hc|<1$. This gives the usual local Cauchy construction
+on a spacelike graph. We recall the estimates to specify the uniformity
+needed here. On a closed trapezoid inside a smooth background development,
+take the initial interval enlarged by the integral of a strict upper
+bound on the speeds. Freeze the coefficients at the preceding iterate
+and integrate along characteristics. A bound for the functions and
+their first spatial derivatives holds on a short strip because
+differentiating a transport term adds $(\partial_\theta v)\partial_\theta f$
+for a speed $v$. With these bounds, subtracting two successive equations
+gives a contraction in the sup norm on a sufficiently short strip.
+Higher differentiated equations have linear top order terms with bounded
+coefficients and sources involving the lower orders. Induction gives
+bounds on the same strip. More precisely, for order $j\ge2$,
+elapsed time $a\ge0$ and spatial derivative bounds $M_{j,n}$ on
+iterate $n$, the transport estimate has the form
+\[
+ M_{j,n+1}(a)\le C_j+C_j\int_0^a (M_{j,n}+M_{j,n+1})(b)\,\dd b.
+\]
+Take the maximum over finitely many iterates including the frozen
+data, and apply Gronwall with constants independent of their number.
+Interpolation gives convergence in each fixed
+lower norm for smooth data. The time derivatives follow from the
+equations. The same difference estimate gives uniqueness.
+On a fixed compact subdomain one can iterate finitely many times by
+continuous dependence at the smooth background. For a smooth one-parameter
+family, the difference equation about the background gives an
+$O(|\varpi|)$ bound in each fixed derivative norm using one spare derivative.
+Subtract the linearized solution times $\varpi$. Taylor's formula in the
+sources and speeds leaves a forcing $O(\varpi^2)$ including the product
+of a speed difference with a differentiated field difference. The same
+estimate gives that remainder for the solution, using another spare
+derivative. Initial remainders have this property by the graph ODE.
+The constraints propagate as in Section~\ref{sec:bg}. This proves
+tangency to an exact local vacuum family on each prescribed comparison
+domain. It implies neither global solvability of the graph ODE on the line
+nor a window-independent ball of nonlinear data.
+
+\subsection{The constrained quotient}
+Use amplitudes times $e^{\ii\kappa\theta}$ at fixed $u$ for the moment.
+Let $\omega=\ii\kappa$ and
+$(v_1,g_1,l)=(\delta U,\delta\mu,\delta\log c)$. The symbol $\delta$ in a
+variation denotes differentiation in $\varpi$ at zero. The real background
+is fixed. All scalar products in the linear equations are bilinear.
+Linearizing \eqref{eq:system}--\eqref{eq:momentum} and using
+$E=c\partial_\theta|_u-\sigma\partial_u$ gives
+\begin{equation}\label{eq:lin}
+ \begin{aligned}
+ (I_4+\sigma J)(v_1)_u&=\omega cJv_1+F_Uv_1+NUg_1-\sigma l JB,\\
+ (g_1)_u&=-U\cdot v_1/2+Ng_1/2,\qquad l_u=Ng_1,\\
+ 0&=(2\omega c-\sigma N)g_1+(JU+\sigma U)\cdot v_1-2\sigma M l .
+ \end{aligned}
+\end{equation}
+The derivative $F_U$ holds $N$ fixed. The last row propagates by
+linearization of the constraint identity. An infinitesimal spatial
+pullback with generator $\psi(\theta)\partial_\theta|_s$ gives the mode
+$-(hB,hM,D_\omega)\psi$, where $D_\omega=\omega+h\lambda$.
+This line solves the differential system, and $|D_\omega|\ge\kappa$.
+Remove the line by putting
+\begin{equation}\label{eq:f}
+ f=v_1-\frac{hl}{D_\omega}B,\qquad
+ b=g_1-\frac{hl}{D_\omega}M,\qquad
+ \alpha_\omega=\frac{h}{D_\omega}.
+\end{equation}
+The representative $(f,b,0)$ is defined at each time. It need not be a
+solution of the unreduced equations. In fact $(l/D_\omega)_u=Nb/D_\omega$,
+so the equations are exactly
+\begin{equation}\label{eq:red}
+ \begin{aligned}
+ (I_4+\sigma J)f_u&=\omega cJf+F_U f+Nb(U-\alpha_\omega F),\\
+ b_u&=-U\cdot f/2+N(1/2-\alpha_\omega M)b,\\
+ 0&=(2\omega c-\sigma N)b+(JU+\sigma U)\cdot f .
+ \end{aligned}
+\end{equation}
+The denominator in the last equation has modulus at least $2c\kappa$.
+Thus every $f\in\C^4$ is attainable on any one cut. Choose $l=0$ on that
+cut, impose the last equation and evolve \eqref{eq:lin}. Conversely, if
+$f=0$ there then $b=0$ and uniqueness leaves only the gauge line.
+
+For the lift let $p_1=\delta P$ and $w_1=e^P\delta Q$. Linearizing
+\eqref{eq:graph} with $\partial_\theta P|_u=-3h$ gives
+\begin{equation}\label{eq:lift}
+ \begin{split}
+ \omega c\,p_1&=(v_1)_Z-Zl+\sigma(v_1)_X,\\
+ (\omega+3h)c\,w_1&=(v_1)_W-Wl+\sigma(v_1)_Y-(W+\sigma Y)p_1.
+ \end{split}
+\end{equation}
+These determine the pure nonzero-frequency amplitudes uniquely.
+Homogeneous integration constants are excluded. Choose anchors in
+\eqref{eq:graph} to realize their real parts together with $g_1$. The
+equations
+$(p_1)_u=(v_1)_X$ and $(w_1)_u=(1+X)w_1+(v_1)_Y-Yp_1$
+preserve this frequency, and the propagated reconstruction constraints
+give both rows of \eqref{eq:lift} on every cut. The two
+connection components are integrated from \eqref{eq:metric}. This proves
+realizability for each mode, including arbitrary phases. The Fourier
+ansatz is on normalized frame variables. Neither $Q$ nor the coordinate
+metric has been made periodic.
+
+\subsection{Excluding a larger spacetime gauge}
+A vector field generating a plane-invariant perturbation need not commute
+with the plane translations. We check the larger freedom on the actual
+interior background.
+
+First the local Killing algebra on an open box is exactly three dimensional.
+For the rescaled metric the Kretschmann scalar $\K$ is analytic in Hubble
+time. To see it is nonconstant, put $s_*=n_*^2$. At the limiting central
+state the signed curvature polynomial of \cite{spacetime} gives
+\[
+  \K(0)/48=12s_*^2-9s_*,\qquad
+  \K'(0)/48=18s_*(17s_*-6).
+\]
+For verification its restriction divided by $48\mathcal H^4$ on the
+single curvature orbit is
+$12n^4-10n^2x^2+n^2x+2n^2-x^3+3x+2$.
+The prime includes the Hubble factor. The two displayed values cannot
+both vanish. On each nearby orbit $\K\to0$ as $\tau\to-\infty$, since the
+constraint surface is compact, $s_H\le1$ and
+$\mathcal H'/\mathcal H\ge1$. Thus $\K'$ is nonzero on a dense set.
+Killing fields are tangent to the homogeneous slices.
+
+At the central slice the normalized second form is, up to an overall sign,
+\[
+ \begin{pmatrix}
+  1+x&-\sqrt3 b_H&0\\ -\sqrt3 b_H&1-x-z_H&-\sqrt3 r\\
+  0&-\sqrt3 r&1+z_H
+ \end{pmatrix}.
+\]
+Both adjacent off-diagonal entries are nonzero. An eigenvector is
+determined by its first component, so the spectrum is simple. Analyticity
+gives simple spectrum on a dense set. Infinitesimal isotropy preserves
+the unit normal and commutes with the second form, hence vanishes there.
+A Killing field is determined by its one-jet at a point by the Jacobi
+equation. This proves the dimension bound. The three generators are the
+translations $K_1,K_2$ and
+$K_3=\partial_{w_g}+(B_0\xi)\cdot\partial_\xi$.
+
+If $\mathcal L_Vg$ is plane invariant, each $[K_j,V]$ for $j=1,2$ is
+Killing. Let $p_j$ be its $K_3$ coefficient. Jacobi implies
+$p_2 B_0 e_1=p_1 B_0 e_2$. Since $\det B_0=-2A^2$, both vanish. Thus
+$V$ has base components independent of the plane and an affine fiber part
+with constant linear matrix $D_f$. This description survives the temporal
+fiber translation. The first twist remains zero and the second is nonzero.
+Use the common-order column $w_i=\epsilon(K_1,K_2,\nabla K_i)$,
+contracting the volume form with the two generators and the Killing
+two-tensor. Reversing the inputs in the second contraction changes
+its sign, as in the alternative convention in \cite{iw}.
+Multilinearity under constant changes of basis
+$(K_1,K_2)\mapsto(K_1,K_2)M_f$ gives the transformation
+$(\det M_f)M_f^{\mathsf T}$ on its column. Hence $D_f$ is upper triangular. The other fixed twist also requires
+$(D_f)_{11}+2(D_f)_{22}=0$.
+
+Preservation of coordinate area and absence of quotient shift now require
+$V^s=\tr D_f$ and $V^\theta=\psi(\theta)$. A constant upper triangular
+fiber change adds a constant to $P$ and acts affinely on $Q$ with inverse
+scale in $e^P\dd Q$. Consequently
+$\delta U=(\tr D_f-h\psi)B$ and the nonconstant terms in
+$\delta\mu,\delta\log c$ are $-h\psi M,-h\psi\lambda-\psi'$.
+For a single nonzero frequency, $B$ is not identically zero on any open
+interval by analyticity and $B_X(0)$ close to $-m^2$. Comparing the
+spatial dependence forces $\psi$ to consist of a constant and the given
+frequency. Its nonzero part contributes precisely the removed line.
+Varying the homogeneous data smoothly in the centered chart gives at most
+an additional affine dependence on $\theta$ from varying $h$. The same
+argument allows an affine part of $\psi$ and leaves the nonzero frequency
+unchanged. This proves the claimed quotient interpretation on the interior.
+For the metric tests in Section~\ref{sec:curvature} a separate, shorter
+argument excludes arbitrary gauge and homogeneous variations directly.

@@ -1,0 +1,11 @@
+{
+  "platform": "Windows x86-64",
+  "python": "3.10.0",
+  "tectonic": "Tectonic 0.17.0+20260731",
+  "binaries": {
+    "lean.exe": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+    "leanexport.exe": "9e5cbe27d714a7c16dc3e35881a6a66c871ec4339c1bb15f640f8998aa0ddcc5",
+    "lake.exe": "fd15d19aedd70272e2b405bd4f26ce936a9198b9748996dd0bcddcdde0423218",
+    "nanoda_bin.exe": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b"
+  }
+}

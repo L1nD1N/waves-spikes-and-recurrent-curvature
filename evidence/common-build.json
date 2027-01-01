@@ -1,0 +1,7 @@
+{
+  "start_utc": "2027-01-01T00:57:33.916933+00:00",
+  "source_sha256": "7094ca7a548cefc5a510a1885a639cb652564c3b22b5ee4eeeb2c8820f64da2c",
+  "command": "lake --no-ansi build Common",
+  "end_utc": "2027-01-01T00:58:23.893763+00:00",
+  "exit": 0
+}
